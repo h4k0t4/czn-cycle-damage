@@ -1,0 +1,32 @@
+<div id="v2-shell" class="v2-shell">
+  <div class="v2-context">
+    <button type="button" id="v2-team-toggle" aria-expanded="true">☰ 配队</button>
+    <label class="v2-team-name">当前配队<input id="v2-team-name" aria-label="当前配队名称"></label>
+    <span id="v2-counts" class="hint"></span>
+    <button type="button" id="v2-new-team">新建配队</button>
+    <button type="button" id="v2-clone-team">复制配队</button>
+  </div>
+  <div class="v2-columns">
+    <aside id="v2-teams" aria-label="已保存配队"><h3>本机配队</h3><div id="v2-team-list"></div><p class="hint">配队保存在本浏览器中，重要配置请下载 JSON。</p></aside>
+    <section class="v2-work" aria-label="集中编辑区">
+      <div class="v2-frozen" id="v2-frozen">
+        <div id="v2-role-tabs" class="v2-role-tabs" role="tablist" aria-label="选择战员"></div>
+        <div class="v2-tab-actions"><nav class="v2-sections" role="tablist" aria-label="工作内容">
+          <button type="button" role="tab" id="v2-section-stats" data-v2-section="stats" aria-controls="v2-editor-panel">◉ 出伤面板</button>
+          <button type="button" role="tab" id="v2-section-cards" data-v2-section="cards" aria-controls="v2-editor-panel">▤ 卡牌构筑</button>
+          <button type="button" role="tab" id="v2-section-events" data-v2-section="events" aria-controls="v2-editor-panel">⚔ 伤害事件</button>
+          <button type="button" role="tab" id="v2-section-buffs" data-v2-section="buffs" aria-controls="v2-editor-panel">＋ 增益事件</button>
+        </nav><div class="v2-work-toolbar">
+<label class="v2-search"><input id="v2-search" type="search" placeholder="筛选名称、标签或拼音" aria-label="筛选当前条目"></label>
+<button type="button" id="v2-add">＋ 新增</button>
+<button type="button" id="v2-advanced-toggle" aria-pressed="false">展开参数</button>
+</div></div>
+      </div>
+      <div id="v2-editor-panel" role="tabpanel" aria-labelledby="v2-section-stats">
+      <h2 id="v2-section-title" class="v2-sr-only">出伤面板</h2>
+      <div id="roles" class="roles" role="tabpanel" aria-label="当前战员编辑内容"></div>
+      <p id="v2-no-match" class="hint" hidden>没有匹配条目，可清空筛选或新增条目。</p>
+      </div>
+    </section>
+  </div>
+</div>

@@ -1,0 +1,106 @@
+/* Responsive mobile layout; desktop keeps its existing layout above 900px. */
+.m-control,#m-role-control,#m-page-name{display:none}
+.m-drawer{border:1px solid var(--line);border-radius:18px 18px 0 0;background:var(--paper);color:var(--ink);padding:0;width:min(100%,520px);max-width:100%;max-height:85dvh;margin:auto auto 0;overflow:hidden}
+.m-drawer::backdrop{background:#10162488}.m-drawer[open]{display:flex;flex-direction:column}
+.m-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);flex-shrink:0}
+.m-drawer-head h2{font-size:18px;margin:0}.m-drawer .m-control{display:block}
+.m-drawer-body{padding:16px;overflow:auto;overscroll-behavior:contain;min-height:0}
+.m-drawer-body>.v2-theme-control{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:10px}.m-drawer-body>.v2-theme-control select{flex:1;width:auto;max-width:100%}
+#m-menu .m-drawer-body{display:grid;gap:10px}#m-menu .m-drawer-body>button{display:flex;gap:10px;align-items:center;text-align:left;padding:12px}
+#m-menu .v2-icon{width:20px;height:20px}
+#m-teams{margin:0 auto 0 0;height:100dvh;max-height:100dvh;width:min(86vw,350px);border-radius:0 18px 18px 0}
+#m-teams #v2-teams{display:block!important;max-height:none;height:auto;overflow:visible;padding:0;border:0}
+#m-files .v2-file-actions{display:block}#m-files .v2-file-toolbar{display:grid;gap:12px}#m-files .v2-file-toolbar button{width:100%}
+#m-quick .floating-damage{position:static!important;display:block!important;width:100%!important;max-height:none!important;overflow:visible!important;opacity:1!important;visibility:visible!important;transform:none!important}
+#m-quick .floating-damage h2{display:block}#m-quick .floating-damage dl{display:block}#m-quick .floating-damage dl div{display:flex;margin:8px 0}
+@media(max-width:900px){
+html{scrollbar-gutter:auto;overflow-x:hidden}body{font-size:14px;overflow-x:hidden}
+body.m-active .workspace-nav{height:62px;min-height:62px;display:flex;flex-wrap:nowrap;gap:8px;padding:8px 12px;z-index:20}
+.m-active .v2-brand{width:auto;min-width:0;flex:1;gap:6px;font-size:12px;line-height:1.35;margin:0!important;white-space:normal}
+.m-active .v2-brand>span{max-width:180px}.m-active .v2-brand>.v2-icon{width:21px;height:21px;flex:none}.m-active .v2-brand small{font-size:10px;padding:2px 4px;flex:none}
+.m-active .v2-brand:after,.m-active .workspace-nav:after{display:none}.m-active #m-menu-button{display:block;flex:none;font-size:13px;padding:7px 9px;min-height:40px}
+.m-active #m-page-name{display:none}
+body.m-active>main{width:100%!important;max-width:100%!important;margin:0!important;padding:70px 8px 62px!important;height:100dvh!important;min-height:0}
+body.m-active[data-view=config]>main,body.m-active[data-view=damage]>main{display:flex;flex-direction:column}
+.m-active #config-view{min-height:0}.m-active .v2-shell{margin:0;min-height:0}
+.m-active .v2-context,.m-active .v2-folded .v2-context{grid-template-columns:58px minmax(0,1fr) 62px;gap:6px;padding:0 0 8px;align-items:center}
+.m-active #v2-team-toggle{font-size:12px;padding:6px;min-height:38px}.m-active #m-files-button{display:block;font-size:12px;padding:6px;min-height:38px}
+.m-active .v2-team-name{display:block;min-width:0;font-size:0}.m-active .v2-team-name input{width:100%;max-width:none;font-size:14px;min-height:38px;padding:7px 9px}
+.m-active #v2-counts,.m-active #v2-clone-team{display:none!important}
+.m-active .v2-columns,.m-active .v2-folded .v2-columns{display:flex!important;flex:1;min-height:0;min-width:0;gap:0}
+.m-active .v2-work{width:100%;min-height:0!important;height:auto;flex:1;padding:8px;border-radius:12px;overflow:hidden}
+.m-active .v2-frozen{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;margin-bottom:6px;padding:0}
+.m-active #v2-role-tabs{display:none}.m-active #m-role-control{display:block;grid-column:1;grid-row:1;min-width:0}.m-active #m-role-select{font-size:14px;min-height:38px;width:100%;font-weight:600}
+.m-active #v2-frozen-class{grid-column:2;grid-row:1;gap:4px;margin:0;justify-self:end;align-self:center;flex-wrap:nowrap}
+.m-active .v2-class-badge{padding:4px;gap:3px;font-size:11px;min-width:0}.m-active .v2-class-badge img{width:20px;height:20px}.m-active .v2-class-badge span{font-size:10px}
+.m-active .v2-tab-actions{grid-column:1/-1;grid-row:2;display:flex;flex-direction:column;align-items:stretch;gap:6px;min-width:0}
+.m-active .v2-tab-actions .v2-sections{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;width:100%;margin:0;overflow:visible;border-bottom:1px solid var(--line)}
+.m-active .v2-frozen .v2-sections button{font-size:12px;padding:6px 0;min-height:38px;height:auto;border-radius:6px 6px 0 0;gap:0;white-space:nowrap;justify-content:center}
+.m-active .v2-sections .v2-icon{display:none}
+.m-active .v2-tab-actions .v2-work-toolbar{width:100%;min-width:0;min-height:0;display:flex;gap:6px;margin:0}
+.m-active .v2-work-toolbar .v2-search{flex:1;min-width:0;max-width:none;margin:0}.m-active #v2-search{font-size:13px;min-height:36px;padding:6px 8px}
+.m-active #v2-add{font-size:12px;min-height:36px;padding:6px 9px;white-space:nowrap}
+.m-active #v2-editor-panel{padding:4px 2px 16px 0;scrollbar-gutter:auto;overflow-x:hidden;touch-action:pan-y}
+.m-active #roles .entry{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0;margin:0;min-width:0}
+.m-active #roles .role-identity{grid-template-columns:1fr;margin-bottom:12px;gap:10px}.m-active #roles .role-identity>label{grid-column:1!important}
+.m-active #roles .role-identity .v2-equipment{grid-column:1!important;justify-self:stretch;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.m-active .v2-equipment button{width:100%!important;min-width:0!important;min-height:70px!important;height:70px!important}.m-active .v2-equipment button img{max-height:40px}
+.m-active #roles .stat-grid,.m-active #roles .v2-potential-grid,.m-active #roles .v2-advanced{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.m-active #roles input,.m-active #roles select,.m-active #roles textarea{font-size:16px;min-height:40px;max-width:100%}.m-active #roles label{font-size:12px;min-width:0}
+.m-active #roles .v2-record-tools{padding:8px;gap:6px}.m-active .v2-record-tools strong{min-width:0;overflow-wrap:anywhere;font-size:14px}.m-active .v2-item-actions{gap:4px;flex:none}.m-active .v2-record-tools button{font-size:12px;padding:5px 8px;min-height:34px}
+.m-active #roles .v2-event-main,.m-active #roles .v2-buff-main,.m-active #roles .v2-buff-main.v2-buff-counted{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.m-active #roles .v2-event-main>label:first-child,.m-active #roles .v2-buff-main>label:first-child{grid-column:1/-1}
+.m-active #roles .v2-event-secondary,.m-active #roles .v2-buff-timing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.m-active #roles .v2-event-secondary>label{min-width:0;grid-column:auto!important}.m-active #roles .v2-event-secondary>label:first-child{grid-column:1/-1!important}
+.m-active #roles .v2-inline-extra{grid-template-columns:1fr!important;gap:10px}.m-active #roles .tag-editor{grid-column:1/-1!important;min-width:0}.m-active #roles .tag-list{flex-wrap:wrap}
+.m-active #m-quick-button{display:block;position:fixed;bottom:0;left:0;right:0;width:100%;height:calc(48px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);border-radius:12px 12px 0 0;z-index:12;background:var(--v2-top);border-color:var(--line);font-size:14px;font-weight:600;box-shadow:0 -3px 16px #0001}
+.m-active:not([data-view=config]) #m-quick-button{display:none}
+.m-active:not([data-view=config])>main{padding-bottom:12px!important}
+.m-active .v2-analysis-panel{padding:10px!important}.m-active .v2-analysis-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.m-active .v2-analysis-fields label{font-size:11px}.m-active .v2-analysis-fields input,.m-active .v2-analysis-fields select{font-size:16px}
+.m-active #summary-title{font-size:17px;padding:4px 0 8px}.m-active .v2-analysis-notes{display:none}.m-active .v2-analysis-scroll{padding-right:0;scrollbar-gutter:auto}
+.m-active .table-wrap{overflow-x:auto;overscroll-behavior-x:contain}.m-active #summary>.table-wrap>table{min-width:530px}.m-active #cumulative-breakdown table,.m-active #raid-results table{min-width:480px}
+.m-active #summary .damage-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.m-active .damage-chart .chart-head{margin:0 0 8px;gap:10px}.m-active .damage-chart .chart-head>label{flex-basis:130px}.m-active .v2-chart-heading p{font-size:11px}
+.m-active #compare-view,.m-active #rift-view{overflow-y:auto;min-height:0}.m-active #compare-view .toolbar{display:grid;grid-template-columns:1fr 1fr}.m-active #rift-view>.pair{grid-template-columns:1fr}.m-active #compare-view input,.m-active #rift-view input{font-size:16px}
+.m-active dialog:not(.m-drawer){width:calc(100vw - 16px)!important;max-width:calc(100vw - 16px)!important;max-height:90dvh;padding:12px}.m-active #v2-equip-results{max-height:24dvh}.m-active #v2-equip-preview{max-height:26dvh}
+}
+
+@media(max-width:900px){
+.m-active #roles .v2-potential-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.m-active #summary>.table-wrap>table{min-width:0;table-layout:fixed;font-size:11px}
+.m-active #summary>.table-wrap>table>thead th{font-size:10px;padding:7px 3px;overflow-wrap:anywhere}
+.m-active #summary>.table-wrap>table>thead th:nth-child(1){width:33%}
+.m-active #summary>.table-wrap>table>thead th:nth-child(2){width:23%}
+.m-active #summary>.table-wrap>table>thead th:nth-child(3){width:28%}
+.m-active #summary>.table-wrap>table>thead th:nth-child(4){width:16%}
+.m-active #summary>.table-wrap>table>tbody>tr>td,.m-active #summary>.table-wrap>table>tbody>tr>th{padding:6px 3px;overflow-wrap:anywhere}
+.m-active #summary .damage-toggle{font-size:12px;padding:5px 2px;min-height:36px;white-space:normal}
+.m-active #summary .v2-analysis-role{font-size:12px;padding:5px 2px;gap:5px}
+.m-active #summary .v2-analysis-role img{width:24px;height:28px}.m-active #summary .v2-analysis-role strong{min-width:0;overflow-wrap:anywhere}
+.m-active #cumulative-breakdown table,.m-active #raid-results table{min-width:0;font-size:12px;table-layout:fixed}
+.m-active #cumulative-breakdown th,.m-active #cumulative-breakdown td,.m-active #raid-results th,.m-active #raid-results td{padding:7px 4px;overflow-wrap:anywhere}
+.m-active #summary .total{font-size:15px;line-height:1.6}.m-active #raid-results .total{font-size:15px}
+.m-active #summary .damage-detail>td{padding:8px!important}.m-active #summary .damage-metrics dt{font-size:11px}.m-active #summary .damage-metrics dd{font-size:13px}
+.m-active #summary .damage-detail ul{padding-left:14px;font-size:12px}.m-active #summary .damage-detail h4{font-size:13px}
+}
+
+@media(max-width:900px){
+.m-active .v2-tab-actions{flex-wrap:nowrap}
+.m-active .v2-tab-actions .v2-sections,.m-active .v2-tab-actions .v2-work-toolbar{flex:0 0 auto}
+.m-active[data-mobile-section=stats] .v2-work-toolbar{display:none}
+}
+
+.m-identity-portrait{display:none}
+.m-active #roles .role-identity:has(.m-identity-portrait){grid-template-columns:64px minmax(0,1fr);column-gap:12px;align-items:start}
+.m-active #roles .role-identity:has(.m-identity-portrait)>label{grid-column:2!important}
+.m-active #roles .role-identity:has(.m-identity-portrait) .v2-equipment{grid-column:1/-1!important}
+.m-active .m-identity-portrait{display:flex;grid-column:1;grid-row:1/span 2;width:64px;height:84px;margin-top:22px;align-items:center;justify-content:center;background:var(--paper);border-radius:10px;overflow:hidden;font-size:24px;color:var(--muted)}
+.m-active .m-identity-portrait img{width:100%;height:100%;object-fit:contain}
+.m-active #roles .record>summary{display:block;padding:0;cursor:pointer;position:relative;list-style:none}
+.m-active #roles .record>summary::before,.m-active #roles .record>summary::marker,.m-active #roles .record>summary::-webkit-details-marker{display:none;content:''}
+.m-active #roles .record>summary::after{content:'▸';position:absolute;left:8px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--muted);pointer-events:none}
+.m-active #roles .record[open]>summary::after{content:'▾'}
+.m-active #roles .record>summary .v2-record-tools{padding-left:24px;margin:8px 0;display:flex;flex-wrap:wrap}
+.m-active #roles .record>summary .v2-record-name{min-width:0;flex:1;overflow-wrap:anywhere}
+.m-active #roles .record:not([open])>.entry{display:none!important}
+
+body:not(.m-active) .m-control{display:none!important}

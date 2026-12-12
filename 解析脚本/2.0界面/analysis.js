@@ -84,9 +84,10 @@ function v2AfterDamageSummary(result){
     const eventButton=row.querySelector('[data-damage-detail]');
     if(eventButton){const [index]=eventButton.dataset.damageDetail.split('-').map(Number);row.dataset.v2AnalysisOwner=String(index);row.classList.add('v2-analysis-event');const model=result.groups[index].events.find(event=>event.id===eventButton.dataset.damageDetail);const share=result.selectedTotal?100*model.total/result.selectedTotal:0;row.style.setProperty('--v2-row-share',Math.max(0,Math.min(100,share))+'%')}
     else if(row.classList.contains('damage-detail')){
-      row.dataset.v2AnalysisOwner=String(owner);const id=row.id.replace('damage-detail-',''),model=contributionEvents.get(id)?.event;
-      row.querySelectorAll('.damage-metrics > div').forEach(metric=>{const label=metric.querySelector('dt').textContent;if(['潜能倍率加成','条件追加倍率','伤害基础'].includes(label)||(model?.hit.damageStat==='defense'?['局内攻击力','局内百分比攻击力']:['局内防御力']).includes(label))metric.remove()});
-      if(model?.hit.damageStat==='defense'){const metric=document.createElement('div');metric.innerHTML='<dt>局内百分比防御力</dt><dd>'+pct(model.hit.defensePercent)+'</dd>';row.querySelector('.damage-metrics').append(metric)}
+      row.dataset.v2AnalysisOwner=String(owner);
+      row.querySelectorAll('.damage-metrics > div').forEach(metric=>{
+        if(['潜能倍率加成','条件追加倍率'].includes(metric.querySelector('dt').textContent))metric.remove();
+      });
     }else{
       owner++;row.classList.add('v2-analysis-event');row.style.setProperty('--v2-row-share',(result.selectedTotal?Math.max(0,Math.min(100,100*result.groups[owner].total/result.selectedTotal)):0)+'%');const cell=row.querySelector('th');if(!cell)continue;const image=v2Portrait(state.roles[owner]);cell.innerHTML=`<button type="button" class="v2-analysis-role" data-v2-analysis-role="${owner}" aria-expanded="true"><span class="v2-fold-arrow">▾</span>${image?`<img src="${image}" alt="">`:''}<strong>${escapeHtml(result.groups[owner].name)}小计</strong></button>`;
     }

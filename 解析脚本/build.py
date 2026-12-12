@@ -1,4 +1,4 @@
-"""Build a separate offline 2.0 UI while preserving the original calculator."""
+"""Build 2.1 at the existing local path to retain browser storage."""
 import json
 import re
 from pathlib import Path
@@ -69,6 +69,8 @@ mobile_ui=Path(__file__).parent/'手机界面'
 source=source.replace('</head>','<style id="czn-responsive-mobile">'+(mobile_ui/'mobile.css').read_text(encoding='utf-8')+'</style></head>')
 source=source.replace('</body>','<script id="czn-mobile-interactions">'+(mobile_ui/'mobile.js').read_text(encoding='utf-8')+'</script></body>')
 
-target=ROOT/'CycleDamage-2.0.html' 
+from runtime_v21 import upgrade
+source=upgrade(source)
+target=ROOT/'CycleDamage-2.1.html' 
 target.write_text(source,encoding='utf-8')
 print('Built',target.name,'with',len(portraits),'embedded portraits')

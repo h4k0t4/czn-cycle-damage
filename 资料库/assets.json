@@ -19430,50 +19430,26 @@
         "effects": [
           {
             "id": "519b44d2-996d-4184-9bb4-b64128c033cb",
-            "sourceKey": "client-effect:partnerPassives:30091_c1_lv1:description:add:伤害量:self:基于防御,条件：搭档主战员的消耗卡牌被消耗或发动时:0",
+            "sourceKey": "custom:e0d02edf-87f7-47fd-ac92-5976b4ba4d65",
             "effect": {
-              "key": "client-effect:partnerPassives:30091_c1_lv1:description:add:伤害量:self:基于防御,条件：搭档主战员的消耗卡牌被消耗或发动时:0",
-              "name": "真麻烦（艾希雅） · 伤害量",
+              "key": "custom:e0d02edf-87f7-47fd-ac92-5976b4ba4d65",
+              "name": "真麻烦（艾希雅）",
               "type": "base",
               "amount": 20,
               "scope": "self",
+              "mode": "fixed",
+              "layers": 1,
               "coverage": 100,
               "tags": [
                 "基于防御",
                 "卡牌伤害"
               ],
-              "note": "搭档主战员的防御力提升16%。\n搭档主战员的消耗卡牌被消耗或发动时，其下1张发动的攻击卡牌基于防御的伤害量提升20%。（不可叠加）",
+              "note": "",
               "source": "核对页新增"
             },
             "application": "default",
             "stacking": "nonstack",
-            "condition": "",
-            "sourceSnapshot": {
-              "type": "base",
-              "amount": 20,
-              "scope": "self",
-              "tags": [
-                "基于防御",
-                "卡牌伤害"
-              ],
-              "conditionText": "搭档主战员的消耗卡牌被消耗或发动时，其下1张发动的攻击卡牌基于防御的",
-              "isConditionalReference": true,
-              "isPerUnitCoefficient": false,
-              "name": "真麻烦（艾希雅） · 伤害量",
-              "key": "client-effect:partnerPassives:30091_c1_lv1:description:add:伤害量:self:基于防御,条件：搭档主战员的消耗卡牌被消耗或发动时:0",
-              "source": "伙伴等级被动",
-              "sourceId": "30091_c1_lv1",
-              "originalConditionTags": [
-                "条件：搭档主战员的消耗卡牌被消耗或发动时"
-              ],
-              "coverage": 100,
-              "note": "搭档主战员的防御力提升16%。\n搭档主战员的消耗卡牌被消耗或发动时，其下1张发动的攻击卡牌基于防御的伤害量提升20%。（不可叠加）",
-              "requiresManualSetup": false,
-              "referenceText": "搭档主战员的防御力提升16%。\n搭档主战员的消耗卡牌被消耗或发动时，其下1张发动的攻击卡牌基于防御的伤害量提升20%。（不可叠加）",
-              "sourceEntryId": "partnerPassives:30091_c1_lv1:description",
-              "finalReview": "user-library-2026-12-11",
-              "reviewRowId": "正式增益:client-effect:partnerPassives:30091_c1_lv1:description:add:伤害量:self:基于防御,条件：搭档主战员的消耗卡牌被消耗或发动时:0"
-            }
+            "condition": ""
           }
         ]
       },
@@ -20117,6 +20093,109 @@
             "condition": ""
           }
         ]
+      },
+      "card:c_30047_uni3_rsp3": {
+        "status": "pending",
+        "note": "",
+        "effects": [
+          {
+            "id": "912c7a05-a2ce-4a51-87e9-f82a4f48069f",
+            "sourceKey": "custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6",
+            "sourceSnapshot": {
+              "key": "custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6",
+              "name": "锻刃",
+              "type": "base",
+              "amount": 20,
+              "scope": "self",
+              "mode": "layers",
+              "layers": 3,
+              "coverage": 100,
+              "tags": [
+                "基于防御",
+                "卡牌伤害"
+              ],
+              "note": "不确定是不是全队",
+              "source": "核对页新增",
+              "finalReview": "user-library-2026-12-11",
+              "reviewRowId": "本次新增增益:custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6"
+            },
+            "effect": {
+              "key": "custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6",
+              "name": "锻刃",
+              "type": "base",
+              "amount": 20,
+              "scope": "self",
+              "mode": "layers",
+              "layers": 3,
+              "coverage": 100,
+              "tags": [
+                "基于防御",
+                "卡牌伤害"
+              ],
+              "note": "不确定是不是全队",
+              "source": "核对页新增",
+              "finalReview": "user-library-2026-12-11",
+              "reviewRowId": "本次新增增益:custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6"
+            },
+            "application": "default",
+            "stacking": "sum",
+            "condition": ""
+          }
+        ]
+      },
+      "card:c_30047_uni3_rsp4": {
+        "status": "pending",
+        "note": "",
+        "effects": [
+          {
+            "id": "235d9d59-8370-4b91-b408-df78f3456633",
+            "sourceKey": "custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6",
+            "sourceSnapshot": {
+              "key": "custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6",
+              "name": "锻刃",
+              "type": "base",
+              "amount": 20,
+              "scope": "self",
+              "mode": "layers",
+              "layers": 3,
+              "coverage": 100,
+              "tags": [
+                "基于防御",
+                "卡牌伤害"
+              ],
+              "note": "不确定是不是全队",
+              "source": "核对页新增",
+              "finalReview": "user-library-2026-12-11",
+              "reviewRowId": "本次新增增益:custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6"
+            },
+            "effect": {
+              "key": "custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6",
+              "name": "锻刃",
+              "type": "base",
+              "amount": 20,
+              "scope": "self",
+              "mode": "layers",
+              "layers": 3,
+              "coverage": 100,
+              "tags": [
+                "基于防御",
+                "卡牌伤害"
+              ],
+              "note": "不确定是不是全队",
+              "source": "核对页新增",
+              "finalReview": "user-library-2026-12-11",
+              "reviewRowId": "本次新增增益:custom:1093ca0c-3ad4-494c-83f4-02e9b8c737f6"
+            },
+            "application": "default",
+            "stacking": "sum",
+            "condition": ""
+          }
+        ]
+      },
+      "card:c_30047_uni3_rsp5": {
+        "status": "pending",
+        "note": "",
+        "effects": []
       }
     },
     "equipmentDefaults": {
@@ -20626,7 +20705,7 @@
       },
       "30047": {
         "weapon": {
-          "id": "eq_nih_010",
+          "id": "eq_nih_011",
           "tier": "5"
         },
         "armor": {

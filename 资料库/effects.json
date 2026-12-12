@@ -11670,5 +11670,21 @@
     "requiresManualSetup": true,
     "finalReview": "user-library-2026-12-11",
     "reviewRowId": "正式增益:assault-candidate:eq_pub_ca_010:s5:0"
+  },
+  {
+    "key": "custom:e0d02edf-87f7-47fd-ac92-5976b4ba4d65",
+    "name": "真麻烦（艾希雅）",
+    "type": "base",
+    "amount": 20,
+    "scope": "self",
+    "mode": "fixed",
+    "layers": 1,
+    "coverage": 100,
+    "tags": [
+      "基于防御",
+      "卡牌伤害"
+    ],
+    "note": "",
+    "source": "核对页新增"
   }
 ]

@@ -153,7 +153,7 @@ function v2Boot(){
   v2UI.ready=true;
   const nav=document.querySelector('.workspace-nav');
   const brand=document.createElement('div');brand.className='v2-brand';brand.innerHTML=v2Icon('star')+'<span>卡厄思梦境循环伤害计算器</span><small>2.0</small>';nav.prepend(brand);
-  const navTitles={config:['team','队伍编辑'],damage:['chart','伤害分析'],compare:['compare','配队对比'],rift:['rift','S5大龟裂得分']};
+  const navTitles={config:['team','队伍编辑'],damage:['chart','伤害分析'],compare:['compare','配队对比'],rift:['rift','大龟裂得分']};
   nav.querySelectorAll('[data-view-target]').forEach(button=>{const [icon,label]=navTitles[button.dataset.viewTarget];button.innerHTML=v2Icon(icon)+`<span>${label}</span>`});
   document.querySelectorAll('[data-v2-section]').forEach(button=>{const label={stats:'出伤面板',cards:'卡组构筑',events:'伤害事件',buffs:'存档增益'}[button.dataset.v2Section];button.innerHTML=v2Icon(button.dataset.v2Section)+`<span>${label}</span>`});
   // The original trigger and dialog must both live outside the hidden config view.

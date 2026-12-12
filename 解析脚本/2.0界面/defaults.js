@@ -19,6 +19,11 @@ function v2SyncDefaults(){
         const source=key+':'+instance+':'+binding.id,effect=structuredClone(binding.effect);
         effect.v2Stacking=binding.stacking??(['layers','growth'].includes(effect.mode)?'sum':'nonstack');
         effect.v2DefaultCopies=effect.v2Stacking==='sum'?copies:(copies>0?1:0);
+        // Store editable total stacks. Fixed and growth effects still scale by copies.
+        if(effect.v2Stacking==='sum' && buffMode(effect)==='layers'){
+          effect.layers=(effect.layers??1)*copies;
+          effect.v2DefaultCopies=1;
+        }
         if(/^潜能07[·・\s]/.test(effect.name))effect.v2ExclusiveGroup='potential07:'+effect.type;
         effect.v2DefaultSource={key:source,signature:JSON.stringify([binding,copies])};wanted.set(source,effect);
       }
@@ -31,6 +36,15 @@ function v2SyncDefaults(){
       const signature=effect.v2DefaultSource.signature;
       if(existing){
         // Card quantity follows the deck; edited amplitude, scope, coverage and tags remain editable.
+        // Older saves stored per-card stacks. Migrate both the value and its edit baseline once.
+        if(buffMode(effect)==='layers' && effect.v2Stacking==='sum'){
+          for(const entry of [existing,existing.v2DefaultBaseline]){
+            if(entry && buffMode(entry)==='layers' && entry.v2DefaultCopies>1){
+              entry.layers=(entry.layers??1)*entry.v2DefaultCopies;
+              entry.v2DefaultCopies=1;
+            }
+          }
+        }
         existing.v2DefaultCopies=effect.v2DefaultCopies;
         if(existing.v2DefaultSource.signature!==signature){
           const baseline=existing.v2DefaultBaseline??{};

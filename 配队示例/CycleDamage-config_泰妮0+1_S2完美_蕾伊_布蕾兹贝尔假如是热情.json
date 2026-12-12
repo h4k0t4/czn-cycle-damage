@@ -1,0 +1,1938 @@
+{
+  "format": "czn-cycle-damage",
+  "version": 1,
+  "state": {
+    "cycles": 8,
+    "roles": [
+      {
+        "name": "泰妮0+1_S2完美",
+        "cards": [
+          {
+            "id": "b554d958-d24e-4393-a6b4-9c373e17d8f6",
+            "name": "音乐开始",
+            "copies": 1,
+            "libraryId": "c_1069_srt4",
+            "versionId": "c_1069_srt4_rsp5",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "a57c6428-dd70-47d5-96d3-991b4f298a9c",
+            "name": "检查声音",
+            "copies": 2,
+            "category": "character",
+            "libraryId": "c_1069_srt2",
+            "versionId": "c_1069_srt2",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "ba0fea10-d1ff-4c7b-98db-fcf6b4e71aeb",
+            "name": "聚光灯",
+            "copies": 1,
+            "libraryId": "c_1069_uni1",
+            "versionId": "c_1069_uni1_rsp4",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "6efcb2ea-eedc-4891-9d3c-e6165d2ba7e0",
+            "name": "安可",
+            "copies": 2,
+            "libraryId": "c_1069_uni3",
+            "versionId": "c_1069_uni3_rsp3",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "8db29611-1e88-44ee-b204-29d0015380bb",
+            "name": "安可",
+            "copies": 2,
+            "libraryId": "c_1069_uni3",
+            "versionId": "c_1069_uni3_rsp1",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "5dc99103-0ff3-4800-a121-4df34302f408",
+            "name": "回应呼唤",
+            "copies": 1,
+            "libraryId": "c_1069_uni2",
+            "versionId": "c_1069_uni2_rsp1",
+            "category": "character",
+            "v2RecordClosed": false
+          }
+        ],
+        "events": [
+          {
+            "name": "琶音0",
+            "cardId": "derived:c_1069_cre6",
+            "rate": 90,
+            "count": 1,
+            "tags": [
+              "基础攻击",
+              "卡牌伤害",
+              "热情",
+              "0费",
+              "费用≤1",
+              "节奏卡牌",
+              "基础卡牌",
+              "琶音",
+              "衍生卡牌"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "start",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "0费",
+              "费用≤1",
+              "节奏卡牌",
+              "基础攻击",
+              "基础卡牌",
+              "琶音",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"derived:c_1069_cre6\",\"c_1069_cre6\",\"c_1069_cre6\",\"节奏：琶音\",[\"节奏卡牌\"]]",
+            "weakness": true,
+            "v2RecordClosed": true
+          },
+          {
+            "name": "琶音1",
+            "cardId": "derived:c_1069_cre7",
+            "rate": 120,
+            "count": 2,
+            "tags": [
+              "基础攻击",
+              "卡牌伤害",
+              "热情",
+              "1费",
+              "费用≤1",
+              "节奏卡牌",
+              "基础卡牌",
+              "琶音",
+              "衍生卡牌"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "start",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "1费",
+              "费用≤1",
+              "节奏卡牌",
+              "基础攻击",
+              "基础卡牌",
+              "琶音",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"derived:c_1069_cre7\",\"c_1069_cre7\",\"c_1069_cre7\",\"节奏：琶音\",[\"节奏卡牌\"]]",
+            "autoSourceName": "节奏：琶音",
+            "weakness": true,
+            "v2RecordClosed": true
+          },
+          {
+            "name": "琶音2",
+            "cardId": "derived:c_1069_cre8",
+            "rate": 240,
+            "count": 1,
+            "tags": [
+              "基础攻击",
+              "卡牌伤害",
+              "热情",
+              "2费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础卡牌",
+              "琶音",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "start",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "2费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础攻击",
+              "基础卡牌",
+              "琶音",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"derived:c_1069_cre8\",\"c_1069_cre8\",\"c_1069_cre8\",\"节奏：琶音\",[\"节奏卡牌\"]]",
+            "autoSourceName": "节奏：琶音",
+            "weakness": true,
+            "v2RecordClosed": true
+          },
+          {
+            "name": "琶音3",
+            "cardId": "derived:c_1069_cre9",
+            "rate": 300,
+            "count": 1,
+            "tags": [
+              "迅捷",
+              "基础攻击",
+              "卡牌伤害",
+              "热情",
+              "3费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础卡牌",
+              "琶音",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "start",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "3费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础攻击",
+              "基础卡牌",
+              "琶音",
+              "迅捷",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"derived:c_1069_cre9\",\"c_1069_cre9\",\"c_1069_cre9\",\"节奏：琶音\",[\"迅捷\",\"节奏卡牌\"]]",
+            "autoSourceName": "节奏：琶音",
+            "weakness": true,
+            "v2RecordClosed": true
+          },
+          {
+            "name": "琶音4",
+            "cardId": "derived:c_1069_cre10",
+            "rate": 480,
+            "count": 2,
+            "tags": [
+              "基础攻击",
+              "0费",
+              "Call&Response等效",
+              "迅捷",
+              "竞技场重铸 23",
+              "卡牌伤害",
+              "热情",
+              "4费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础卡牌",
+              "琶音",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "start",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "4费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础攻击",
+              "基础卡牌",
+              "琶音",
+              "迅捷",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"derived:c_1069_cre10\",\"c_1069_cre10\",\"c_1069_cre10\",\"节奏：琶音\",[\"迅捷\",\"节奏卡牌\"]]",
+            "autoSourceName": "节奏：琶音",
+            "weakness": true,
+            "v2RecordClosed": true
+          },
+          {
+            "name": "琶音5",
+            "cardId": "derived:c_1069_cre11",
+            "rate": 540,
+            "count": 8,
+            "tags": [
+              "基础攻击",
+              "0费",
+              "Call&Response等效",
+              "迅捷",
+              "竞技场重铸 23",
+              "卡牌伤害",
+              "热情",
+              "5费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础卡牌",
+              "琶音",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "start",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "5费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础攻击",
+              "基础卡牌",
+              "琶音",
+              "迅捷",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"derived:c_1069_cre11\",\"c_1069_cre11\",\"c_1069_cre11\",\"节奏：琶音\",[\"迅捷\",\"节奏卡牌\"]]",
+            "autoSourceName": "节奏：琶音",
+            "weakness": true,
+            "v2RecordClosed": true
+          },
+          {
+            "name": "琶音5-脆弱",
+            "cardId": "derived:c_1069_cre11",
+            "rate": 540,
+            "count": 4,
+            "tags": [
+              "基础攻击",
+              "0费",
+              "脆弱",
+              "Call&Response等效",
+              "迅捷",
+              "竞技场重铸 23",
+              "卡牌伤害",
+              "热情",
+              "5费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础卡牌",
+              "琶音",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "start",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "5费",
+              "费用≥2",
+              "节奏卡牌",
+              "基础攻击",
+              "基础卡牌",
+              "琶音",
+              "迅捷",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"derived:c_1069_cre11\",\"c_1069_cre11\",\"c_1069_cre11\",\"节奏：琶音\",[\"迅捷\",\"节奏卡牌\"]]",
+            "weakness": true,
+            "v2RecordClosed": true
+          },
+          {
+            "name": "安可",
+            "cardId": "8db29611-1e88-44ee-b204-29d0015380bb",
+            "rate": 120,
+            "count": 2,
+            "tags": [
+              "卡牌伤害",
+              "热情",
+              "1费",
+              "费用≤1",
+              "安可"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "1费",
+              "费用≤1",
+              "安可"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"8db29611-1e88-44ee-b204-29d0015380bb\",\"c_1069_uni3\",\"c_1069_uni3_rsp1\",\"安可\",[]]",
+            "autoSourceName": "安可",
+            "weakness": true,
+            "v2RecordClosed": true
+          },
+          {
+            "name": "回应呼唤",
+            "cardId": "5dc99103-0ff3-4800-a121-4df34302f408",
+            "rate": 250,
+            "count": 1,
+            "tags": [
+              "迅捷",
+              "节奏卡牌",
+              "卡牌伤害",
+              "热情",
+              "1费",
+              "费用≤1",
+              "回应呼唤"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "1费",
+              "费用≤1",
+              "回应呼唤",
+              "迅捷"
+            ],
+            "v2CardTagSignature": "[5,\"泰妮\",\"5dc99103-0ff3-4800-a121-4df34302f408\",\"c_1069_uni2\",\"c_1069_uni2_rsp1\",\"回应呼唤\",[\"迅捷\"]]",
+            "autoSourceName": "回应呼唤",
+            "weakness": true,
+            "v2RecordClosed": true
+          }
+        ],
+        "buffs": [
+          {
+            "name": "全民偶像",
+            "source": "泰妮EGO",
+            "type": "base",
+            "amount": 7,
+            "scope": "self",
+            "coverage": 100,
+            "tags": [
+              "节奏卡牌"
+            ],
+            "mode": "layers",
+            "onlyTurn": "2-10",
+            "layers": 7,
+            "key": "user-final-effect:15",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:1069:role:fd34eddc-a18d-48af-b335-3d830058a34e",
+              "signature": "[{\"id\":\"fd34eddc-a18d-48af-b335-3d830058a34e\",\"sourceKey\":\"user-final-effect:15\",\"effect\":{\"name\":\"全民偶像\",\"source\":\"泰妮EGO\",\"type\":\"base\",\"amount\":7,\"scope\":\"self\",\"coverage\":100,\"tags\":[\"节奏卡牌\"],\"mode\":\"layers\",\"onlyTurn\":\"2-10\",\"layers\":7,\"key\":\"user-final-effect:15\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "name": "全民偶像",
+              "source": "泰妮EGO",
+              "type": "base",
+              "amount": 7,
+              "scope": "self",
+              "coverage": 100,
+              "tags": [
+                "节奏卡牌"
+              ],
+              "mode": "layers",
+              "onlyTurn": "2-10",
+              "layers": 7,
+              "key": "user-final-effect:15",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:1069:role:fd34eddc-a18d-48af-b335-3d830058a34e",
+                "signature": "[{\"id\":\"fd34eddc-a18d-48af-b335-3d830058a34e\",\"sourceKey\":\"user-final-effect:15\",\"effect\":{\"name\":\"全民偶像\",\"source\":\"泰妮EGO\",\"type\":\"base\",\"amount\":7,\"scope\":\"self\",\"coverage\":100,\"tags\":[\"节奏卡牌\"],\"mode\":\"layers\",\"onlyTurn\":\"2-10\",\"layers\":7,\"key\":\"user-final-effect:15\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "name": "阿莉娅登上舞台（阿莉娅）",
+            "source": "伙伴等级被动",
+            "type": "base",
+            "amount": 4,
+            "scope": "self",
+            "coverage": 100,
+            "tags": [
+              "基础攻击"
+            ],
+            "note": "穿戴者的基本攻击伤害量依同名的基本攻击卡牌数量增加4%(最多24%)。",
+            "mode": "layers",
+            "layers": 6,
+            "key": "user-final-effect:2",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:1069:role:4724640c-75e2-46d7-a0c1-ab8099776895",
+              "signature": "[{\"id\":\"4724640c-75e2-46d7-a0c1-ab8099776895\",\"sourceKey\":\"user-final-effect:2\",\"effect\":{\"name\":\"阿莉娅登上舞台（阿莉娅）\",\"source\":\"伙伴等级被动\",\"type\":\"base\",\"amount\":4,\"scope\":\"self\",\"coverage\":100,\"tags\":[\"基础攻击\"],\"note\":\"穿戴者的基本攻击伤害量依同名的基本攻击卡牌数量增加4%(最多24%)。\",\"mode\":\"layers\",\"layers\":6,\"key\":\"user-final-effect:2\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "name": "阿莉娅登上舞台（阿莉娅）",
+              "source": "伙伴等级被动",
+              "type": "base",
+              "amount": 4,
+              "scope": "self",
+              "coverage": 100,
+              "tags": [
+                "基础攻击"
+              ],
+              "note": "穿戴者的基本攻击伤害量依同名的基本攻击卡牌数量增加4%(最多24%)。",
+              "mode": "layers",
+              "layers": 6,
+              "key": "user-final-effect:2",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:1069:role:4724640c-75e2-46d7-a0c1-ab8099776895",
+                "signature": "[{\"id\":\"4724640c-75e2-46d7-a0c1-ab8099776895\",\"sourceKey\":\"user-final-effect:2\",\"effect\":{\"name\":\"阿莉娅登上舞台（阿莉娅）\",\"source\":\"伙伴等级被动\",\"type\":\"base\",\"amount\":4,\"scope\":\"self\",\"coverage\":100,\"tags\":[\"基础攻击\"],\"note\":\"穿戴者的基本攻击伤害量依同名的基本攻击卡牌数量增加4%(最多24%)。\",\"mode\":\"layers\",\"layers\":6,\"key\":\"user-final-effect:2\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "critDamage",
+            "amount": 5,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "[渐升的旋律]：搭档主战员的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "渐升的旋律（阿莉娅）",
+            "key": "client-effect:partnerPassives:1070_c2_lv1:description:critDamage:暴击伤害:self::0",
+            "source": "伙伴等级被动",
+            "sourceId": "1070_c2_lv1",
+            "coverage": 100,
+            "note": "发动基础攻击卡牌时，搭档主战员获得[渐升的旋律#1]1。[渐升的旋律]：搭档主战员的暴击伤害+5%（最多叠加4层）",
+            "requiresManualSetup": false,
+            "referenceText": "发动基础攻击卡牌时，搭档主战员获得[渐升的旋律#1]1。\n[渐升的旋律]：搭档主战员的暴击伤害+5%（最多叠加4层）",
+            "sourceEntryId": "partnerPassives:1070_c2_lv1:description",
+            "mode": "layers",
+            "layers": 4,
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:1069:role:791c3ae4-b1c3-4dfd-b94d-4d34ffe8842d",
+              "signature": "[{\"id\":\"791c3ae4-b1c3-4dfd-b94d-4d34ffe8842d\",\"sourceKey\":\"client-effect:partnerPassives:1070_c2_lv1:description:critDamage:暴击伤害:self::0\",\"effect\":{\"type\":\"critDamage\",\"amount\":5,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[渐升的旋律]：搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"渐升的旋律（阿莉娅）\",\"key\":\"client-effect:partnerPassives:1070_c2_lv1:description:critDamage:暴击伤害:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"1070_c2_lv1\",\"coverage\":100,\"note\":\"发动基础攻击卡牌时，搭档主战员获得[渐升的旋律#1]1。[渐升的旋律]：搭档主战员的暴击伤害+5%（最多叠加4层）\",\"requiresManualSetup\":false,\"referenceText\":\"发动基础攻击卡牌时，搭档主战员获得[渐升的旋律#1]1。\\n[渐升的旋律]：搭档主战员的暴击伤害+5%（最多叠加4层）\",\"sourceEntryId\":\"partnerPassives:1070_c2_lv1:description\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critDamage",
+              "amount": 5,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "[渐升的旋律]：搭档主战员的",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "渐升的旋律（阿莉娅）",
+              "key": "client-effect:partnerPassives:1070_c2_lv1:description:critDamage:暴击伤害:self::0",
+              "source": "伙伴等级被动",
+              "sourceId": "1070_c2_lv1",
+              "coverage": 100,
+              "note": "发动基础攻击卡牌时，搭档主战员获得[渐升的旋律#1]1。[渐升的旋律]：搭档主战员的暴击伤害+5%（最多叠加4层）",
+              "requiresManualSetup": false,
+              "referenceText": "发动基础攻击卡牌时，搭档主战员获得[渐升的旋律#1]1。\n[渐升的旋律]：搭档主战员的暴击伤害+5%（最多叠加4层）",
+              "sourceEntryId": "partnerPassives:1070_c2_lv1:description",
+              "mode": "layers",
+              "layers": 4,
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:1069:role:791c3ae4-b1c3-4dfd-b94d-4d34ffe8842d",
+                "signature": "[{\"id\":\"791c3ae4-b1c3-4dfd-b94d-4d34ffe8842d\",\"sourceKey\":\"client-effect:partnerPassives:1070_c2_lv1:description:critDamage:暴击伤害:self::0\",\"effect\":{\"type\":\"critDamage\",\"amount\":5,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[渐升的旋律]：搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"渐升的旋律（阿莉娅）\",\"key\":\"client-effect:partnerPassives:1070_c2_lv1:description:critDamage:暴击伤害:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"1070_c2_lv1\",\"coverage\":100,\"note\":\"发动基础攻击卡牌时，搭档主战员获得[渐升的旋律#1]1。[渐升的旋律]：搭档主战员的暴击伤害+5%（最多叠加4层）\",\"requiresManualSetup\":false,\"referenceText\":\"发动基础攻击卡牌时，搭档主战员获得[渐升的旋律#1]1。\\n[渐升的旋律]：搭档主战员的暴击伤害+5%（最多叠加4层）\",\"sourceEntryId\":\"partnerPassives:1070_c2_lv1:description\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "critRate",
+            "amount": 6,
+            "scope": "self",
+            "tags": [],
+            "name": "精灵王的金冠",
+            "key": "client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_p_sec_006",
+            "coverage": 100,
+            "note": "自身暴击率+6%",
+            "requiresManualSetup": false,
+            "referenceText": "自身暴击率+6%",
+            "sourceEntryId": "equipment:eq_p_sec_006:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0",
+            "v2EquipmentSource": {
+              "slot": "armor",
+              "id": "eq_p_sec_006",
+              "key": "client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "critRate",
+            "amount": 10,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害",
+              "0费"
+            ],
+            "conditionText": "自身费用为0的攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "RFS-17",
+            "key": "client-effect:equipment:eq_pub_003:s5_description:critRate:暴击率:self:卡牌伤害,0费:0",
+            "source": "局内装备",
+            "sourceId": "eq_pub_003",
+            "coverage": 100,
+            "note": "自身费用为0的攻击卡牌暴击率+10%",
+            "requiresManualSetup": false,
+            "referenceText": "自身费用为0的攻击卡牌暴击率+10%",
+            "sourceEntryId": "equipment:eq_pub_003:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_pub_003:s5_description:critRate:暴击率:self:卡牌伤害,0费:0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_pub_003",
+              "key": "client-effect:equipment:eq_pub_003:s5_description:critRate:暴击率:self:卡牌伤害,0费:0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "atkPercent",
+            "amount": 12,
+            "scope": "self",
+            "tags": [],
+            "name": "深绿桎梏 · 攻击力",
+            "key": "client-effect:equipment:eq_sec_013:s5_description:atkPercent:攻击力:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_sec_013",
+            "coverage": 100,
+            "note": "自身攻击力+12%，防御力+12%",
+            "requiresManualSetup": false,
+            "referenceText": "自身攻击力+12%，防御力+12%",
+            "sourceEntryId": "equipment:eq_sec_013:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_sec_013:s5_description:atkPercent:攻击力:self::0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_sec_013",
+              "key": "client-effect:equipment:eq_sec_013:s5_description:atkPercent:攻击力:self::0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "defPercent",
+            "amount": 12,
+            "scope": "self",
+            "tags": [],
+            "name": "深绿桎梏 · 防御力",
+            "key": "client-effect:equipment:eq_sec_013:s5_description:defPercent:防御力:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_sec_013",
+            "coverage": 100,
+            "note": "自身攻击力+12%，防御力+12%",
+            "requiresManualSetup": false,
+            "referenceText": "自身攻击力+12%，防御力+12%",
+            "sourceEntryId": "equipment:eq_sec_013:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_sec_013:s5_description:defPercent:防御力:self::0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_sec_013",
+              "key": "client-effect:equipment:eq_sec_013:s5_description:defPercent:防御力:self::0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "name": "专属于你的阿莉娅",
+            "type": "base",
+            "amount": 20,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "基础攻击"
+            ],
+            "start": "current",
+            "note": "搭档主战员的基本攻击卡牌伤害量增加20%。",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:user-final-effect:14",
+            "onlyTurn": "2-8",
+            "mode": "fixed",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "赛斯的金甲虫",
+            "type": "base",
+            "amount": 20,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "基础攻击",
+              "卡牌伤害"
+            ],
+            "start": "current",
+            "mode": "fixed",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "Call&Response等效",
+            "type": "independent",
+            "amount": 16.67,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "Call&Response等效"
+            ],
+            "start": "current",
+            "mode": "fixed",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "安可-脆弱",
+            "type": "vulnerability",
+            "amount": 50,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "脆弱"
+            ],
+            "start": "current",
+            "mode": "fixed",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "竞技场重铸 23",
+            "type": "base",
+            "amount": 50,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "竞技场重铸 23"
+            ],
+            "start": "current",
+            "conditionText": "自身主动抽取自身攻击卡牌时，其1回合内",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "rr_arena_23",
+            "note": "自身主动抽取自身攻击卡牌时，其1回合内伤害总量提升50%",
+            "requiresManualSetup": false,
+            "referenceText": "自身主动抽取自身攻击卡牌时，其1回合内伤害总量提升50%",
+            "sourceEntryId": "engravingAndReforge:rr_arena_23:description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:engravingAndReforge:rr_arena_23:description:base:伤害总量:self:条件：自身主动抽取自身攻击卡牌时:0",
+            "originalConditionTags": [
+              "条件：自身主动抽取自身攻击卡牌时"
+            ],
+            "mode": "fixed",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "竞技场重铸 06",
+            "type": "base",
+            "amount": 20,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害"
+            ],
+            "start": "current",
+            "conditionText": "自身攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "rr_arena_06",
+            "note": "自身攻击卡牌伤害总量提升20%",
+            "requiresManualSetup": false,
+            "referenceText": "自身攻击卡牌伤害总量提升20%",
+            "sourceEntryId": "engravingAndReforge:rr_arena_06:description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:engravingAndReforge:rr_arena_06:description:base:伤害总量:self:卡牌伤害:0",
+            "mode": "fixed",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "竞技场重铸 14",
+            "type": "critRate",
+            "amount": 15,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "脆弱",
+              "卡牌伤害"
+            ],
+            "start": "current",
+            "conditionText": "对处于脆弱状态的敌人发动攻击卡牌时，自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "rr_arena_14",
+            "originalConditionTags": [
+              "条件：对处于脆弱状态的敌人发动攻击卡牌时"
+            ],
+            "note": "对处于脆弱状态的敌人发动攻击卡牌时，自身暴击率+15%",
+            "requiresManualSetup": false,
+            "referenceText": "对处于脆弱状态的敌人发动攻击卡牌时，自身暴击率+15%",
+            "sourceEntryId": "engravingAndReforge:rr_arena_14:description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:engravingAndReforge:rr_arena_14:description:critRate:暴击率:self:条件：对处于脆弱状态的敌人发动攻击卡牌时:0",
+            "mode": "fixed",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "神之锤-歌唱之剑",
+            "type": "atkPercent",
+            "amount": 15,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [],
+            "start": "current",
+            "mode": "fixed",
+            "v2RecordClosed": true
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:1069:role:fd34eddc-a18d-48af-b335-3d830058a34e": true,
+          "role:1069:role:4724640c-75e2-46d7-a0c1-ab8099776895": true,
+          "role:1069:role:791c3ae4-b1c3-4dfd-b94d-4d34ffe8842d": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "1069:weapon": true,
+          "1069:armor": true,
+          "1069:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_003",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "armor": {
+            "id": "eq_p_sec_006",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "1069"
+          },
+          "accessory": {
+            "id": "eq_sec_013",
+            "tier": "5",
+            "effectsLinked": true
+          }
+        },
+        "weaponAtk": 82,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "1069",
+        "atk": 962,
+        "partnerAtk": 16,
+        "crit": 57,
+        "critDamage": 192.7,
+        "element": 31,
+        "note": "0+1_S2完美",
+        "weakness": true,
+        "v2PotentialDefaultOwner": "1069",
+        "characterName": "泰妮"
+      },
+      {
+        "name": "蕾伊",
+        "cards": [
+          {
+            "id": "22adef15-3908-4e79-bef7-e131f7e266d8",
+            "name": "暗黑之刃",
+            "copies": 2,
+            "libraryId": "c_1056_srt1",
+            "versionId": "c_1056_srt1",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "a65b4b0c-bc6d-40f3-9bda-5cf3b3b5d4a3",
+            "name": "黑暗斩击",
+            "copies": 1,
+            "libraryId": "c_1056_srt4",
+            "versionId": "c_1056_srt4",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "6ccbc837-3f78-4650-a80a-d48bf396c659",
+            "name": "黑暗斩击",
+            "copies": 1,
+            "libraryId": "c_1056_srt4",
+            "versionId": "c_1056_srt4_rsp1",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "77a8bb7a-367b-45c6-b412-a97c695450a7",
+            "name": "黑暗斩击",
+            "copies": 1,
+            "libraryId": "c_1056_srt4",
+            "versionId": "c_1056_srt4_rsp5",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "dcdbe81b-b9e5-4707-b1bb-eddff0d483c0",
+            "name": "黑暗斩击",
+            "copies": 1,
+            "libraryId": "c_1056_srt4",
+            "versionId": "c_1056_srt4_rsp4",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "0eaf6685-391f-4cdb-b804-ea5ef42fa1e6",
+            "name": "点心时间",
+            "copies": 1,
+            "libraryId": "c_1056_uni2",
+            "versionId": "c_1056_uni2_rsp2",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "46408e39-b7b2-4c3e-8608-5d90c4e0ee3a",
+            "name": "装备包",
+            "copies": 2,
+            "libraryId": "card_ne_00026",
+            "versionId": "card_ne_00026",
+            "category": "neutral",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "68c95201-a5fa-4dc3-ae58-7d0e8e410521",
+            "name": "记忆：王国",
+            "copies": 1,
+            "libraryId": "card_ds05_a_b3_4_1",
+            "versionId": "card_ds05_a_b3_4_1",
+            "v2RecordClosed": false
+          }
+        ],
+        "events": [
+          {
+            "name": "黑暗斩击",
+            "cardId": "a65b4b0c-bc6d-40f3-9bda-5cf3b3b5d4a3",
+            "rate": 100,
+            "count": 1,
+            "tags": [
+              "卡牌伤害",
+              "虚无",
+              "1费",
+              "费用≤1",
+              "黑暗斩击",
+              "先导"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "虚无",
+              "1费",
+              "费用≤1",
+              "黑暗斩击",
+              "先导"
+            ],
+            "v2CardTagSignature": "[5,\"蕾伊\",\"a65b4b0c-bc6d-40f3-9bda-5cf3b3b5d4a3\",\"c_1056_srt4\",\"c_1056_srt4\",\"黑暗斩击\",[\"先导\"]]",
+            "autoSourceName": "黑暗斩击",
+            "v2RecordClosed": false
+          },
+          {
+            "name": "黑暗斩击",
+            "cardId": "6ccbc837-3f78-4650-a80a-d48bf396c659",
+            "rate": 150,
+            "count": 1,
+            "tags": [
+              "卡牌伤害",
+              "虚无",
+              "1费",
+              "费用≤1",
+              "黑暗斩击",
+              "先导"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "虚无",
+              "1费",
+              "费用≤1",
+              "黑暗斩击",
+              "先导"
+            ],
+            "v2CardTagSignature": "[5,\"蕾伊\",\"6ccbc837-3f78-4650-a80a-d48bf396c659\",\"c_1056_srt4\",\"c_1056_srt4_rsp1\",\"黑暗斩击\",[\"先导\"]]",
+            "autoSourceName": "黑暗斩击",
+            "v2RecordClosed": false
+          }
+        ],
+        "buffs": [
+          {
+            "type": "add",
+            "amount": 20,
+            "scope": "team",
+            "tags": [
+              "卡牌伤害"
+            ],
+            "conditionText": "己方攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "蕾伊 · E6",
+            "key": "client-effect:characterEgoBreaks:limit_1056_6:desc:add:伤害量:team:卡牌伤害:0",
+            "source": "角色EGO突破",
+            "sourceId": "limit_1056_6",
+            "coverage": 100,
+            "note": "己方攻击卡牌伤害量+20%。",
+            "requiresManualSetup": false,
+            "referenceText": "己方攻击卡牌伤害量+20%。",
+            "sourceEntryId": "characterEgoBreaks:limit_1056_6:desc",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:1056:role:18eb1b45-559a-4181-a4ba-53814d47e3bb",
+              "signature": "[{\"id\":\"18eb1b45-559a-4181-a4ba-53814d47e3bb\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_1056_6:desc:add:伤害量:team:卡牌伤害:0\",\"effect\":{\"type\":\"add\",\"amount\":20,\"scope\":\"team\",\"tags\":[\"卡牌伤害\"],\"conditionText\":\"己方攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕾伊 · E6\",\"key\":\"client-effect:characterEgoBreaks:limit_1056_6:desc:add:伤害量:team:卡牌伤害:0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_1056_6\",\"coverage\":100,\"note\":\"己方攻击卡牌伤害量+20%。\",\"requiresManualSetup\":false,\"referenceText\":\"己方攻击卡牌伤害量+20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_1056_6:desc\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "add",
+              "amount": 20,
+              "scope": "team",
+              "tags": [
+                "卡牌伤害"
+              ],
+              "conditionText": "己方攻击卡牌",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "蕾伊 · E6",
+              "key": "client-effect:characterEgoBreaks:limit_1056_6:desc:add:伤害量:team:卡牌伤害:0",
+              "source": "角色EGO突破",
+              "sourceId": "limit_1056_6",
+              "coverage": 100,
+              "note": "己方攻击卡牌伤害量+20%。",
+              "requiresManualSetup": false,
+              "referenceText": "己方攻击卡牌伤害量+20%。",
+              "sourceEntryId": "characterEgoBreaks:limit_1056_6:desc",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:1056:role:18eb1b45-559a-4181-a4ba-53814d47e3bb",
+                "signature": "[{\"id\":\"18eb1b45-559a-4181-a4ba-53814d47e3bb\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_1056_6:desc:add:伤害量:team:卡牌伤害:0\",\"effect\":{\"type\":\"add\",\"amount\":20,\"scope\":\"team\",\"tags\":[\"卡牌伤害\"],\"conditionText\":\"己方攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕾伊 · E6\",\"key\":\"client-effect:characterEgoBreaks:limit_1056_6:desc:add:伤害量:team:卡牌伤害:0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_1056_6\",\"coverage\":100,\"note\":\"己方攻击卡牌伤害量+20%。\",\"requiresManualSetup\":false,\"referenceText\":\"己方攻击卡牌伤害量+20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_1056_6:desc\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "type": "atkPercent",
+            "amount": 8,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "乱世之触",
+            "key": "client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0",
+            "source": "局内装备",
+            "sourceId": "eq_pub_039",
+            "coverage": 100,
+            "note": "己方攻击力+8%\n自身击败敌人时，压力最高的主战员压力减少2",
+            "requiresManualSetup": false,
+            "referenceText": "己方攻击力+8%\n自身击败敌人时，压力最高的主战员压力减少2",
+            "sourceEntryId": "equipment:eq_pub_039:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_pub_039",
+              "key": "client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0"
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "type": "growthBase",
+            "amount": 8,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "回合开始时己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "破碎核心",
+            "key": "client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0",
+            "source": "局内装备",
+            "sourceId": "eq_g05_007",
+            "coverage": 100,
+            "note": "回合开始时己方伤害总量提升8%（最多叠加3层）",
+            "requiresManualSetup": false,
+            "referenceText": "回合开始时己方伤害总量提升8%（最多叠加3层）",
+            "sourceEntryId": "equipment:eq_g05_007:s5_description",
+            "maxStacks": 3,
+            "start": "current",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0",
+            "sharedStackGroup": "破碎核心",
+            "sharedMaxStacks": 3,
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_g05_007",
+              "key": "client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0"
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "key": "custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058",
+            "name": "黑暗斩击",
+            "type": "base",
+            "amount": 100,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "基础攻击",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_1056_srt4:a65b4b0c-bc6d-40f3-9bda-5cf3b3b5d4a3:688f67f8-f73e-46b4-b2fa-1f13bb0440f1",
+              "signature": "[{\"id\":\"688f67f8-f73e-46b4-b2fa-1f13bb0440f1\",\"sourceKey\":\"custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058\",\"effect\":{\"key\":\"custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058\",\"name\":\"黑暗斩击\",\"type\":\"base\",\"amount\":100,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058\",\"name\":\"黑暗斩击\",\"type\":\"base\",\"amount\":100,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058",
+              "name": "黑暗斩击",
+              "type": "base",
+              "amount": 100,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "基础攻击",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_1056_srt4:a65b4b0c-bc6d-40f3-9bda-5cf3b3b5d4a3:688f67f8-f73e-46b4-b2fa-1f13bb0440f1",
+                "signature": "[{\"id\":\"688f67f8-f73e-46b4-b2fa-1f13bb0440f1\",\"sourceKey\":\"custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058\",\"effect\":{\"key\":\"custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058\",\"name\":\"黑暗斩击\",\"type\":\"base\",\"amount\":100,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058\",\"name\":\"黑暗斩击\",\"type\":\"base\",\"amount\":100,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:1c1c6cd4-b8d7-4f76-9c0d-948169f7d058\"}},1]"
+              }
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "key": "custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e",
+            "name": "黑暗斩击I",
+            "type": "base",
+            "amount": 150,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "基础攻击",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_1056_srt4_rsp1:6ccbc837-3f78-4650-a80a-d48bf396c659:d8dd0e17-72e6-46c6-914c-7e4f55f32b37",
+              "signature": "[{\"id\":\"d8dd0e17-72e6-46c6-914c-7e4f55f32b37\",\"sourceKey\":\"custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e\",\"effect\":{\"key\":\"custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e\",\"name\":\"黑暗斩击I\",\"type\":\"base\",\"amount\":150,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e\",\"name\":\"黑暗斩击I\",\"type\":\"base\",\"amount\":150,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e",
+              "name": "黑暗斩击I",
+              "type": "base",
+              "amount": 150,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "基础攻击",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_1056_srt4_rsp1:6ccbc837-3f78-4650-a80a-d48bf396c659:d8dd0e17-72e6-46c6-914c-7e4f55f32b37",
+                "signature": "[{\"id\":\"d8dd0e17-72e6-46c6-914c-7e4f55f32b37\",\"sourceKey\":\"custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e\",\"effect\":{\"key\":\"custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e\",\"name\":\"黑暗斩击I\",\"type\":\"base\",\"amount\":150,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e\",\"name\":\"黑暗斩击I\",\"type\":\"base\",\"amount\":150,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:20393c8e-1f09-4745-a8f0-e64aa2ff7c1e\"}},1]"
+              }
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "key": "custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1",
+            "name": "黑暗斩击IV",
+            "type": "base",
+            "amount": 80,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "基础攻击",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_1056_srt4_rsp4:dcdbe81b-b9e5-4707-b1bb-eddff0d483c0:a4b47600-7151-4edf-bdd8-576f252cdce4",
+              "signature": "[{\"id\":\"a4b47600-7151-4edf-bdd8-576f252cdce4\",\"sourceKey\":\"custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1\",\"effect\":{\"key\":\"custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1\",\"name\":\"黑暗斩击IV\",\"type\":\"base\",\"amount\":80,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1\",\"name\":\"黑暗斩击IV\",\"type\":\"base\",\"amount\":80,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1",
+              "name": "黑暗斩击IV",
+              "type": "base",
+              "amount": 80,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "基础攻击",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_1056_srt4_rsp4:dcdbe81b-b9e5-4707-b1bb-eddff0d483c0:a4b47600-7151-4edf-bdd8-576f252cdce4",
+                "signature": "[{\"id\":\"a4b47600-7151-4edf-bdd8-576f252cdce4\",\"sourceKey\":\"custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1\",\"effect\":{\"key\":\"custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1\",\"name\":\"黑暗斩击IV\",\"type\":\"base\",\"amount\":80,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1\",\"name\":\"黑暗斩击IV\",\"type\":\"base\",\"amount\":80,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"基础攻击\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:4a1d72c6-0dd3-46eb-86cb-89e52662daf1\"}},1]"
+              }
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "name": "记忆：王国-全体攻击力",
+            "type": "atkPercent",
+            "amount": 6,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_a_b3_4_3",
+            "originalConditionTags": [
+              "条件：若发动2次原费用大于等于3的攻击卡牌"
+            ],
+            "note": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则己方攻击力+6%\n（每回合1次，每场战斗2次）",
+            "requiresManualSetup": false,
+            "referenceText": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则己方攻击力+6%\n（每回合1次，每场战斗2次）",
+            "sourceEntryId": "seasonMemory:card_ds05_a_b3_4_3:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_a_b3_4_3:desc:atkPercent:攻击力:team:条件：若发动2次原费用大于等于3的攻击卡牌:0",
+            "v2RecordClosed": false
+          },
+          {
+            "type": "atkPercent",
+            "amount": 10,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "记忆：王国-自身攻击力",
+            "key": "memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0",
+            "source": "赛季记忆",
+            "sourceId": "card_ds05_a_b3_4_1",
+            "originalConditionTags": [
+              "条件：若发动2次原费用大于等于3的攻击卡牌"
+            ],
+            "coverage": 100,
+            "note": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身攻击力+10%\n（每回合1次，每场战斗2次）",
+            "requiresManualSetup": false,
+            "referenceText": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身攻击力+10%\n（每回合1次，每场战斗2次）",
+            "sourceEntryId": "seasonMemory:card_ds05_a_b3_4_1:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "start": "current",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:card_ds05_a_b3_4_1:68c95201-a5fa-4dc3-ae58-7d0e8e410521:memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0",
+              "signature": "[{\"id\":\"memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0\",\"sourceKey\":\"client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0\",\"effect\":{\"type\":\"atkPercent\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"记忆：王国-自身攻击力\",\"key\":\"memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0\",\"source\":\"赛季记忆\",\"sourceId\":\"card_ds05_a_b3_4_1\",\"originalConditionTags\":[\"条件：若发动2次原费用大于等于3的攻击卡牌\"],\"coverage\":100,\"note\":\"1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身攻击力+10%\\n（每回合1次，每场战斗2次）\",\"requiresManualSetup\":false,\"referenceText\":\"1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身攻击力+10%\\n（每回合1次，每场战斗2次）\",\"sourceEntryId\":\"seasonMemory:card_ds05_a_b3_4_1:desc\",\"finalReview\":\"user-library-2026-12-11\",\"mode\":\"growth\",\"start\":\"current\",\"maxStacks\":2,\"reviewRowId\":\"正式增益:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"默认按覆盖率估算；可在存档增益调整触发次数／成长／覆盖率\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "atkPercent",
+              "amount": 10,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "记忆：王国-自身攻击力",
+              "key": "memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0",
+              "source": "赛季记忆",
+              "sourceId": "card_ds05_a_b3_4_1",
+              "originalConditionTags": [
+                "条件：若发动2次原费用大于等于3的攻击卡牌"
+              ],
+              "coverage": 100,
+              "note": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身攻击力+10%\n（每回合1次，每场战斗2次）",
+              "requiresManualSetup": false,
+              "referenceText": "1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身攻击力+10%\n（每回合1次，每场战斗2次）",
+              "sourceEntryId": "seasonMemory:card_ds05_a_b3_4_1:desc",
+              "finalReview": "user-library-2026-12-11",
+              "mode": "growth",
+              "start": "current",
+              "maxStacks": 2,
+              "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:card_ds05_a_b3_4_1:68c95201-a5fa-4dc3-ae58-7d0e8e410521:memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0",
+                "signature": "[{\"id\":\"memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0\",\"sourceKey\":\"client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0\",\"effect\":{\"type\":\"atkPercent\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"记忆：王国-自身攻击力\",\"key\":\"memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0\",\"source\":\"赛季记忆\",\"sourceId\":\"card_ds05_a_b3_4_1\",\"originalConditionTags\":[\"条件：若发动2次原费用大于等于3的攻击卡牌\"],\"coverage\":100,\"note\":\"1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身攻击力+10%\\n（每回合1次，每场战斗2次）\",\"requiresManualSetup\":false,\"referenceText\":\"1回合内，若发动2次原费用大于等于3的攻击卡牌，则自身攻击力+10%\\n（每回合1次，每场战斗2次）\",\"sourceEntryId\":\"seasonMemory:card_ds05_a_b3_4_1:desc\",\"finalReview\":\"user-library-2026-12-11\",\"mode\":\"growth\",\"start\":\"current\",\"maxStacks\":2,\"reviewRowId\":\"正式增益:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"默认按覆盖率估算；可在存档增益调整触发次数／成长／覆盖率\"},1]"
+              }
+            },
+            "v2RecordClosed": false
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 7,
+        "potentialUnique": 7,
+        "potentialNeutral": 7,
+        "v2DefaultSeen": {
+          "role:1056:role:18eb1b45-559a-4181-a4ba-53814d47e3bb": true,
+          "card:c_1056_srt4:a65b4b0c-bc6d-40f3-9bda-5cf3b3b5d4a3:688f67f8-f73e-46b4-b2fa-1f13bb0440f1": true,
+          "card:c_1056_srt4_rsp1:6ccbc837-3f78-4650-a80a-d48bf396c659:d8dd0e17-72e6-46c6-914c-7e4f55f32b37": true,
+          "card:c_1056_srt4_rsp4:dcdbe81b-b9e5-4707-b1bb-eddff0d483c0:a4b47600-7151-4edf-bdd8-576f252cdce4": true,
+          "card:card_ds05_a_b3_4_1:68c95201-a5fa-4dc3-ae58-7d0e8e410521:memory-default:card_ds05_a_b3_4_1:client-effect:seasonMemory:card_ds05_a_b3_4_1:desc:atkPercent:攻击力:self:条件：若发动2次原费用大于等于3的攻击卡牌:0": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "1056:weapon": true,
+          "1056:armor": true,
+          "1056:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_039",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "1056"
+          },
+          "armor": {
+            "id": "eq_pub_020",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "1056"
+          },
+          "accessory": {
+            "id": "eq_g05_007",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "1056"
+          }
+        },
+        "weaponAtk": 90,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "1056",
+        "atk": 475,
+        "def": 302,
+        "partnerDef": 15,
+        "crit": 8.9,
+        "critDamage": 142.3,
+        "v2PotentialDefaultOwner": "1056",
+        "characterName": "蕾伊"
+      },
+      {
+        "name": "布蕾兹贝尔假如是热情",
+        "cards": [
+          {
+            "id": "71a78f7c-18ad-432c-b45e-3479a2bda0ba",
+            "name": "星火燎原",
+            "copies": 1,
+            "libraryId": "c_30136_srt4",
+            "versionId": "c_30136_srt4_rsp1",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "c6348dde-cf06-4130-8184-ebf7c09f58f6",
+            "name": "星火燎原",
+            "copies": 1,
+            "category": "character",
+            "libraryId": "c_30136_srt4",
+            "versionId": "c_30136_srt4_rsp2",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "40585244-4697-45c2-88d5-61792de4ce51",
+            "name": "星火燎原",
+            "copies": 2,
+            "libraryId": "c_30136_srt4",
+            "versionId": "c_30136_srt4_rsp5",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "e3e021ba-ead8-49a7-867d-b478580b07b9",
+            "name": "苍焰吐息",
+            "copies": 2,
+            "category": "character",
+            "libraryId": "c_30136_srt2",
+            "versionId": "c_30136_srt2",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "b62a984a-fdb8-4dbb-94ee-23bbd1880f9b",
+            "name": "引火",
+            "copies": 1,
+            "libraryId": "c_30136_uni3",
+            "versionId": "c_30136_uni3_rsp1",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "0ba07016-6f9d-4569-a59d-cb61bde95d8a",
+            "name": "焰息相触",
+            "copies": 1,
+            "libraryId": "c_30136_uni1",
+            "versionId": "c_30136_uni1_rsp5",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "28cedeaf-f7c2-4cd7-9152-e9c17a4a3384",
+            "name": "弗蕾雅的祝福",
+            "copies": 1,
+            "libraryId": "c_30136_uni2",
+            "versionId": "c_30136_uni2",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "3f258fc3-3912-48d0-8684-49eedb49758a",
+            "name": "灼灼焰影",
+            "copies": 1,
+            "libraryId": "c_30136_uni4",
+            "versionId": "c_30136_uni4",
+            "category": "character",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "832b2de0-a65c-4678-bd88-38531ebe2257",
+            "name": "坚守荣光",
+            "copies": 1,
+            "libraryId": "card_ne_00020",
+            "versionId": "card_ne_00020",
+            "category": "neutral",
+            "v2RecordClosed": false
+          },
+          {
+            "id": "482abe68-4128-4087-8c60-1a0322c1d133",
+            "name": "记忆：强制",
+            "copies": 1,
+            "libraryId": "card_ds05_b_c2_4_1",
+            "versionId": "card_ds05_b_c2_4_3",
+            "category": "special",
+            "v2RecordClosed": false
+          }
+        ],
+        "events": [],
+        "buffs": [
+          {
+            "key": "custom:4398e0f2-b640-44e5-844a-c28ae8495937",
+            "name": "潜能07·暴击伤害提升",
+            "type": "critDamage",
+            "amount": 10,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2ExclusiveGroup": "potential07:critDamage",
+            "v2DefaultSource": {
+              "key": "role:30136:role:59e9a346-a532-47d6-8576-ea282cca2c37",
+              "signature": "[{\"id\":\"59e9a346-a532-47d6-8576-ea282cca2c37\",\"sourceKey\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"effect\":{\"key\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"name\":\"潜能07·暴击伤害提升\",\"type\":\"critDamage\",\"amount\":10,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:4398e0f2-b640-44e5-844a-c28ae8495937",
+              "name": "潜能07·暴击伤害提升",
+              "type": "critDamage",
+              "amount": 10,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2ExclusiveGroup": "potential07:critDamage",
+              "v2DefaultSource": {
+                "key": "role:30136:role:59e9a346-a532-47d6-8576-ea282cca2c37",
+                "signature": "[{\"id\":\"59e9a346-a532-47d6-8576-ea282cca2c37\",\"sourceKey\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"effect\":{\"key\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"name\":\"潜能07·暴击伤害提升\",\"type\":\"critDamage\",\"amount\":10,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "key": "custom:91d295b3-154b-46fc-8802-93fd008e638d",
+            "name": "星火燎原II",
+            "type": "base",
+            "amount": 40,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "卡牌伤害",
+              "热情"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_srt4_rsp2:c6348dde-cf06-4130-8184-ebf7c09f58f6:b7ed66f9-0e94-409a-b42b-6b8457cba3c0",
+              "signature": "[{\"id\":\"b7ed66f9-0e94-409a-b42b-6b8457cba3c0\",\"sourceKey\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"effect\":{\"key\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"name\":\"星火燎原II\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"name\":\"星火燎原II\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:91d295b3-154b-46fc-8802-93fd008e638d\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:91d295b3-154b-46fc-8802-93fd008e638d",
+              "name": "星火燎原II",
+              "type": "base",
+              "amount": 40,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "正义",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_srt4_rsp2:c6348dde-cf06-4130-8184-ebf7c09f58f6:b7ed66f9-0e94-409a-b42b-6b8457cba3c0",
+                "signature": "[{\"id\":\"b7ed66f9-0e94-409a-b42b-6b8457cba3c0\",\"sourceKey\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"effect\":{\"key\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"name\":\"星火燎原II\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"name\":\"星火燎原II\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:91d295b3-154b-46fc-8802-93fd008e638d\"}},1]"
+              }
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "key": "custom:596db119-1100-4a0f-a49f-397f64e66c7d",
+            "name": "熔解",
+            "type": "vulnerability",
+            "amount": 15,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "热情",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:e0015f56-fdda-4f45-9b90-202e11e99bd8",
+              "signature": "[{\"id\":\"e0015f56-fdda-4f45-9b90-202e11e99bd8\",\"sourceKey\":\"custom:596db119-1100-4a0f-a49f-397f64e66c7d\",\"effect\":{\"key\":\"custom:596db119-1100-4a0f-a49f-397f64e66c7d\",\"name\":\"熔解\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:596db119-1100-4a0f-a49f-397f64e66c7d",
+              "name": "熔解",
+              "type": "vulnerability",
+              "amount": 15,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "正义",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:e0015f56-fdda-4f45-9b90-202e11e99bd8",
+                "signature": "[{\"id\":\"e0015f56-fdda-4f45-9b90-202e11e99bd8\",\"sourceKey\":\"custom:596db119-1100-4a0f-a49f-397f64e66c7d\",\"effect\":{\"key\":\"custom:596db119-1100-4a0f-a49f-397f64e66c7d\",\"name\":\"熔解\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            },
+            "onlyTurn": "1-8",
+            "v2RecordClosed": false
+          },
+          {
+            "key": "custom:d053bce6-1f11-4243-8359-3074f6391ce0",
+            "name": "过熔",
+            "type": "vulnerability",
+            "amount": 15,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "热情",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:cd3805d6-2873-43bf-bfb1-411b3472083e",
+              "signature": "[{\"id\":\"cd3805d6-2873-43bf-bfb1-411b3472083e\",\"sourceKey\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"effect\":{\"key\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"name\":\"过熔\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"name\":\"过熔\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:d053bce6-1f11-4243-8359-3074f6391ce0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:d053bce6-1f11-4243-8359-3074f6391ce0",
+              "name": "过熔",
+              "type": "vulnerability",
+              "amount": 15,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "正义",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:cd3805d6-2873-43bf-bfb1-411b3472083e",
+                "signature": "[{\"id\":\"cd3805d6-2873-43bf-bfb1-411b3472083e\",\"sourceKey\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"effect\":{\"key\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"name\":\"过熔\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"name\":\"过熔\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:d053bce6-1f11-4243-8359-3074f6391ce0\"}},1]"
+              }
+            },
+            "onlyTurn": "2-8",
+            "v2RecordClosed": false
+          },
+          {
+            "key": "custom:c962ac31-5753-4159-b5ee-4f71b20805ca",
+            "name": "灼灼焰影",
+            "type": "base",
+            "amount": 20,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [],
+            "note": "E1",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:ec56f623-b918-4b36-8dc8-94f39c079947",
+              "signature": "[{\"id\":\"ec56f623-b918-4b36-8dc8-94f39c079947\",\"sourceKey\":\"custom:c962ac31-5753-4159-b5ee-4f71b20805ca\",\"effect\":{\"key\":\"custom:c962ac31-5753-4159-b5ee-4f71b20805ca\",\"name\":\"灼灼焰影\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"E1\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:c962ac31-5753-4159-b5ee-4f71b20805ca",
+              "name": "灼灼焰影",
+              "type": "base",
+              "amount": 30,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [],
+              "note": "E1",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:ec56f623-b918-4b36-8dc8-94f39c079947",
+                "signature": "[{\"id\":\"ec56f623-b918-4b36-8dc8-94f39c079947\",\"sourceKey\":\"custom:c962ac31-5753-4159-b5ee-4f71b20805ca\",\"effect\":{\"key\":\"custom:c962ac31-5753-4159-b5ee-4f71b20805ca\",\"name\":\"灼灼焰影\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"E1\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "key": "custom:749998d4-51d3-45d2-890b-8c75132261ef",
+            "name": "灼灼焰影·正义",
+            "type": "base",
+            "amount": 20,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "热情",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4",
+              "signature": "[{\"id\":\"6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4\",\"sourceKey\":\"custom:749998d4-51d3-45d2-890b-8c75132261ef\",\"effect\":{\"key\":\"custom:749998d4-51d3-45d2-890b-8c75132261ef\",\"name\":\"灼灼焰影·正义\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:749998d4-51d3-45d2-890b-8c75132261ef",
+              "name": "灼灼焰影·正义",
+              "type": "base",
+              "amount": 30,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "正义",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4",
+                "signature": "[{\"id\":\"6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4\",\"sourceKey\":\"custom:749998d4-51d3-45d2-890b-8c75132261ef\",\"effect\":{\"key\":\"custom:749998d4-51d3-45d2-890b-8c75132261ef\",\"name\":\"灼灼焰影·正义\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "type": "critDamage",
+            "amount": 20,
+            "scope": "team",
+            "tags": [
+              "卡牌伤害",
+              "唯一"
+            ],
+            "conditionText": "己方唯一攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "符文纹样锤",
+            "key": "client-effect:equipment:eq_ds05_001:s5_description:critDamage:暴击伤害:team:卡牌伤害:0",
+            "source": "局内装备",
+            "sourceId": "eq_ds05_001",
+            "coverage": 100,
+            "note": "己方唯一攻击卡牌暴击伤害+20%（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "己方唯一攻击卡牌暴击伤害+20%（不可叠加）",
+            "sourceEntryId": "equipment:eq_ds05_001:s5_description",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_ds05_001:s5_description:critDamage:暴击伤害:team:卡牌伤害:0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_ds05_001",
+              "key": "client-effect:equipment:eq_ds05_001:s5_description:critDamage:暴击伤害:team:卡牌伤害:0"
+            },
+            "v2Stacking": "nonstack",
+            "v2RecordClosed": false
+          },
+          {
+            "type": "atkPercent",
+            "amount": 3,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "通过自身卡牌或EGO技能获得行动点时，1回合内己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "终极指令",
+            "key": "client-effect:equipment:eq_g05_008:s5_description:atkPercent:攻击力:team:条件：通过自身卡牌或EGO技能获得行动点时:0",
+            "source": "局内装备",
+            "sourceId": "eq_g05_008",
+            "originalConditionTags": [
+              "条件：通过自身卡牌或EGO技能获得行动点时"
+            ],
+            "coverage": 100,
+            "note": "通过自身卡牌或EGO技能获得行动点时，1回合内己方攻击力+3%（最多叠加6层）",
+            "requiresManualSetup": false,
+            "referenceText": "通过自身卡牌或EGO技能获得行动点时，1回合内己方攻击力+3%（最多叠加6层）",
+            "sourceEntryId": "equipment:eq_g05_008:s5_description",
+            "mode": "layers",
+            "layers": 6,
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_g05_008:s5_description:atkPercent:攻击力:team:条件：通过自身卡牌或EGO技能获得行动点时:0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_g05_008",
+              "key": "client-effect:equipment:eq_g05_008:s5_description:atkPercent:攻击力:team:条件：通过自身卡牌或EGO技能获得行动点时:0"
+            },
+            "v2RecordClosed": false
+          },
+          {
+            "name": "黑铅之戒（薇薇安） · 伤害总量",
+            "type": "base",
+            "amount": 20,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "卡牌伤害",
+              "热情战员"
+            ],
+            "start": "current",
+            "conditionText": "搭档主战员的卡牌凝聚大于等于4层时，正义属性的己方攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "30137_c1_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员的卡牌凝聚大于等于4层时"
+            ],
+            "note": "搭档主战员的防御力提升16%。搭档主战员的卡牌凝聚大于等于4层时，正义属性的己方攻击卡牌伤害总量提升20%。（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员的防御力提升16%。\n搭档主战员的卡牌凝聚大于等于4层时，正义属性的己方攻击卡牌伤害总量提升20%。（不可叠加）",
+            "sourceEntryId": "partnerPassives:30137_c1_lv1:description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:partnerPassives:30137_c1_lv1:description:base:伤害总量:team:卡牌伤害,条件：搭档主战员的卡牌凝聚大于等于4层时:0",
+            "mode": "fixed",
+            "v2RecordClosed": false
+          },
+          {
+            "name": "黑铅之戒（薇薇安）",
+            "type": "critRate",
+            "amount": 6,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "热情战员"
+            ],
+            "start": "current",
+            "conditionText": "搭档主战员正义卡牌凝聚叠加时，1回合内正义属性的己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "30137_c2_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员正义卡牌凝聚叠加时"
+            ],
+            "note": "搭档主战员正义卡牌凝聚叠加时，1回合内正义属性的己方暴击率+6%。(不可叠加)",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员正义卡牌凝聚叠加时，1回合内正义属性的己方暴击率+6%。(不可叠加)",
+            "sourceEntryId": "partnerPassives:30137_c2_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:partnerPassives:30137_c2_lv1:description:critRate:暴击率:team:条件：搭档主战员正义卡牌凝聚叠加时:0",
+            "v2RecordClosed": false
+          },
+          {
+            "name": "记忆：强制-全体攻击力",
+            "type": "atkPercent",
+            "amount": 6,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "基础卡牌叠加时，己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_b_c2_4_3",
+            "originalConditionTags": [
+              "条件：基础卡牌叠加时"
+            ],
+            "note": "基础卡牌叠加时，己方攻击力+6%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "requiresManualSetup": false,
+            "referenceText": "基础卡牌叠加时，己方攻击力+6%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "sourceEntryId": "seasonMemory:card_ds05_b_c2_4_3:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:atkPercent:攻击力:team:条件：基础卡牌叠加时:0",
+            "v2RecordClosed": false
+          },
+          {
+            "name": "记忆：强制-全体总量-常驻",
+            "type": "base",
+            "amount": 15,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_b_c2_4_4",
+            "note": "基础卡牌叠加时，己方伤害总量提升8%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "requiresManualSetup": false,
+            "referenceText": "基础卡牌叠加时，己方伤害总量提升8%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "sourceEntryId": "seasonMemory:card_ds05_b_c2_4_4:desc",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_b_c2_4_4:desc:base:伤害总量:team::0",
+            "v2RecordClosed": false
+          },
+          {
+            "name": "光荣主宰 · 4件套",
+            "type": "base",
+            "amount": 5,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "生成或发动带消耗词条的技能卡牌时，己方的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "set_public_025",
+            "originalConditionTags": [
+              "条件：生成或发动带消耗词条的技能卡牌时"
+            ],
+            "note": "生成或发动带消耗词条的技能卡牌时，己方的伤害总量提升5%（最高15%）",
+            "requiresManualSetup": false,
+            "referenceText": "生成或发动带消耗词条的技能卡牌时，己方的伤害总量提升5%（最高15%）",
+            "sourceEntryId": "memorySets:set_public_025:set4_description",
+            "mode": "layers",
+            "layers": 3,
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:memorySets:set_public_025:set4_description:base:伤害总量:team:条件：生成或发动带消耗词条的技能卡牌时:0",
+            "v2RecordClosed": false
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:30136:role:59e9a346-a532-47d6-8576-ea282cca2c37": true,
+          "role:30136:role:f13901f1-8f9e-4048-8697-e0586a14e3d1": true,
+          "card:c_30136_srt4_rsp2:c6348dde-cf06-4130-8184-ebf7c09f58f6:b7ed66f9-0e94-409a-b42b-6b8457cba3c0": true,
+          "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:e0015f56-fdda-4f45-9b90-202e11e99bd8": true,
+          "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:cd3805d6-2873-43bf-bfb1-411b3472083e": true,
+          "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:ec56f623-b918-4b36-8dc8-94f39c079947": true,
+          "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4": true,
+          "card:card_ds05_b_c2_4_3:482abe68-4128-4087-8c60-1a0322c1d133:memory-default:card_ds05_b_c2_4_3:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:atkPercent:攻击力:team:条件：基础卡牌叠加时:0": true,
+          "card:card_ds05_b_c2_4_3:482abe68-4128-4087-8c60-1a0322c1d133:memory-default:card_ds05_b_c2_4_3:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:base:伤害总量:team::0": true,
+          "role:30136:role:97769102-9e37-4613-a92c-14e630d30a04": true,
+          "role:30136:role:d0e7cfac-8e22-4a43-bc49-46bee4bf8c82": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "30136:weapon": true,
+          "30136:armor": true,
+          "30136:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_ds05_001",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "armor": {
+            "id": "eq_pub_023",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "accessory": {
+            "id": "eq_g05_008",
+            "tier": "5",
+            "effectsLinked": true
+          }
+        },
+        "weaponAtk": 82,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "30136",
+        "atk": 521,
+        "def": 377,
+        "crit": 4.7,
+        "critDamage": 134.3,
+        "partnerDef": 16,
+        "note": "假如是热情",
+        "v2PotentialDefaultOwner": "30136",
+        "characterName": "布蕾兹贝尔"
+      }
+    ],
+    "combat": {
+      "mode": "points",
+      "defense": 2100,
+      "correction": 0.36
+    }
+  }
+}

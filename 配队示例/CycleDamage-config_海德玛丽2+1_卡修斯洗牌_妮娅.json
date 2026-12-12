@@ -1,0 +1,1012 @@
+{
+  "format": "czn-cycle-damage",
+  "version": 1,
+  "state": {
+    "cycles": 8,
+    "roles": [
+      {
+        "name": "海德玛丽2+1",
+        "cards": [
+          {
+            "id": "f728fdbb-5ad7-49ba-aabe-ef24c51bf159",
+            "name": "展开极光",
+            "copies": 3,
+            "libraryId": "c_30093_uni3",
+            "versionId": "c_30093_uni3_rsp3",
+            "category": "character"
+          },
+          {
+            "id": "632877f0-61a0-4ab4-aab2-952b5486c8fd",
+            "name": "剑雨",
+            "copies": 1,
+            "libraryId": "c_30093_srt4",
+            "versionId": "c_30093_srt4_rsp1",
+            "category": "character"
+          },
+          {
+            "id": "2d2d2cc4-e249-4fcc-a9e7-e8ede09e506f",
+            "name": "展开极光",
+            "copies": 1,
+            "libraryId": "c_30093_uni3",
+            "versionId": "c_30093_uni3_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "5c32eb11-efaf-4ae4-b375-fce33de8c59a",
+            "name": "凝聚极光",
+            "copies": 1,
+            "libraryId": "c_30093_uni4",
+            "versionId": "c_30093_uni4",
+            "category": "character"
+          },
+          {
+            "id": "fc85da75-dc68-420f-841f-df320a222f96",
+            "name": "万众英雄",
+            "copies": 1,
+            "libraryId": "c_30093_uni1",
+            "versionId": "c_30093_uni1_rsp3",
+            "category": "character"
+          },
+          {
+            "id": "e534fdc2-aec0-463d-ba1a-684b3b220321",
+            "name": "人格面具",
+            "copies": 1,
+            "category": "special",
+            "libraryId": "card_ds03_eid_00003",
+            "versionId": "card_ds03_eid_00003"
+          }
+        ],
+        "events": [
+          {
+            "name": "剑雨",
+            "cardId": "632877f0-61a0-4ab4-aab2-952b5486c8fd",
+            "rate": 80,
+            "count": 2,
+            "tags": [
+              "卡牌伤害",
+              "热情",
+              "剑雨",
+              "1费",
+              "费用≤1"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "剑雨",
+              "1费",
+              "费用≤1"
+            ],
+            "v2CardTagSignature": "[2,\"海德玛丽\",\"632877f0-61a0-4ab4-aab2-952b5486c8fd\",\"c_30093_srt4\",\"c_30093_srt4_rsp1\",\"剑雨\"]",
+            "weakness": true
+          },
+          {
+            "name": "极光剑",
+            "cardId": "derived:c_30093_cre1",
+            "rate": 120,
+            "count": 28,
+            "tags": [
+              "卡牌伤害",
+              "热情",
+              "极光剑",
+              "1费",
+              "费用≤1",
+              "衍生卡牌",
+              "额外攻击"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "极光剑",
+              "1费",
+              "费用≤1",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[2,\"海德玛丽\",\"derived:c_30093_cre1\",\"c_30093_cre1\",\"c_30093_cre1\",\"极光剑\"]",
+            "weakness": true
+          },
+          {
+            "name": "灵魂律动",
+            "cardId": "",
+            "rate": 100,
+            "count": 34,
+            "tags": [
+              "额外攻击"
+            ]
+          },
+          {
+            "name": "洗牌爆发",
+            "cardId": "derived:c_30093_cre1",
+            "rate": 120,
+            "count": 188,
+            "tags": [
+              "卡牌伤害",
+              "热情",
+              "极光剑",
+              "1费",
+              "费用≤1",
+              "衍生卡牌",
+              "额外攻击"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "热情",
+              "极光剑",
+              "1费",
+              "费用≤1",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[2,\"海德玛丽\",\"derived:c_30093_cre1\",\"c_30093_cre1\",\"c_30093_cre1\",\"极光剑\"]",
+            "onlyTurn": "8",
+            "weakness": true
+          }
+        ],
+        "buffs": [
+          {
+            "type": "critDamage",
+            "amount": 20,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "[顺风]达到3时，搭档主战员的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "极光之翼（西尔维亚） · 暴击伤害",
+            "key": "client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30094_c2_lv1",
+            "originalConditionTags": [
+              "条件：[顺风]达到3时"
+            ],
+            "coverage": 100,
+            "note": "[顺风]达到3时，搭档主战员的暴击伤害+20%。\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）",
+            "requiresManualSetup": false,
+            "referenceText": "[顺风]达到3时，搭档主战员的暴击伤害+20%。\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）",
+            "sourceEntryId": "partnerPassives:30094_c2_lv1:description",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30093:role:099f3bb6-d9e2-4595-a272-2751bd4a5813",
+              "signature": "[{\"id\":\"099f3bb6-d9e2-4595-a272-2751bd4a5813\",\"sourceKey\":\"client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0\",\"effect\":{\"type\":\"critDamage\",\"amount\":20,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[顺风]达到3时，搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"极光之翼（西尔维亚） · 暴击伤害\",\"key\":\"client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30094_c2_lv1\",\"originalConditionTags\":[\"条件：[顺风]达到3时\"],\"coverage\":100,\"note\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"requiresManualSetup\":false,\"referenceText\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"sourceEntryId\":\"partnerPassives:30094_c2_lv1:description\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critDamage\",\"amount\":20,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[顺风]达到3时，搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"极光之翼（西尔维亚） · 暴击伤害\",\"key\":\"client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30094_c2_lv1\",\"originalConditionTags\":[\"条件：[顺风]达到3时\"],\"coverage\":100,\"note\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"requiresManualSetup\":false,\"referenceText\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"sourceEntryId\":\"partnerPassives:30094_c2_lv1:description\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critDamage",
+              "amount": 20,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "[顺风]达到3时，搭档主战员的",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "极光之翼（西尔维亚） · 暴击伤害",
+              "key": "client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30094_c2_lv1",
+              "originalConditionTags": [
+                "条件：[顺风]达到3时"
+              ],
+              "coverage": 100,
+              "note": "[顺风]达到3时，搭档主战员的暴击伤害+20%。\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）",
+              "requiresManualSetup": false,
+              "referenceText": "[顺风]达到3时，搭档主战员的暴击伤害+20%。\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）",
+              "sourceEntryId": "partnerPassives:30094_c2_lv1:description",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30093:role:099f3bb6-d9e2-4595-a272-2751bd4a5813",
+                "signature": "[{\"id\":\"099f3bb6-d9e2-4595-a272-2751bd4a5813\",\"sourceKey\":\"client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0\",\"effect\":{\"type\":\"critDamage\",\"amount\":20,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[顺风]达到3时，搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"极光之翼（西尔维亚） · 暴击伤害\",\"key\":\"client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30094_c2_lv1\",\"originalConditionTags\":[\"条件：[顺风]达到3时\"],\"coverage\":100,\"note\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"requiresManualSetup\":false,\"referenceText\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"sourceEntryId\":\"partnerPassives:30094_c2_lv1:description\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critDamage\",\"amount\":20,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[顺风]达到3时，搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"极光之翼（西尔维亚） · 暴击伤害\",\"key\":\"client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30094_c2_lv1\",\"originalConditionTags\":[\"条件：[顺风]达到3时\"],\"coverage\":100,\"note\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"requiresManualSetup\":false,\"referenceText\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"sourceEntryId\":\"partnerPassives:30094_c2_lv1:description\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30094_c2_lv1:description:critDamage:暴击伤害:self:条件：[顺风]达到3时:0\"}},1]"
+              }
+            }
+          },
+          {
+            "type": "add",
+            "amount": 15,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害",
+              "热情"
+            ],
+            "conditionText": "[顺风#1]：搭档主战员的热情攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "极光之翼（西尔维亚） · 伤害量",
+            "key": "client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30094_c2_lv1",
+            "coverage": 100,
+            "note": "[顺风]达到3时，搭档主战员的暴击伤害+20%。[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）",
+            "requiresManualSetup": false,
+            "referenceText": "[顺风]达到3时，搭档主战员的暴击伤害+20%。\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）",
+            "sourceEntryId": "partnerPassives:30094_c2_lv1:description",
+            "mode": "layers",
+            "layers": 3,
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30093:role:b629e586-7ea8-42f0-b33d-ea5f647b88d6",
+              "signature": "[{\"id\":\"b629e586-7ea8-42f0-b33d-ea5f647b88d6\",\"sourceKey\":\"client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0\",\"effect\":{\"type\":\"add\",\"amount\":15,\"scope\":\"self\",\"tags\":[\"卡牌伤害\",\"热情\"],\"conditionText\":\"[顺风#1]：搭档主战员的热情攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"极光之翼（西尔维亚） · 伤害量\",\"key\":\"client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30094_c2_lv1\",\"coverage\":100,\"note\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"requiresManualSetup\":false,\"referenceText\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"sourceEntryId\":\"partnerPassives:30094_c2_lv1:description\",\"mode\":\"layers\",\"layers\":3,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"add\",\"amount\":15,\"scope\":\"self\",\"tags\":[\"卡牌伤害\",\"热情\"],\"conditionText\":\"[顺风#1]：搭档主战员的热情攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"极光之翼（西尔维亚） · 伤害量\",\"key\":\"client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30094_c2_lv1\",\"coverage\":100,\"note\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"requiresManualSetup\":false,\"referenceText\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"sourceEntryId\":\"partnerPassives:30094_c2_lv1:description\",\"mode\":\"layers\",\"layers\":3,\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "add",
+              "amount": 15,
+              "scope": "self",
+              "tags": [
+                "卡牌伤害",
+                "热情"
+              ],
+              "conditionText": "[顺风#1]：搭档主战员的热情攻击卡牌",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "极光之翼（西尔维亚） · 伤害量",
+              "key": "client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30094_c2_lv1",
+              "coverage": 100,
+              "note": "[顺风]达到3时，搭档主战员的暴击伤害+20%。[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）",
+              "requiresManualSetup": false,
+              "referenceText": "[顺风]达到3时，搭档主战员的暴击伤害+20%。\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）",
+              "sourceEntryId": "partnerPassives:30094_c2_lv1:description",
+              "mode": "layers",
+              "layers": 3,
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30093:role:b629e586-7ea8-42f0-b33d-ea5f647b88d6",
+                "signature": "[{\"id\":\"b629e586-7ea8-42f0-b33d-ea5f647b88d6\",\"sourceKey\":\"client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0\",\"effect\":{\"type\":\"add\",\"amount\":15,\"scope\":\"self\",\"tags\":[\"卡牌伤害\",\"热情\"],\"conditionText\":\"[顺风#1]：搭档主战员的热情攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"极光之翼（西尔维亚） · 伤害量\",\"key\":\"client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30094_c2_lv1\",\"coverage\":100,\"note\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"requiresManualSetup\":false,\"referenceText\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"sourceEntryId\":\"partnerPassives:30094_c2_lv1:description\",\"mode\":\"layers\",\"layers\":3,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"add\",\"amount\":15,\"scope\":\"self\",\"tags\":[\"卡牌伤害\",\"热情\"],\"conditionText\":\"[顺风#1]：搭档主战员的热情攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"极光之翼（西尔维亚） · 伤害量\",\"key\":\"client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30094_c2_lv1\",\"coverage\":100,\"note\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"requiresManualSetup\":false,\"referenceText\":\"[顺风]达到3时，搭档主战员的暴击伤害+20%。\\n[顺风#1]：搭档主战员的热情攻击卡牌伤害量+15%（最多叠加3层）\",\"sourceEntryId\":\"partnerPassives:30094_c2_lv1:description\",\"mode\":\"layers\",\"layers\":3,\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30094_c2_lv1:description:add:伤害量:self:卡牌伤害,热情:0\"}},1]"
+              }
+            }
+          },
+          {
+            "type": "atkPercent",
+            "amount": 18,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "混沌之识",
+            "key": "client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_pub_038",
+            "coverage": 100,
+            "note": "自身攻击力+18%\n自身击破时，随机主战员压力减少1",
+            "requiresManualSetup": false,
+            "referenceText": "自身攻击力+18%\n自身击破时，随机主战员压力减少1",
+            "sourceEntryId": "equipment:eq_pub_038:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_pub_038",
+              "key": "client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0"
+            }
+          },
+          {
+            "type": "critRate",
+            "amount": 6,
+            "scope": "self",
+            "tags": [],
+            "name": "精灵王的金冠",
+            "key": "client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_p_sec_006",
+            "coverage": 100,
+            "note": "自身暴击率+6%",
+            "requiresManualSetup": false,
+            "referenceText": "自身暴击率+6%",
+            "sourceEntryId": "equipment:eq_p_sec_006:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0",
+            "v2EquipmentSource": {
+              "slot": "armor",
+              "id": "eq_p_sec_006",
+              "key": "client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0"
+            }
+          },
+          {
+            "type": "atkPercent",
+            "amount": 12,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "偶数回合自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "深绿黑夜 · 攻击力",
+            "key": "client-effect:equipment:eq_sec_012:s5_description:atkPercent:攻击力:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_sec_012",
+            "coverage": 100,
+            "note": "偶数回合自身攻击力+12%，防御力+8%",
+            "requiresManualSetup": false,
+            "referenceText": "偶数回合自身攻击力+12%，防御力+8%",
+            "sourceEntryId": "equipment:eq_sec_012:s5_description",
+            "mode": "fixed",
+            "onlyTurn": "2，4，6，8，10",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_sec_012:s5_description:atkPercent:攻击力:self::0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_sec_012",
+              "key": "client-effect:equipment:eq_sec_012:s5_description:atkPercent:攻击力:self::0"
+            }
+          },
+          {
+            "type": "defPercent",
+            "amount": 8,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "偶数回合自身攻击力+12%，",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "深绿黑夜 · 防御力",
+            "key": "client-effect:equipment:eq_sec_012:s5_description:defPercent:防御力:self:条件：偶数回合自身攻击力+12%:0",
+            "source": "局内装备",
+            "sourceId": "eq_sec_012",
+            "originalConditionTags": [
+              "条件：偶数回合自身攻击力+12%"
+            ],
+            "coverage": 100,
+            "note": "偶数回合自身攻击力+12%，防御力+8%",
+            "requiresManualSetup": false,
+            "referenceText": "偶数回合自身攻击力+12%，防御力+8%",
+            "sourceEntryId": "equipment:eq_sec_012:s5_description",
+            "mode": "fixed",
+            "onlyTurn": "2，4，6，8，10",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_sec_012:s5_description:defPercent:防御力:self:条件：偶数回合自身攻击力+12%:0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_sec_012",
+              "key": "client-effect:equipment:eq_sec_012:s5_description:defPercent:防御力:self:条件：偶数回合自身攻击力+12%:0"
+            }
+          },
+          {
+            "key": "custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6",
+            "name": "展开极光V",
+            "type": "add",
+            "amount": 50,
+            "scope": "self",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "极光剑"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30093_uni3_rsp5:2d2d2cc4-e249-4fcc-a9e7-e8ede09e506f:accdb493-2e11-4fdc-a9c3-19e0a6889bb0",
+              "signature": "[{\"id\":\"accdb493-2e11-4fdc-a9c3-19e0a6889bb0\",\"sourceKey\":\"custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6\",\"effect\":{\"key\":\"custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6\",\"name\":\"展开极光V\",\"type\":\"add\",\"amount\":50,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"极光剑\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6\",\"name\":\"展开极光V\",\"type\":\"add\",\"amount\":50,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"极光剑\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6",
+              "name": "展开极光V",
+              "type": "add",
+              "amount": 50,
+              "scope": "self",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "极光剑"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30093_uni3_rsp5:2d2d2cc4-e249-4fcc-a9e7-e8ede09e506f:accdb493-2e11-4fdc-a9c3-19e0a6889bb0",
+                "signature": "[{\"id\":\"accdb493-2e11-4fdc-a9c3-19e0a6889bb0\",\"sourceKey\":\"custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6\",\"effect\":{\"key\":\"custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6\",\"name\":\"展开极光V\",\"type\":\"add\",\"amount\":50,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"极光剑\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6\",\"name\":\"展开极光V\",\"type\":\"add\",\"amount\":50,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"极光剑\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:c9d38e6e-ab6d-4639-8e2a-b2ae113075b6\"}},1]"
+              }
+            }
+          },
+          {
+            "name": "人格面具（丢弃2）",
+            "type": "add",
+            "amount": 60,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害"
+            ],
+            "start": "current",
+            "mode": "layers",
+            "layers": 2
+          },
+          {
+            "name": "人格面具：暗之刻印30",
+            "type": "base",
+            "amount": 30,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害"
+            ],
+            "start": "current",
+            "note": "1回合内，自身攻击卡牌伤害总量提升30%",
+            "mode": "layers",
+            "layers": 2
+          },
+          {
+            "name": "光之刻印：额外伤害30",
+            "type": "add",
+            "amount": 90,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "额外攻击"
+            ],
+            "start": "current",
+            "conditionText": "己方主动生成5张或更多卡牌时，自身额外攻击",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "rr_lux_06",
+            "originalConditionTags": [
+              "条件：己方主动生成5张或更多卡牌时"
+            ],
+            "note": "己方主动生成5张或更多卡牌时，自身额外攻击伤害量+30%（每回合1次）",
+            "referenceText": "己方主动生成5张或更多卡牌时，自身额外攻击伤害量+30%（每回合1次）",
+            "sourceEntryId": "engravingAndReforge:rr_lux_06:description",
+            "mode": "growth",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:engravingAndReforge:rr_lux_06:description:add:伤害量:self:额外攻击,条件：己方主动生成5张或更多卡牌时:0"
+          },
+          {
+            "name": "英雄序曲 · 4件套",
+            "type": "critRate",
+            "amount": 15,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [],
+            "start": "current",
+            "conditionText": "丢弃自身热情、虚无属性攻击卡牌时，1回合内自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "set_public_026",
+            "originalConditionTags": [
+              "条件：丢弃自身热情、虚无属性攻击卡牌时"
+            ],
+            "note": "丢弃自身热情、虚无属性攻击卡牌时，1回合内自身暴击率+15%（最多15%，最多叠加2层）",
+            "requiresManualSetup": false,
+            "referenceText": "丢弃自身热情、虚无属性攻击卡牌时，1回合内自身暴击率+15%（最多15%，最多叠加2层）",
+            "sourceEntryId": "memorySets:set_public_026:set4_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:memorySets:set_public_026:set4_description:critRate:暴击率:self:条件：丢弃自身热情、虚无属性攻击卡牌时:0"
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:30093:role:099f3bb6-d9e2-4595-a272-2751bd4a5813": true,
+          "role:30093:role:b629e586-7ea8-42f0-b33d-ea5f647b88d6": true,
+          "card:c_30093_uni3_rsp5:2d2d2cc4-e249-4fcc-a9e7-e8ede09e506f:accdb493-2e11-4fdc-a9c3-19e0a6889bb0": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "30093:weapon": true,
+          "30093:armor": true,
+          "30093:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_038",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "armor": {
+            "id": "eq_p_sec_006",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "accessory": {
+            "id": "eq_sec_012",
+            "tier": "5",
+            "effectsLinked": true
+          }
+        },
+        "weaponAtk": 90,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "30093",
+        "atk": 950,
+        "partnerAtk": 16,
+        "crit": 47.9,
+        "critDamage": 188.6,
+        "extra": 41.5,
+        "element": 31,
+        "weakness": true,
+        "note": "2+1",
+        "characterName": "海德玛丽"
+      },
+      {
+        "name": "卡修斯洗牌",
+        "cards": [
+          {
+            "id": "2c07fd7a-f12b-4e4d-a371-c59bd592c28e",
+            "name": "魔术表演",
+            "copies": 1,
+            "libraryId": "c_1049_srt4",
+            "versionId": "c_1049_srt4_rsp4",
+            "category": "character"
+          },
+          {
+            "id": "044f0d82-1df2-40e1-8e13-c804ae385028",
+            "name": "恶魔骰子",
+            "copies": 3,
+            "libraryId": "c_1049_uni1",
+            "versionId": "c_1049_uni1",
+            "category": "character"
+          },
+          {
+            "id": "c7182e98-b1ff-4a97-b671-26743079f68c",
+            "name": "骰子戏法",
+            "copies": 1,
+            "libraryId": "c_1049_uni3",
+            "versionId": "c_1049_uni3_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "dc249760-4df8-4d9e-8d76-104c533a33d8",
+            "name": "记忆：埋怨",
+            "copies": 1,
+            "category": "special",
+            "libraryId": "card_ds05_a_b5_4_3",
+            "versionId": "card_ds05_a_b5_4_3"
+          }
+        ],
+        "events": [
+          {
+            "name": "恶魔骰子",
+            "cardId": "044f0d82-1df2-40e1-8e13-c804ae385028",
+            "rate": 160,
+            "count": 3,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "恶魔骰子",
+              "1费",
+              "费用≤1"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "恶魔骰子",
+              "1费",
+              "费用≤1"
+            ],
+            "v2CardTagSignature": "[2,\"卡修斯\",\"044f0d82-1df2-40e1-8e13-c804ae385028\",\"c_1049_uni1\",\"c_1049_uni1\",\"恶魔骰子\"]",
+            "weakness": false
+          }
+        ],
+        "buffs": [
+          {
+            "key": "custom:12bd2b4c-31dd-463b-926d-10d554b2c98f",
+            "name": "士气",
+            "type": "add",
+            "amount": 20,
+            "scope": "team",
+            "mode": "layers",
+            "layers": 11,
+            "coverage": 100,
+            "tags": [],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:1049:role:915576fb-f32d-46ca-96a0-42a3a4db1b02",
+              "signature": "[{\"id\":\"915576fb-f32d-46ca-96a0-42a3a4db1b02\",\"sourceKey\":\"custom:12bd2b4c-31dd-463b-926d-10d554b2c98f\",\"effect\":{\"key\":\"custom:12bd2b4c-31dd-463b-926d-10d554b2c98f\",\"name\":\"士气\",\"type\":\"add\",\"amount\":20,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":3,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"来自潜能07，默认100%覆盖率\",\"sourceSnapshot\":{\"key\":\"custom:12bd2b4c-31dd-463b-926d-10d554b2c98f\",\"name\":\"士气\",\"type\":\"add\",\"amount\":20,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:12bd2b4c-31dd-463b-926d-10d554b2c98f\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:12bd2b4c-31dd-463b-926d-10d554b2c98f",
+              "name": "士气",
+              "type": "add",
+              "amount": 20,
+              "scope": "team",
+              "mode": "layers",
+              "layers": 3,
+              "coverage": 100,
+              "tags": [],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:1049:role:915576fb-f32d-46ca-96a0-42a3a4db1b02",
+                "signature": "[{\"id\":\"915576fb-f32d-46ca-96a0-42a3a4db1b02\",\"sourceKey\":\"custom:12bd2b4c-31dd-463b-926d-10d554b2c98f\",\"effect\":{\"key\":\"custom:12bd2b4c-31dd-463b-926d-10d554b2c98f\",\"name\":\"士气\",\"type\":\"add\",\"amount\":20,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":3,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"来自潜能07，默认100%覆盖率\",\"sourceSnapshot\":{\"key\":\"custom:12bd2b4c-31dd-463b-926d-10d554b2c98f\",\"name\":\"士气\",\"type\":\"add\",\"amount\":20,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:12bd2b4c-31dd-463b-926d-10d554b2c98f\"}},1]"
+              }
+            }
+          },
+          {
+            "type": "atkPercent",
+            "amount": 8,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "乱世之触",
+            "key": "client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0",
+            "source": "局内装备",
+            "sourceId": "eq_pub_039",
+            "coverage": 100,
+            "note": "己方攻击力+8%\n自身击败敌人时，压力最高的主战员压力减少2",
+            "requiresManualSetup": false,
+            "referenceText": "己方攻击力+8%\n自身击败敌人时，压力最高的主战员压力减少2",
+            "sourceEntryId": "equipment:eq_pub_039:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_pub_039",
+              "key": "client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0"
+            }
+          },
+          {
+            "type": "growthBase",
+            "amount": 8,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "回合开始时己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "破碎核心",
+            "key": "client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0",
+            "source": "局内装备",
+            "sourceId": "eq_g05_007",
+            "coverage": 100,
+            "note": "回合开始时己方伤害总量提升8%（最多叠加3层）",
+            "requiresManualSetup": false,
+            "referenceText": "回合开始时己方伤害总量提升8%（最多叠加3层）",
+            "sourceEntryId": "equipment:eq_g05_007:s5_description",
+            "maxStacks": 3,
+            "start": "current",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0",
+            "sharedStackGroup": "破碎核心",
+            "sharedMaxStacks": 3,
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_g05_007",
+              "key": "client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0"
+            }
+          },
+          {
+            "name": "记忆：埋怨-全体攻击力",
+            "type": "atkPercent",
+            "amount": 6,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "1回合内，若丢弃3张攻击卡牌，则己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_a_b5_4_3",
+            "originalConditionTags": [
+              "条件：若丢弃3张攻击卡牌"
+            ],
+            "note": "1回合内，若丢弃3张攻击卡牌，则己方攻击力+6%\n（每回合1次，每场战斗2次）",
+            "requiresManualSetup": false,
+            "referenceText": "1回合内，若丢弃3张攻击卡牌，则己方攻击力+6%\n（每回合1次，每场战斗2次）",
+            "sourceEntryId": "seasonMemory:card_ds05_a_b5_4_3:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_a_b5_4_3:desc:atkPercent:攻击力:team:条件：若丢弃3张攻击卡牌:0"
+          },
+          {
+            "name": "光荣主宰 · 4件套",
+            "type": "base",
+            "amount": 5,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "生成或发动带消耗词条的技能卡牌时，己方的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "set_public_025",
+            "originalConditionTags": [
+              "条件：生成或发动带消耗词条的技能卡牌时"
+            ],
+            "note": "生成或发动带消耗词条的技能卡牌时，己方的伤害总量提升5%（最高15%）",
+            "requiresManualSetup": false,
+            "referenceText": "生成或发动带消耗词条的技能卡牌时，己方的伤害总量提升5%（最高15%）",
+            "sourceEntryId": "memorySets:set_public_025:set4_description",
+            "mode": "layers",
+            "layers": 3,
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:memorySets:set_public_025:set4_description:base:伤害总量:team:条件：生成或发动带消耗词条的技能卡牌时:0"
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 7,
+        "potentialUnique": 7,
+        "potentialNeutral": 7,
+        "v2DefaultSeen": {
+          "role:1049:role:915576fb-f32d-46ca-96a0-42a3a4db1b02": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "1049:weapon": true,
+          "1049:armor": true,
+          "1049:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_039",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "armor": {
+            "id": "eq_pub_020",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "accessory": {
+            "id": "eq_g05_007",
+            "tier": "5",
+            "effectsLinked": true
+          }
+        },
+        "weaponAtk": 90,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "1049",
+        "atk": 596,
+        "critDamage": 137.7,
+        "def": 288,
+        "partnerAtk": 1,
+        "note": "洗牌",
+        "weakness": false,
+        "characterName": "卡修斯"
+      },
+      {
+        "name": "妮娅",
+        "cards": [
+          {
+            "id": "8e6374ad-d335-4a94-8524-f89089bc67e3",
+            "name": "G和弦",
+            "copies": 1,
+            "libraryId": "c_1003_srt4",
+            "versionId": "c_1003_srt4_rsp1",
+            "category": "character"
+          },
+          {
+            "id": "98e24d1e-2aad-4e02-9d5b-0f313780f3bc",
+            "name": "灵魂律动",
+            "copies": 1,
+            "libraryId": "c_1003_uni2",
+            "versionId": "c_1003_uni2_rsp3",
+            "category": "character"
+          },
+          {
+            "id": "f6516da0-6b21-45b9-89c3-e81704aa8a3a",
+            "name": "灵魂律动",
+            "copies": 1,
+            "libraryId": "c_1003_uni2",
+            "versionId": "c_1003_uni2_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "02436b9f-9a3c-4e83-a74a-110b4ed1f059",
+            "name": "慢板",
+            "copies": 2,
+            "libraryId": "c_1003_uni3",
+            "versionId": "c_1003_uni3_rsp2",
+            "category": "character"
+          },
+          {
+            "id": "7db6d100-b87d-4982-8010-9ff6504ea0bb",
+            "name": "记忆：埋怨",
+            "copies": 1,
+            "libraryId": "card_ds05_a_b5_4_3",
+            "versionId": "card_ds05_a_b5_4_3",
+            "category": "special"
+          }
+        ],
+        "events": [],
+        "buffs": [
+          {
+            "type": "add",
+            "amount": 5,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "强化节奏：己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "强化节奏（妮娅）",
+            "key": "client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0",
+            "source": "角色EGO突破",
+            "sourceId": "limit_1003_2",
+            "coverage": 100,
+            "note": "每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。强化节奏：己方伤害量+5%（最多叠加4）",
+            "requiresManualSetup": false,
+            "referenceText": "每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。\n强化节奏：己方伤害量+5%（最多叠加4）",
+            "sourceEntryId": "characterEgoBreaks:limit_1003_2:desc",
+            "mode": "layers",
+            "layers": 4,
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:1003:role:6d1e0fcb-96ac-48f3-874f-d8c52b1ce2b7",
+              "signature": "[{\"id\":\"6d1e0fcb-96ac-48f3-874f-d8c52b1ce2b7\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0\",\"effect\":{\"type\":\"add\",\"amount\":5,\"scope\":\"team\",\"tags\":[],\"conditionText\":\"强化节奏：己方\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"强化节奏（妮娅）\",\"key\":\"client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_1003_2\",\"coverage\":100,\"note\":\"每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。强化节奏：己方伤害量+5%（最多叠加4）\",\"requiresManualSetup\":false,\"referenceText\":\"每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。\\n强化节奏：己方伤害量+5%（最多叠加4）\",\"sourceEntryId\":\"characterEgoBreaks:limit_1003_2:desc\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"add\",\"amount\":5,\"scope\":\"team\",\"tags\":[],\"conditionText\":\"强化节奏：己方\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"强化节奏（妮娅）\",\"key\":\"client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_1003_2\",\"coverage\":100,\"note\":\"每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。强化节奏：己方伤害量+5%（最多叠加4）\",\"requiresManualSetup\":false,\"referenceText\":\"每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。\\n强化节奏：己方伤害量+5%（最多叠加4）\",\"sourceEntryId\":\"characterEgoBreaks:limit_1003_2:desc\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "add",
+              "amount": 5,
+              "scope": "team",
+              "tags": [],
+              "conditionText": "强化节奏：己方",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "强化节奏（妮娅）",
+              "key": "client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0",
+              "source": "角色EGO突破",
+              "sourceId": "limit_1003_2",
+              "coverage": 100,
+              "note": "每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。强化节奏：己方伤害量+5%（最多叠加4）",
+              "requiresManualSetup": false,
+              "referenceText": "每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。\n强化节奏：己方伤害量+5%（最多叠加4）",
+              "sourceEntryId": "characterEgoBreaks:limit_1003_2:desc",
+              "mode": "layers",
+              "layers": 4,
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:1003:role:6d1e0fcb-96ac-48f3-874f-d8c52b1ce2b7",
+                "signature": "[{\"id\":\"6d1e0fcb-96ac-48f3-874f-d8c52b1ce2b7\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0\",\"effect\":{\"type\":\"add\",\"amount\":5,\"scope\":\"team\",\"tags\":[],\"conditionText\":\"强化节奏：己方\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"强化节奏（妮娅）\",\"key\":\"client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_1003_2\",\"coverage\":100,\"note\":\"每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。强化节奏：己方伤害量+5%（最多叠加4）\",\"requiresManualSetup\":false,\"referenceText\":\"每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。\\n强化节奏：己方伤害量+5%（最多叠加4）\",\"sourceEntryId\":\"characterEgoBreaks:limit_1003_2:desc\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"add\",\"amount\":5,\"scope\":\"team\",\"tags\":[],\"conditionText\":\"强化节奏：己方\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"强化节奏（妮娅）\",\"key\":\"client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_1003_2\",\"coverage\":100,\"note\":\"每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。强化节奏：己方伤害量+5%（最多叠加4）\",\"requiresManualSetup\":false,\"referenceText\":\"每次触发洗牌时，获得强化节奏4。强化节奏会在每回合开始时减少1。\\n强化节奏：己方伤害量+5%（最多叠加4）\",\"sourceEntryId\":\"characterEgoBreaks:limit_1003_2:desc\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_1003_2:desc:add:伤害量:team::0\"}},1]"
+              }
+            }
+          },
+          {
+            "type": "atkPercent",
+            "amount": 8,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "乱世之触",
+            "key": "client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0",
+            "source": "局内装备",
+            "sourceId": "eq_pub_039",
+            "coverage": 100,
+            "note": "己方攻击力+8%\n自身击败敌人时，压力最高的主战员压力减少2",
+            "requiresManualSetup": false,
+            "referenceText": "己方攻击力+8%\n自身击败敌人时，压力最高的主战员压力减少2",
+            "sourceEntryId": "equipment:eq_pub_039:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_pub_039",
+              "key": "client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0"
+            }
+          },
+          {
+            "type": "growthBase",
+            "amount": 8,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "回合开始时己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "破碎核心",
+            "key": "client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0",
+            "source": "局内装备",
+            "sourceId": "eq_g05_007",
+            "coverage": 100,
+            "note": "回合开始时己方伤害总量提升8%（最多叠加3层）",
+            "requiresManualSetup": false,
+            "referenceText": "回合开始时己方伤害总量提升8%（最多叠加3层）",
+            "sourceEntryId": "equipment:eq_g05_007:s5_description",
+            "maxStacks": 3,
+            "start": "current",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0",
+            "sharedStackGroup": "破碎核心",
+            "sharedMaxStacks": 3,
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_g05_007",
+              "key": "client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0"
+            }
+          },
+          {
+            "name": "士气",
+            "type": "add",
+            "amount": 20,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "mode": "layers",
+            "layers": 1,
+            "note": "",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "本次新增增益:custom:12bd2b4c-31dd-463b-926d-10d554b2c98f"
+          },
+          {
+            "name": "记忆：埋怨-全体攻击力",
+            "type": "atkPercent",
+            "amount": 6,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "1回合内，若丢弃3张攻击卡牌，则己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_a_b5_4_3",
+            "originalConditionTags": [
+              "条件：若丢弃3张攻击卡牌"
+            ],
+            "note": "1回合内，若丢弃3张攻击卡牌，则己方攻击力+6%\n（每回合1次，每场战斗2次）",
+            "requiresManualSetup": false,
+            "referenceText": "1回合内，若丢弃3张攻击卡牌，则己方攻击力+6%\n（每回合1次，每场战斗2次）",
+            "sourceEntryId": "seasonMemory:card_ds05_a_b5_4_3:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_a_b5_4_3:desc:atkPercent:攻击力:team:条件：若丢弃3张攻击卡牌:0"
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 7,
+        "potentialUnique": 7,
+        "potentialNeutral": 7,
+        "v2DefaultSeen": {
+          "role:1003:role:6d1e0fcb-96ac-48f3-874f-d8c52b1ce2b7": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "1003:weapon": true,
+          "1003:armor": true,
+          "1003:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_039",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "armor": {
+            "id": "eq_pub_020",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "accessory": {
+            "id": "eq_g05_007",
+            "tier": "5",
+            "effectsLinked": true
+          }
+        },
+        "weaponAtk": 90,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "1003",
+        "atk": 564,
+        "crit": 17.1,
+        "critDamage": 136.8,
+        "def": 318,
+        "characterName": "妮娅"
+      }
+    ],
+    "combat": {
+      "mode": "points",
+      "defense": 2100,
+      "correction": 0.36
+    }
+  }
+}

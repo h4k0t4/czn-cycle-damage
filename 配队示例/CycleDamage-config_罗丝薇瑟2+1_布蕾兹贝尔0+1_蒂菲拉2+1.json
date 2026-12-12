@@ -1,0 +1,1877 @@
+{
+  "format": "czn-cycle-damage",
+  "version": 1,
+  "state": {
+    "cycles": 8,
+    "roles": [
+      {
+        "name": "罗丝薇瑟2+1",
+        "cards": [
+          {
+            "id": "98350b99-3726-41eb-ba53-13da6c90ea62",
+            "name": "剑鸣九霄",
+            "copies": 4,
+            "libraryId": "c_30134_uni1",
+            "versionId": "c_30134_uni1_rsp2",
+            "category": "character"
+          },
+          {
+            "id": "befe1461-dbfc-4e1f-b612-8b661223ebf5",
+            "name": "剑刃破晓",
+            "copies": 1,
+            "libraryId": "c_30134_uni2",
+            "versionId": "c_30134_uni2_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "d17e0086-7ce6-4c76-80ee-acf6956de019",
+            "name": "基尔肯的神眷者",
+            "copies": 1,
+            "libraryId": "c_30134_uni4",
+            "versionId": "c_30134_uni4",
+            "category": "character"
+          },
+          {
+            "id": "a0e46de7-e431-4164-9d39-88e79b7bf7a5",
+            "name": "循环之刃",
+            "copies": 1,
+            "libraryId": "c_30134_uni3",
+            "versionId": "c_30134_uni3_rsp4",
+            "category": "character"
+          },
+          {
+            "id": "fc731ab3-fe7a-473e-a582-184bf280eeeb",
+            "name": "明灭剑",
+            "copies": 1,
+            "libraryId": "c_30134_srt4",
+            "versionId": "c_30134_srt4_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "507fd1e7-9f0e-4fb4-ab24-31182b3b903c",
+            "name": "记忆：丧失",
+            "copies": 1,
+            "libraryId": "card_ds05_b_c1_4_1",
+            "versionId": "card_ds05_b_c1_4_1",
+            "category": "special"
+          }
+        ],
+        "events": [
+          {
+            "name": "明灭剑-无限9",
+            "cardId": "fc731ab3-fe7a-473e-a582-184bf280eeeb",
+            "rate": 2633.3333333333335,
+            "count": 1,
+            "tags": [
+              "神之闪光30",
+              "循环烙印",
+              "循环与结合",
+              "三角",
+              "事件视界",
+              "黑暗中的恒星",
+              "卡牌伤害",
+              "正义",
+              "明灭剑",
+              "明暗",
+              "唯一",
+              "终结"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "正义",
+              "明灭剑",
+              "明暗",
+              "唯一",
+              "终结"
+            ],
+            "v2CardTagSignature": "[5,\"罗丝薇瑟\",\"fc731ab3-fe7a-473e-a582-184bf280eeeb\",\"c_30134_srt4\",\"c_30134_srt4_rsp5\",\"明灭剑\",[\"明暗\",\"唯一\",\"终结\"]]",
+            "weakness": true
+          },
+          {
+            "name": "剑华",
+            "cardId": "derived:c_30134_srt4_rsp5_mut1",
+            "rate": 120,
+            "count": 4,
+            "tags": [
+              "卡牌伤害",
+              "正义",
+              "2费",
+              "费用≥2",
+              "剑华：明（无限）",
+              "明",
+              "唯一",
+              "保留",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "正义",
+              "2费",
+              "费用≥2",
+              "剑华：明（无限）",
+              "明",
+              "唯一",
+              "保留",
+              "原费用≥2",
+              "衍生卡牌"
+            ],
+            "v2CardTagSignature": "[5,\"罗丝薇瑟\",\"derived:c_30134_srt4_rsp5_mut1\",\"c_30134_srt4_rsp5_mut1\",\"c_30134_srt4_rsp5_mut1\",\"剑华：明（无限）\",[\"明\",\"唯一\",\"保留\"]]",
+            "weakness": true
+          },
+          {
+            "name": "循环之刃",
+            "cardId": "a0e46de7-e431-4164-9d39-88e79b7bf7a5",
+            "rate": 300,
+            "count": 1,
+            "tags": [
+              "卡牌伤害",
+              "正义",
+              "1费",
+              "费用≤1",
+              "循环之刃"
+            ],
+            "damageStat": "attack",
+            "potentialCategory": "unique",
+            "autoCardTags": [
+              "卡牌伤害",
+              "正义",
+              "1费",
+              "费用≤1",
+              "循环之刃"
+            ],
+            "v2CardTagSignature": "[5,\"罗丝薇瑟\",\"a0e46de7-e431-4164-9d39-88e79b7bf7a5\",\"c_30134_uni3\",\"c_30134_uni3_rsp4\",\"循环之刃\",[]]",
+            "weakness": true
+          },
+          {
+            "name": "剑之残影",
+            "cardId": "",
+            "rate": 120,
+            "count": 4,
+            "tags": [
+              "正义"
+            ]
+          }
+        ],
+        "buffs": [
+          {
+            "type": "atkPercent",
+            "amount": 18,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "混沌之识",
+            "key": "client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_pub_038",
+            "coverage": 100,
+            "note": "自身攻击力+18%\n自身击破时，随机主战员压力减少1",
+            "requiresManualSetup": false,
+            "referenceText": "自身攻击力+18%\n自身击破时，随机主战员压力减少1",
+            "sourceEntryId": "equipment:eq_pub_038:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_pub_038",
+              "key": "client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0"
+            }
+          },
+          {
+            "type": "independent",
+            "amount": 20,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "战斗开始时，罗丝薇瑟的最终",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "罗丝薇瑟 · E2",
+            "key": "client-effect:characterEgoBreaks:limit_30134_2:desc:base:伤害总量:self:条件：战斗开始时:0",
+            "source": "角色EGO突破",
+            "sourceId": "limit_30134_2",
+            "originalConditionTags": [
+              "条件：战斗开始时"
+            ],
+            "coverage": 100,
+            "note": "战斗开始时，罗丝薇瑟的最终伤害总量提升20%。回合开始时，获得剑之残影4。剑之残影：发动明、暗卡牌效果时，对随机敌人造成伤害120%，生成1张剑穗加入手牌，减少剑之残影1（最多叠加8层）",
+            "requiresManualSetup": false,
+            "referenceText": "战斗开始时，罗丝薇瑟的最终伤害总量提升20%。\n回合开始时，获得剑之残影4。\n剑之残影：发动明、暗卡牌效果时，对随机敌人造成伤害120%，生成1张剑穗加入手牌，减少剑之残影1（最多叠加8层）",
+            "sourceEntryId": "characterEgoBreaks:limit_30134_2:desc",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30134:role:2c7f0f34-5d78-43b8-9b5d-b8867e91885c",
+              "signature": "[{\"id\":\"2c7f0f34-5d78-43b8-9b5d-b8867e91885c\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_30134_2:desc:base:伤害总量:self:条件：战斗开始时:0\",\"effect\":{\"type\":\"independent\",\"amount\":20,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"战斗开始时，罗丝薇瑟的最终\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"罗丝薇瑟 · E2\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_2:desc:base:伤害总量:self:条件：战斗开始时:0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_30134_2\",\"originalConditionTags\":[\"条件：战斗开始时\"],\"coverage\":100,\"note\":\"战斗开始时，罗丝薇瑟的最终伤害总量提升20%。回合开始时，获得剑之残影4。剑之残影：发动明、暗卡牌效果时，对随机敌人造成伤害120%，生成1张剑穗加入手牌，减少剑之残影1（最多叠加8层）\",\"requiresManualSetup\":false,\"referenceText\":\"战斗开始时，罗丝薇瑟的最终伤害总量提升20%。\\n回合开始时，获得剑之残影4。\\n剑之残影：发动明、暗卡牌效果时，对随机敌人造成伤害120%，生成1张剑穗加入手牌，减少剑之残影1（最多叠加8层）\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_2:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "independent",
+              "amount": 20,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "战斗开始时，罗丝薇瑟的最终",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "罗丝薇瑟 · E2",
+              "key": "client-effect:characterEgoBreaks:limit_30134_2:desc:base:伤害总量:self:条件：战斗开始时:0",
+              "source": "角色EGO突破",
+              "sourceId": "limit_30134_2",
+              "originalConditionTags": [
+                "条件：战斗开始时"
+              ],
+              "coverage": 100,
+              "note": "战斗开始时，罗丝薇瑟的最终伤害总量提升20%。回合开始时，获得剑之残影4。剑之残影：发动明、暗卡牌效果时，对随机敌人造成伤害120%，生成1张剑穗加入手牌，减少剑之残影1（最多叠加8层）",
+              "requiresManualSetup": false,
+              "referenceText": "战斗开始时，罗丝薇瑟的最终伤害总量提升20%。\n回合开始时，获得剑之残影4。\n剑之残影：发动明、暗卡牌效果时，对随机敌人造成伤害120%，生成1张剑穗加入手牌，减少剑之残影1（最多叠加8层）",
+              "sourceEntryId": "characterEgoBreaks:limit_30134_2:desc",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30134:role:2c7f0f34-5d78-43b8-9b5d-b8867e91885c",
+                "signature": "[{\"id\":\"2c7f0f34-5d78-43b8-9b5d-b8867e91885c\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_30134_2:desc:base:伤害总量:self:条件：战斗开始时:0\",\"effect\":{\"type\":\"independent\",\"amount\":20,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"战斗开始时，罗丝薇瑟的最终\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"罗丝薇瑟 · E2\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_2:desc:base:伤害总量:self:条件：战斗开始时:0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_30134_2\",\"originalConditionTags\":[\"条件：战斗开始时\"],\"coverage\":100,\"note\":\"战斗开始时，罗丝薇瑟的最终伤害总量提升20%。回合开始时，获得剑之残影4。剑之残影：发动明、暗卡牌效果时，对随机敌人造成伤害120%，生成1张剑穗加入手牌，减少剑之残影1（最多叠加8层）\",\"requiresManualSetup\":false,\"referenceText\":\"战斗开始时，罗丝薇瑟的最终伤害总量提升20%。\\n回合开始时，获得剑之残影4。\\n剑之残影：发动明、暗卡牌效果时，对随机敌人造成伤害120%，生成1张剑穗加入手牌，减少剑之残影1（最多叠加8层）\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_2:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "key": "custom:c5315754-4f51-44ce-b37d-ece3b7a33122",
+            "name": "循环烙印",
+            "type": "vulnerability",
+            "amount": 20,
+            "scope": "self",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "循环烙印"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30134:role:3855cb86-77fa-4536-aeb1-fdeb23396516",
+              "signature": "[{\"id\":\"3855cb86-77fa-4536-aeb1-fdeb23396516\",\"sourceKey\":\"custom:c5315754-4f51-44ce-b37d-ece3b7a33122\",\"effect\":{\"key\":\"custom:c5315754-4f51-44ce-b37d-ece3b7a33122\",\"name\":\"循环烙印\",\"type\":\"vulnerability\",\"amount\":20,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"循环烙印\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:c5315754-4f51-44ce-b37d-ece3b7a33122",
+              "name": "循环烙印",
+              "type": "vulnerability",
+              "amount": 20,
+              "scope": "self",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "循环烙印"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30134:role:3855cb86-77fa-4536-aeb1-fdeb23396516",
+                "signature": "[{\"id\":\"3855cb86-77fa-4536-aeb1-fdeb23396516\",\"sourceKey\":\"custom:c5315754-4f51-44ce-b37d-ece3b7a33122\",\"effect\":{\"key\":\"custom:c5315754-4f51-44ce-b37d-ece3b7a33122\",\"name\":\"循环烙印\",\"type\":\"vulnerability\",\"amount\":20,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"循环烙印\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "critRate",
+            "amount": 10,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "搭档主战员的正义卡牌分裂时，其",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "循环之子（希格）",
+            "key": "client-effect:partnerPassives:30135_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员的正义卡牌分裂时:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30135_c1_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员的正义卡牌分裂时"
+            ],
+            "coverage": 100,
+            "note": "搭档主战员的正义卡牌分裂时，其暴击率+10%。（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员的正义卡牌分裂时，其暴击率+10%。（不可叠加）",
+            "sourceEntryId": "partnerPassives:30135_c1_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30134:role:92ef041b-567e-4299-9883-b5eced213ca5",
+              "signature": "[{\"id\":\"92ef041b-567e-4299-9883-b5eced213ca5\",\"sourceKey\":\"client-effect:partnerPassives:30135_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员的正义卡牌分裂时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"搭档主战员的正义卡牌分裂时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"循环之子（希格）\",\"key\":\"client-effect:partnerPassives:30135_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员的正义卡牌分裂时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30135_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员的正义卡牌分裂时\"],\"coverage\":100,\"note\":\"搭档主战员的正义卡牌分裂时，其暴击率+10%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员的正义卡牌分裂时，其暴击率+10%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30135_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critRate",
+              "amount": 10,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "搭档主战员的正义卡牌分裂时，其",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "循环之子（希格）",
+              "key": "client-effect:partnerPassives:30135_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员的正义卡牌分裂时:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30135_c1_lv1",
+              "originalConditionTags": [
+                "条件：搭档主战员的正义卡牌分裂时"
+              ],
+              "coverage": 100,
+              "note": "搭档主战员的正义卡牌分裂时，其暴击率+10%。（不可叠加）",
+              "requiresManualSetup": false,
+              "referenceText": "搭档主战员的正义卡牌分裂时，其暴击率+10%。（不可叠加）",
+              "sourceEntryId": "partnerPassives:30135_c1_lv1:description",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30134:role:92ef041b-567e-4299-9883-b5eced213ca5",
+                "signature": "[{\"id\":\"92ef041b-567e-4299-9883-b5eced213ca5\",\"sourceKey\":\"client-effect:partnerPassives:30135_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员的正义卡牌分裂时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"搭档主战员的正义卡牌分裂时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"循环之子（希格）\",\"key\":\"client-effect:partnerPassives:30135_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员的正义卡牌分裂时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30135_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员的正义卡牌分裂时\"],\"coverage\":100,\"note\":\"搭档主战员的正义卡牌分裂时，其暴击率+10%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员的正义卡牌分裂时，其暴击率+10%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30135_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "critDamage",
+            "amount": 15,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "[前世记忆#1]：搭档主战员的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "前世记忆（希格） · 暴击伤害",
+            "key": "client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self::0",
+            "source": "伙伴等级被动",
+            "sourceId": "30135_c2_lv1",
+            "coverage": 100,
+            "note": "搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。\n[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）",
+            "sourceEntryId": "partnerPassives:30135_c2_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30134:role:6c72e694-d921-4eef-bbc6-6420e4688851",
+              "signature": "[{\"id\":\"6c72e694-d921-4eef-bbc6-6420e4688851\",\"sourceKey\":\"client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self::0\",\"effect\":{\"type\":\"critDamage\",\"amount\":15,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[前世记忆#1]：搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"前世记忆（希格） · 暴击伤害\",\"key\":\"client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30135_c2_lv1\",\"coverage\":100,\"note\":\"搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。\\n[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30135_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critDamage",
+              "amount": 15,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "[前世记忆#1]：搭档主战员的",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "前世记忆（希格） · 暴击伤害",
+              "key": "client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self::0",
+              "source": "伙伴等级被动",
+              "sourceId": "30135_c2_lv1",
+              "coverage": 100,
+              "note": "搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）",
+              "requiresManualSetup": false,
+              "referenceText": "搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。\n[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）",
+              "sourceEntryId": "partnerPassives:30135_c2_lv1:description",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30134:role:6c72e694-d921-4eef-bbc6-6420e4688851",
+                "signature": "[{\"id\":\"6c72e694-d921-4eef-bbc6-6420e4688851\",\"sourceKey\":\"client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self::0\",\"effect\":{\"type\":\"critDamage\",\"amount\":15,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[前世记忆#1]：搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"前世记忆（希格） · 暴击伤害\",\"key\":\"client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30135_c2_lv1\",\"coverage\":100,\"note\":\"搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。\\n[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30135_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "critDamage",
+            "amount": 15,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害",
+              "唯一"
+            ],
+            "conditionText": "[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "前世记忆（希格） · 唯一暴击伤害",
+            "key": "client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self:卡牌伤害,条件：[前世记忆#1]：搭档主战员的暴击伤害+15%:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30135_c2_lv1",
+            "originalConditionTags": [
+              "条件：[前世记忆#1]：搭档主战员的暴击伤害+15%"
+            ],
+            "coverage": 100,
+            "note": "搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。\n[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）",
+            "sourceEntryId": "partnerPassives:30135_c2_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30134:role:15787a65-5aaf-4d24-b6e9-ea1268804922",
+              "signature": "[{\"id\":\"15787a65-5aaf-4d24-b6e9-ea1268804922\",\"sourceKey\":\"client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self:卡牌伤害,条件：[前世记忆#1]：搭档主战员的暴击伤害+15%:0\",\"effect\":{\"type\":\"critDamage\",\"amount\":15,\"scope\":\"self\",\"tags\":[\"卡牌伤害\",\"唯一\"],\"conditionText\":\"[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"前世记忆（希格） · 唯一暴击伤害\",\"key\":\"client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self:卡牌伤害,条件：[前世记忆#1]：搭档主战员的暴击伤害+15%:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30135_c2_lv1\",\"originalConditionTags\":[\"条件：[前世记忆#1]：搭档主战员的暴击伤害+15%\"],\"coverage\":100,\"note\":\"搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。\\n[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30135_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critDamage",
+              "amount": 15,
+              "scope": "self",
+              "tags": [
+                "卡牌伤害",
+                "唯一"
+              ],
+              "conditionText": "[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "前世记忆（希格） · 唯一暴击伤害",
+              "key": "client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self:卡牌伤害,条件：[前世记忆#1]：搭档主战员的暴击伤害+15%:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30135_c2_lv1",
+              "originalConditionTags": [
+                "条件：[前世记忆#1]：搭档主战员的暴击伤害+15%"
+              ],
+              "coverage": 100,
+              "note": "搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）",
+              "requiresManualSetup": false,
+              "referenceText": "搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。\n[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）",
+              "sourceEntryId": "partnerPassives:30135_c2_lv1:description",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30134:role:15787a65-5aaf-4d24-b6e9-ea1268804922",
+                "signature": "[{\"id\":\"15787a65-5aaf-4d24-b6e9-ea1268804922\",\"sourceKey\":\"client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self:卡牌伤害,条件：[前世记忆#1]：搭档主战员的暴击伤害+15%:0\",\"effect\":{\"type\":\"critDamage\",\"amount\":15,\"scope\":\"self\",\"tags\":[\"卡牌伤害\",\"唯一\"],\"conditionText\":\"[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"前世记忆（希格） · 唯一暴击伤害\",\"key\":\"client-effect:partnerPassives:30135_c2_lv1:description:critDamage:暴击伤害:self:卡牌伤害,条件：[前世记忆#1]：搭档主战员的暴击伤害+15%:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30135_c2_lv1\",\"originalConditionTags\":[\"条件：[前世记忆#1]：搭档主战员的暴击伤害+15%\"],\"coverage\":100,\"note\":\"搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员的凝聚卡牌叠加时，获得[前世记忆#1]1。\\n[前世记忆#1]：搭档主战员的暴击伤害+15%，其唯一攻击卡牌暴击伤害+15%（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30135_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "critRate",
+            "amount": 10,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害",
+              "正义"
+            ],
+            "conditionText": "自身正义属性攻击卡牌的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "堕落之冠",
+            "key": "client-effect:equipment:eq_ds05_005:s5_description:critRate:暴击率:self:卡牌伤害,正义:0",
+            "source": "局内装备",
+            "sourceId": "eq_ds05_005",
+            "coverage": 100,
+            "note": "最大生命值减少10%\n自身正义属性攻击卡牌的暴击率+10%",
+            "requiresManualSetup": false,
+            "referenceText": "最大生命值减少10%\n自身正义属性攻击卡牌的暴击率+10%",
+            "sourceEntryId": "equipment:eq_ds05_005:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_ds05_005:s5_description:critRate:暴击率:self:卡牌伤害,正义:0",
+            "v2EquipmentSource": {
+              "slot": "armor",
+              "id": "eq_ds05_005",
+              "key": "client-effect:equipment:eq_ds05_005:s5_description:critRate:暴击率:self:卡牌伤害,正义:0"
+            }
+          },
+          {
+            "type": "critDamage",
+            "amount": 3,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害"
+            ],
+            "conditionText": "本回合内自身凝聚卡牌每叠加1层，即可使自身攻击卡牌的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": true,
+            "name": "过载动力机关",
+            "key": "client-effect:equipment:eq_ds05_007:s5_description:critDamage:暴击伤害:self:卡牌伤害,条件：本回合内自身凝聚卡牌每叠加1层:0",
+            "source": "局内装备",
+            "sourceId": "eq_ds05_007",
+            "originalConditionTags": [
+              "条件：本回合内自身凝聚卡牌每叠加1层"
+            ],
+            "coverage": 100,
+            "note": "本回合内自身凝聚卡牌每叠加1层，即可使自身攻击卡牌的暴击伤害+3%（最多30%）",
+            "requiresManualSetup": false,
+            "referenceText": "本回合内自身凝聚卡牌每叠加1层，即可使自身攻击卡牌的暴击伤害+3%（最多30%）",
+            "sourceEntryId": "equipment:eq_ds05_007:s5_description",
+            "mode": "layers",
+            "layers": 10,
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_ds05_007:s5_description:critDamage:暴击伤害:self:卡牌伤害,条件：本回合内自身凝聚卡牌每叠加1层:0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_ds05_007",
+              "key": "client-effect:equipment:eq_ds05_007:s5_description:critDamage:暴击伤害:self:卡牌伤害,条件：本回合内自身凝聚卡牌每叠加1层:0"
+            }
+          },
+          {
+            "name": "神之闪光",
+            "type": "base",
+            "amount": 30,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "神之闪光30"
+            ],
+            "start": "current",
+            "mode": "fixed"
+          },
+          {
+            "name": "记忆：丧失-自身攻击力",
+            "type": "atkPercent",
+            "amount": 10,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [],
+            "start": "current",
+            "conditionText": "技能卡牌叠加时自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_b_c1_4_1",
+            "note": "技能卡牌叠加时自身攻击力+10%\n（每回合1次，每场战斗2次）\n自身正义属性攻击卡牌伤害总量提升25%",
+            "requiresManualSetup": false,
+            "referenceText": "技能卡牌叠加时自身攻击力+10%\n（每回合1次，每场战斗2次）\n自身正义属性攻击卡牌伤害总量提升25%",
+            "sourceEntryId": "seasonMemory:card_ds05_b_c1_4_1:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_b_c1_4_1:desc:atkPercent:攻击力:self::0"
+          },
+          {
+            "name": "记忆：丧失-自身总量-常驻",
+            "type": "base",
+            "amount": 25,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害",
+              "正义"
+            ],
+            "start": "current",
+            "conditionText": "自身正义属性攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_b_c1_4_1",
+            "note": "技能卡牌叠加时自身攻击力+10%\n（每回合1次，每场战斗2次）\n自身正义属性攻击卡牌伤害总量提升25%",
+            "requiresManualSetup": false,
+            "referenceText": "技能卡牌叠加时自身攻击力+10%\n（每回合1次，每场战斗2次）\n自身正义属性攻击卡牌伤害总量提升25%",
+            "sourceEntryId": "seasonMemory:card_ds05_b_c1_4_1:desc",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_b_c1_4_1:desc:base:伤害总量:self:卡牌伤害,正义:0"
+          },
+          {
+            "name": "剑刃破晓V",
+            "type": "base",
+            "amount": 15,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [],
+            "start": "current",
+            "mode": "layers",
+            "layers": 5
+          },
+          {
+            "name": "循环与结合",
+            "type": "vulnerability",
+            "amount": 50,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "循环与结合"
+            ],
+            "start": "current",
+            "mode": "fixed"
+          },
+          {
+            "name": "笼罩面纱的光辉 · 4件套",
+            "type": "critRate",
+            "amount": 8,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害"
+            ],
+            "start": "current",
+            "conditionText": "正义属性卡牌叠加时，自身攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "set_public_030",
+            "originalConditionTags": [
+              "条件：正义属性卡牌叠加时"
+            ],
+            "note": "正义属性卡牌叠加时，自身攻击卡牌暴击率+8%（最多叠加2层）",
+            "requiresManualSetup": false,
+            "referenceText": "正义属性卡牌叠加时，自身攻击卡牌暴击率+8%（最多叠加2层）",
+            "sourceEntryId": "memorySets:set_public_030:set4_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:memorySets:set_public_030:set4_description:critRate:暴击率:self:卡牌伤害,条件：正义属性卡牌叠加时:0",
+            "mode": "layers",
+            "layers": 2
+          },
+          {
+            "type": "base",
+            "amount": 30,
+            "scope": "self",
+            "tags": [
+              "卡牌伤害"
+            ],
+            "conditionText": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "基尔肯的神眷者",
+            "key": "client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0",
+            "source": "角色特性",
+            "sourceId": "limit_30134_1",
+            "originalConditionTags": [
+              "条件：基尔肯的神眷者追加获得行动点1的效果"
+            ],
+            "coverage": 100,
+            "note": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。",
+            "requiresManualSetup": false,
+            "referenceText": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。",
+            "sourceEntryId": "characterEgoBreaks:limit_30134_1:desc",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30134_uni4:d17e0086-7ce6-4c76-80ee-acf6956de019:681a7487-b4fa-4be8-bf8c-7039932762bc",
+              "signature": "[{\"id\":\"681a7487-b4fa-4be8-bf8c-7039932762bc\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\",\"sourceSnapshot\":{\"type\":\"base\",\"amount\":30,\"scope\":\"self\",\"tags\":[\"卡牌伤害\"],\"conditionText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"基尔肯的神眷者\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\",\"source\":\"角色特性\",\"sourceId\":\"limit_30134_1\",\"originalConditionTags\":[\"条件：基尔肯的神眷者追加获得行动点1的效果\"],\"coverage\":100,\"note\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"requiresManualSetup\":false,\"referenceText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_1:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\"},\"effect\":{\"type\":\"base\",\"amount\":30,\"scope\":\"self\",\"tags\":[\"卡牌伤害\"],\"conditionText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"基尔肯的神眷者\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\",\"source\":\"角色特性\",\"sourceId\":\"limit_30134_1\",\"originalConditionTags\":[\"条件：基尔肯的神眷者追加获得行动点1的效果\"],\"coverage\":100,\"note\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"requiresManualSetup\":false,\"referenceText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_1:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "base",
+              "amount": 30,
+              "scope": "self",
+              "tags": [
+                "卡牌伤害"
+              ],
+              "conditionText": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "基尔肯的神眷者",
+              "key": "client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0",
+              "source": "角色特性",
+              "sourceId": "limit_30134_1",
+              "originalConditionTags": [
+                "条件：基尔肯的神眷者追加获得行动点1的效果"
+              ],
+              "coverage": 100,
+              "note": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。",
+              "requiresManualSetup": false,
+              "referenceText": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。",
+              "sourceEntryId": "characterEgoBreaks:limit_30134_1:desc",
+              "mode": "fixed",
+              "finalReview": "user-library-2026-12-11",
+              "reviewRowId": "正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30134_uni4:d17e0086-7ce6-4c76-80ee-acf6956de019:681a7487-b4fa-4be8-bf8c-7039932762bc",
+                "signature": "[{\"id\":\"681a7487-b4fa-4be8-bf8c-7039932762bc\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\",\"sourceSnapshot\":{\"type\":\"base\",\"amount\":30,\"scope\":\"self\",\"tags\":[\"卡牌伤害\"],\"conditionText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"基尔肯的神眷者\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\",\"source\":\"角色特性\",\"sourceId\":\"limit_30134_1\",\"originalConditionTags\":[\"条件：基尔肯的神眷者追加获得行动点1的效果\"],\"coverage\":100,\"note\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"requiresManualSetup\":false,\"referenceText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_1:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\"},\"effect\":{\"type\":\"base\",\"amount\":30,\"scope\":\"self\",\"tags\":[\"卡牌伤害\"],\"conditionText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"基尔肯的神眷者\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\",\"source\":\"角色特性\",\"sourceId\":\"limit_30134_1\",\"originalConditionTags\":[\"条件：基尔肯的神眷者追加获得行动点1的效果\"],\"coverage\":100,\"note\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"requiresManualSetup\":false,\"referenceText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_1:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:卡牌伤害,条件：基尔肯的神眷者追加获得行动点1的效果:0\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "independent",
+            "amount": 20,
+            "scope": "self",
+            "tags": [
+              "明灭剑"
+            ],
+            "conditionText": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "基尔肯的神眷者",
+            "key": "client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0",
+            "source": "角色特性",
+            "sourceId": "limit_30134_1",
+            "originalConditionTags": [
+              "条件：基尔肯的神眷者追加获得行动点1的效果",
+              "条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%"
+            ],
+            "coverage": 100,
+            "note": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。",
+            "requiresManualSetup": false,
+            "referenceText": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。",
+            "sourceEntryId": "characterEgoBreaks:limit_30134_1:desc",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30134_uni4:d17e0086-7ce6-4c76-80ee-acf6956de019:6c5accca-6d76-49ce-a8c2-caf8dc4264cb",
+              "signature": "[{\"id\":\"6c5accca-6d76-49ce-a8c2-caf8dc4264cb\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\",\"sourceSnapshot\":{\"type\":\"independent\",\"amount\":20,\"scope\":\"self\",\"tags\":[\"明灭剑\"],\"conditionText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"基尔肯的神眷者\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\",\"source\":\"角色特性\",\"sourceId\":\"limit_30134_1\",\"originalConditionTags\":[\"条件：基尔肯的神眷者追加获得行动点1的效果\",\"条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%\"],\"coverage\":100,\"note\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"requiresManualSetup\":false,\"referenceText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_1:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\"},\"effect\":{\"type\":\"independent\",\"amount\":20,\"scope\":\"self\",\"tags\":[\"明灭剑\"],\"conditionText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"基尔肯的神眷者\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\",\"source\":\"角色特性\",\"sourceId\":\"limit_30134_1\",\"originalConditionTags\":[\"条件：基尔肯的神眷者追加获得行动点1的效果\",\"条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%\"],\"coverage\":100,\"note\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"requiresManualSetup\":false,\"referenceText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_1:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "independent",
+              "amount": 20,
+              "scope": "self",
+              "tags": [
+                "明灭剑"
+              ],
+              "conditionText": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "基尔肯的神眷者",
+              "key": "client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0",
+              "source": "角色特性",
+              "sourceId": "limit_30134_1",
+              "originalConditionTags": [
+                "条件：基尔肯的神眷者追加获得行动点1的效果",
+                "条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%"
+              ],
+              "coverage": 100,
+              "note": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。",
+              "requiresManualSetup": false,
+              "referenceText": "基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。",
+              "sourceEntryId": "characterEgoBreaks:limit_30134_1:desc",
+              "mode": "fixed",
+              "finalReview": "user-library-2026-12-11",
+              "reviewRowId": "正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30134_uni4:d17e0086-7ce6-4c76-80ee-acf6956de019:6c5accca-6d76-49ce-a8c2-caf8dc4264cb",
+                "signature": "[{\"id\":\"6c5accca-6d76-49ce-a8c2-caf8dc4264cb\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\",\"sourceSnapshot\":{\"type\":\"independent\",\"amount\":20,\"scope\":\"self\",\"tags\":[\"明灭剑\"],\"conditionText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"基尔肯的神眷者\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\",\"source\":\"角色特性\",\"sourceId\":\"limit_30134_1\",\"originalConditionTags\":[\"条件：基尔肯的神眷者追加获得行动点1的效果\",\"条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%\"],\"coverage\":100,\"note\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"requiresManualSetup\":false,\"referenceText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_1:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\"},\"effect\":{\"type\":\"independent\",\"amount\":20,\"scope\":\"self\",\"tags\":[\"明灭剑\"],\"conditionText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"基尔肯的神眷者\",\"key\":\"client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\",\"source\":\"角色特性\",\"sourceId\":\"limit_30134_1\",\"originalConditionTags\":[\"条件：基尔肯的神眷者追加获得行动点1的效果\",\"条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%\"],\"coverage\":100,\"note\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"requiresManualSetup\":false,\"referenceText\":\"基尔肯的神眷者追加获得行动点1的效果，基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%，明灭剑最终伤害总量提升20%。\",\"sourceEntryId\":\"characterEgoBreaks:limit_30134_1:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30134_1:desc:base:伤害总量:self:条件：基尔肯的神眷者追加获得行动点1的效果,条件：基尔肯的庇佑效果变为自身攻击卡牌伤害总量提升30%:0\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:30134:role:2c7f0f34-5d78-43b8-9b5d-b8867e91885c": true,
+          "role:30134:role:3855cb86-77fa-4536-aeb1-fdeb23396516": true,
+          "role:30134:role:92ef041b-567e-4299-9883-b5eced213ca5": true,
+          "role:30134:role:6c72e694-d921-4eef-bbc6-6420e4688851": true,
+          "role:30134:role:15787a65-5aaf-4d24-b6e9-ea1268804922": true,
+          "card:card_ds05_b_c1_4_1:507fd1e7-9f0e-4fb4-ab24-31182b3b903c:memory-default:card_ds05_b_c1_4_1:client-effect:seasonMemory:card_ds05_b_c1_4_1:desc:atkPercent:攻击力:self::0": true,
+          "card:card_ds05_b_c1_4_1:507fd1e7-9f0e-4fb4-ab24-31182b3b903c:memory-default:card_ds05_b_c1_4_1:client-effect:seasonMemory:card_ds05_b_c1_4_1:desc:base:伤害总量:self:卡牌伤害,正义:0": true,
+          "card:c_30134_uni2_rsp5:befe1461-dbfc-4e1f-b612-8b661223ebf5:08b94d2e-33b0-4cc9-8c7b-96dbebc46ddd": true,
+          "card:c_30134_uni4:d17e0086-7ce6-4c76-80ee-acf6956de019:681a7487-b4fa-4be8-bf8c-7039932762bc": true,
+          "card:c_30134_uni4:d17e0086-7ce6-4c76-80ee-acf6956de019:6c5accca-6d76-49ce-a8c2-caf8dc4264cb": true,
+          "card:c_30134_uni4:d17e0086-7ce6-4c76-80ee-acf6956de019:ab27efa3-b047-4fe3-9f01-49e2aa29fdc9": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "30134:weapon": true,
+          "30134:armor": true,
+          "30134:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_038",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30134"
+          },
+          "armor": {
+            "id": "eq_ds05_005",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "accessory": {
+            "id": "eq_ds05_007",
+            "tier": "5",
+            "effectsLinked": true
+          }
+        },
+        "weaponAtk": 90,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "30134",
+        "atk": 1063,
+        "partnerAtk": 16,
+        "crit": 52.9,
+        "critDamage": 220.2,
+        "element": 15,
+        "note": "2+1",
+        "weakness": true,
+        "v2PotentialDefaultOwner": "30134",
+        "characterName": "罗丝薇瑟"
+      },
+      {
+        "name": "布蕾兹贝尔0+1",
+        "cards": [
+          {
+            "id": "71a78f7c-18ad-432c-b45e-3479a2bda0ba",
+            "name": "星火燎原",
+            "copies": 1,
+            "libraryId": "c_30136_srt4",
+            "versionId": "c_30136_srt4_rsp1",
+            "category": "character"
+          },
+          {
+            "id": "c6348dde-cf06-4130-8184-ebf7c09f58f6",
+            "name": "星火燎原",
+            "copies": 1,
+            "category": "character",
+            "libraryId": "c_30136_srt4",
+            "versionId": "c_30136_srt4_rsp2"
+          },
+          {
+            "id": "40585244-4697-45c2-88d5-61792de4ce51",
+            "name": "星火燎原",
+            "copies": 2,
+            "libraryId": "c_30136_srt4",
+            "versionId": "c_30136_srt4_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "e3e021ba-ead8-49a7-867d-b478580b07b9",
+            "name": "苍焰吐息",
+            "copies": 2,
+            "category": "character",
+            "libraryId": "c_30136_srt2",
+            "versionId": "c_30136_srt2"
+          },
+          {
+            "id": "b62a984a-fdb8-4dbb-94ee-23bbd1880f9b",
+            "name": "引火",
+            "copies": 1,
+            "libraryId": "c_30136_uni3",
+            "versionId": "c_30136_uni3_rsp1",
+            "category": "character"
+          },
+          {
+            "id": "0ba07016-6f9d-4569-a59d-cb61bde95d8a",
+            "name": "焰息相触",
+            "copies": 1,
+            "libraryId": "c_30136_uni1",
+            "versionId": "c_30136_uni1_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "28cedeaf-f7c2-4cd7-9152-e9c17a4a3384",
+            "name": "弗蕾雅的祝福",
+            "copies": 1,
+            "libraryId": "c_30136_uni2",
+            "versionId": "c_30136_uni2",
+            "category": "character"
+          },
+          {
+            "id": "3f258fc3-3912-48d0-8684-49eedb49758a",
+            "name": "灼灼焰影",
+            "copies": 1,
+            "libraryId": "c_30136_uni4",
+            "versionId": "c_30136_uni4",
+            "category": "character"
+          },
+          {
+            "id": "832b2de0-a65c-4678-bd88-38531ebe2257",
+            "name": "坚守荣光",
+            "copies": 1,
+            "libraryId": "card_ne_00020",
+            "versionId": "card_ne_00020",
+            "category": "neutral"
+          },
+          {
+            "id": "482abe68-4128-4087-8c60-1a0322c1d133",
+            "name": "记忆：强制",
+            "copies": 1,
+            "libraryId": "card_ds05_b_c2_4_1",
+            "versionId": "card_ds05_b_c2_4_3",
+            "category": "special"
+          }
+        ],
+        "events": [],
+        "buffs": [
+          {
+            "key": "custom:4398e0f2-b640-44e5-844a-c28ae8495937",
+            "name": "潜能07·暴击伤害提升",
+            "type": "critDamage",
+            "amount": 10,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2ExclusiveGroup": "potential07:critDamage",
+            "v2DefaultSource": {
+              "key": "role:30136:role:59e9a346-a532-47d6-8576-ea282cca2c37",
+              "signature": "[{\"id\":\"59e9a346-a532-47d6-8576-ea282cca2c37\",\"sourceKey\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"effect\":{\"key\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"name\":\"潜能07·暴击伤害提升\",\"type\":\"critDamage\",\"amount\":10,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:4398e0f2-b640-44e5-844a-c28ae8495937",
+              "name": "潜能07·暴击伤害提升",
+              "type": "critDamage",
+              "amount": 10,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2ExclusiveGroup": "potential07:critDamage",
+              "v2DefaultSource": {
+                "key": "role:30136:role:59e9a346-a532-47d6-8576-ea282cca2c37",
+                "signature": "[{\"id\":\"59e9a346-a532-47d6-8576-ea282cca2c37\",\"sourceKey\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"effect\":{\"key\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"name\":\"潜能07·暴击伤害提升\",\"type\":\"critDamage\",\"amount\":10,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "key": "custom:91d295b3-154b-46fc-8802-93fd008e638d",
+            "name": "星火燎原II",
+            "type": "base",
+            "amount": 40,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "正义",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_srt4_rsp2:c6348dde-cf06-4130-8184-ebf7c09f58f6:b7ed66f9-0e94-409a-b42b-6b8457cba3c0",
+              "signature": "[{\"id\":\"b7ed66f9-0e94-409a-b42b-6b8457cba3c0\",\"sourceKey\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"effect\":{\"key\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"name\":\"星火燎原II\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"name\":\"星火燎原II\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:91d295b3-154b-46fc-8802-93fd008e638d\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:91d295b3-154b-46fc-8802-93fd008e638d",
+              "name": "星火燎原II",
+              "type": "base",
+              "amount": 40,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "正义",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_srt4_rsp2:c6348dde-cf06-4130-8184-ebf7c09f58f6:b7ed66f9-0e94-409a-b42b-6b8457cba3c0",
+                "signature": "[{\"id\":\"b7ed66f9-0e94-409a-b42b-6b8457cba3c0\",\"sourceKey\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"effect\":{\"key\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"name\":\"星火燎原II\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:91d295b3-154b-46fc-8802-93fd008e638d\",\"name\":\"星火燎原II\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:91d295b3-154b-46fc-8802-93fd008e638d\"}},1]"
+              }
+            }
+          },
+          {
+            "key": "custom:596db119-1100-4a0f-a49f-397f64e66c7d",
+            "name": "熔解",
+            "type": "vulnerability",
+            "amount": 15,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "正义",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:e0015f56-fdda-4f45-9b90-202e11e99bd8",
+              "signature": "[{\"id\":\"e0015f56-fdda-4f45-9b90-202e11e99bd8\",\"sourceKey\":\"custom:596db119-1100-4a0f-a49f-397f64e66c7d\",\"effect\":{\"key\":\"custom:596db119-1100-4a0f-a49f-397f64e66c7d\",\"name\":\"熔解\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:596db119-1100-4a0f-a49f-397f64e66c7d",
+              "name": "熔解",
+              "type": "vulnerability",
+              "amount": 15,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "正义",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:e0015f56-fdda-4f45-9b90-202e11e99bd8",
+                "signature": "[{\"id\":\"e0015f56-fdda-4f45-9b90-202e11e99bd8\",\"sourceKey\":\"custom:596db119-1100-4a0f-a49f-397f64e66c7d\",\"effect\":{\"key\":\"custom:596db119-1100-4a0f-a49f-397f64e66c7d\",\"name\":\"熔解\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            },
+            "onlyTurn": "1-8"
+          },
+          {
+            "key": "custom:d053bce6-1f11-4243-8359-3074f6391ce0",
+            "name": "过熔",
+            "type": "vulnerability",
+            "amount": 15,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "正义",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:cd3805d6-2873-43bf-bfb1-411b3472083e",
+              "signature": "[{\"id\":\"cd3805d6-2873-43bf-bfb1-411b3472083e\",\"sourceKey\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"effect\":{\"key\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"name\":\"过熔\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"name\":\"过熔\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:d053bce6-1f11-4243-8359-3074f6391ce0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:d053bce6-1f11-4243-8359-3074f6391ce0",
+              "name": "过熔",
+              "type": "vulnerability",
+              "amount": 15,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "正义",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:cd3805d6-2873-43bf-bfb1-411b3472083e",
+                "signature": "[{\"id\":\"cd3805d6-2873-43bf-bfb1-411b3472083e\",\"sourceKey\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"effect\":{\"key\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"name\":\"过熔\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:d053bce6-1f11-4243-8359-3074f6391ce0\",\"name\":\"过熔\",\"type\":\"vulnerability\",\"amount\":15,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:d053bce6-1f11-4243-8359-3074f6391ce0\"}},1]"
+              }
+            },
+            "onlyTurn": "2-8"
+          },
+          {
+            "key": "custom:c962ac31-5753-4159-b5ee-4f71b20805ca",
+            "name": "灼灼焰影",
+            "type": "base",
+            "amount": 20,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [],
+            "note": "E1",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:ec56f623-b918-4b36-8dc8-94f39c079947",
+              "signature": "[{\"id\":\"ec56f623-b918-4b36-8dc8-94f39c079947\",\"sourceKey\":\"custom:c962ac31-5753-4159-b5ee-4f71b20805ca\",\"effect\":{\"key\":\"custom:c962ac31-5753-4159-b5ee-4f71b20805ca\",\"name\":\"灼灼焰影\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"E1\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:c962ac31-5753-4159-b5ee-4f71b20805ca",
+              "name": "灼灼焰影",
+              "type": "base",
+              "amount": 30,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [],
+              "note": "E1",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:ec56f623-b918-4b36-8dc8-94f39c079947",
+                "signature": "[{\"id\":\"ec56f623-b918-4b36-8dc8-94f39c079947\",\"sourceKey\":\"custom:c962ac31-5753-4159-b5ee-4f71b20805ca\",\"effect\":{\"key\":\"custom:c962ac31-5753-4159-b5ee-4f71b20805ca\",\"name\":\"灼灼焰影\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"E1\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "key": "custom:749998d4-51d3-45d2-890b-8c75132261ef",
+            "name": "灼灼焰影·正义",
+            "type": "base",
+            "amount": 20,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "正义",
+              "卡牌伤害"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4",
+              "signature": "[{\"id\":\"6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4\",\"sourceKey\":\"custom:749998d4-51d3-45d2-890b-8c75132261ef\",\"effect\":{\"key\":\"custom:749998d4-51d3-45d2-890b-8c75132261ef\",\"name\":\"灼灼焰影·正义\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:749998d4-51d3-45d2-890b-8c75132261ef",
+              "name": "灼灼焰影·正义",
+              "type": "base",
+              "amount": 30,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "正义",
+                "卡牌伤害"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4",
+                "signature": "[{\"id\":\"6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4\",\"sourceKey\":\"custom:749998d4-51d3-45d2-890b-8c75132261ef\",\"effect\":{\"key\":\"custom:749998d4-51d3-45d2-890b-8c75132261ef\",\"name\":\"灼灼焰影·正义\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[\"正义\",\"卡牌伤害\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "critDamage",
+            "amount": 20,
+            "scope": "team",
+            "tags": [
+              "卡牌伤害",
+              "唯一"
+            ],
+            "conditionText": "己方唯一攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "符文纹样锤",
+            "key": "client-effect:equipment:eq_ds05_001:s5_description:critDamage:暴击伤害:team:卡牌伤害:0",
+            "source": "局内装备",
+            "sourceId": "eq_ds05_001",
+            "coverage": 100,
+            "note": "己方唯一攻击卡牌暴击伤害+20%（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "己方唯一攻击卡牌暴击伤害+20%（不可叠加）",
+            "sourceEntryId": "equipment:eq_ds05_001:s5_description",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_ds05_001:s5_description:critDamage:暴击伤害:team:卡牌伤害:0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_ds05_001",
+              "key": "client-effect:equipment:eq_ds05_001:s5_description:critDamage:暴击伤害:team:卡牌伤害:0"
+            },
+            "v2Stacking": "nonstack"
+          },
+          {
+            "type": "atkPercent",
+            "amount": 3,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "通过自身卡牌或EGO技能获得行动点时，1回合内己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "终极指令",
+            "key": "client-effect:equipment:eq_g05_008:s5_description:atkPercent:攻击力:team:条件：通过自身卡牌或EGO技能获得行动点时:0",
+            "source": "局内装备",
+            "sourceId": "eq_g05_008",
+            "originalConditionTags": [
+              "条件：通过自身卡牌或EGO技能获得行动点时"
+            ],
+            "coverage": 100,
+            "note": "通过自身卡牌或EGO技能获得行动点时，1回合内己方攻击力+3%（最多叠加6层）",
+            "requiresManualSetup": false,
+            "referenceText": "通过自身卡牌或EGO技能获得行动点时，1回合内己方攻击力+3%（最多叠加6层）",
+            "sourceEntryId": "equipment:eq_g05_008:s5_description",
+            "mode": "layers",
+            "layers": 6,
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_g05_008:s5_description:atkPercent:攻击力:team:条件：通过自身卡牌或EGO技能获得行动点时:0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_g05_008",
+              "key": "client-effect:equipment:eq_g05_008:s5_description:atkPercent:攻击力:team:条件：通过自身卡牌或EGO技能获得行动点时:0"
+            }
+          },
+          {
+            "name": "黑铅之戒（薇薇安） · 伤害总量",
+            "type": "base",
+            "amount": 20,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "卡牌伤害",
+              "正义战员"
+            ],
+            "start": "current",
+            "conditionText": "搭档主战员的卡牌凝聚大于等于4层时，正义属性的己方攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "30137_c1_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员的卡牌凝聚大于等于4层时"
+            ],
+            "note": "搭档主战员的防御力提升16%。搭档主战员的卡牌凝聚大于等于4层时，正义属性的己方攻击卡牌伤害总量提升20%。（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员的防御力提升16%。\n搭档主战员的卡牌凝聚大于等于4层时，正义属性的己方攻击卡牌伤害总量提升20%。（不可叠加）",
+            "sourceEntryId": "partnerPassives:30137_c1_lv1:description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:partnerPassives:30137_c1_lv1:description:base:伤害总量:team:卡牌伤害,条件：搭档主战员的卡牌凝聚大于等于4层时:0",
+            "mode": "fixed"
+          },
+          {
+            "name": "黑铅之戒（薇薇安）",
+            "type": "critRate",
+            "amount": 6,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "正义战员"
+            ],
+            "start": "current",
+            "conditionText": "搭档主战员正义卡牌凝聚叠加时，1回合内正义属性的己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "30137_c2_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员正义卡牌凝聚叠加时"
+            ],
+            "note": "搭档主战员正义卡牌凝聚叠加时，1回合内正义属性的己方暴击率+6%。(不可叠加)",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员正义卡牌凝聚叠加时，1回合内正义属性的己方暴击率+6%。(不可叠加)",
+            "sourceEntryId": "partnerPassives:30137_c2_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:partnerPassives:30137_c2_lv1:description:critRate:暴击率:team:条件：搭档主战员正义卡牌凝聚叠加时:0"
+          },
+          {
+            "name": "记忆：强制-全体攻击力",
+            "type": "atkPercent",
+            "amount": 6,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "基础卡牌叠加时，己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_b_c2_4_3",
+            "originalConditionTags": [
+              "条件：基础卡牌叠加时"
+            ],
+            "note": "基础卡牌叠加时，己方攻击力+6%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "requiresManualSetup": false,
+            "referenceText": "基础卡牌叠加时，己方攻击力+6%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "sourceEntryId": "seasonMemory:card_ds05_b_c2_4_3:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:atkPercent:攻击力:team:条件：基础卡牌叠加时:0"
+          },
+          {
+            "name": "记忆：强制-全体总量-常驻",
+            "type": "base",
+            "amount": 15,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_b_c2_4_4",
+            "note": "基础卡牌叠加时，己方伤害总量提升8%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "requiresManualSetup": false,
+            "referenceText": "基础卡牌叠加时，己方伤害总量提升8%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "sourceEntryId": "seasonMemory:card_ds05_b_c2_4_4:desc",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_b_c2_4_4:desc:base:伤害总量:team::0"
+          },
+          {
+            "name": "初遇雪花 · 4件套 · 伤害总量",
+            "type": "base",
+            "amount": 10,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "卡牌伤害"
+            ],
+            "start": "current",
+            "conditionText": "[细雪]：每有1层细雪，即可使己方攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": true,
+            "sourceId": "set_public_031",
+            "originalConditionTags": [
+              "条件：[细雪]：每有1层细雪"
+            ],
+            "note": "凝聚卡牌叠加时，获得[细雪]1（每个战员1次）[细雪]：每有1层细雪，即可使己方攻击卡牌伤害总量提升10%，若为正义属性，则额外提升5%（最多叠加2层），叠加2层时己方正义属性攻击卡牌暴击伤害+15%",
+            "requiresManualSetup": false,
+            "referenceText": "凝聚卡牌叠加时，获得[细雪]1（每个战员1次）\n[细雪]：每有1层细雪，即可使己方攻击卡牌伤害总量提升10%，若为正义属性，则额外提升5%（最多叠加2层），叠加2层时己方正义属性攻击卡牌暴击伤害+15%",
+            "sourceEntryId": "memorySets:set_public_031:set4_description",
+            "mode": "layers",
+            "layers": 1,
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:memorySets:set_public_031:set4_description:base:伤害总量:team:卡牌伤害,条件：[细雪]：每有1层细雪:0"
+          },
+          {
+            "name": "初遇雪花 · 4件套 · 正义追加伤害总量",
+            "type": "base",
+            "amount": 5,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "卡牌伤害",
+              "正义"
+            ],
+            "start": "current",
+            "conditionText": "[细雪]：每有1层细雪，即可使己方攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": true,
+            "sourceId": "set_public_031",
+            "originalConditionTags": [
+              "条件：[细雪]：每有1层细雪"
+            ],
+            "note": "凝聚卡牌叠加时，获得[细雪]1（每个战员1次）[细雪]：每有1层细雪，即可使己方攻击卡牌伤害总量提升10%，若为正义属性，则额外提升5%（最多叠加2层），叠加2层时己方正义属性攻击卡牌暴击伤害+15%",
+            "requiresManualSetup": false,
+            "referenceText": "凝聚卡牌叠加时，获得[细雪]1（每个战员1次）\n[细雪]：每有1层细雪，即可使己方攻击卡牌伤害总量提升10%，若为正义属性，则额外提升5%（最多叠加2层），叠加2层时己方正义属性攻击卡牌暴击伤害+15%",
+            "sourceEntryId": "memorySets:set_public_031:set4_description",
+            "mode": "layers",
+            "layers": 1,
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:memorySets:set_public_031:set4_description:base:正义追加伤害总量:team:卡牌伤害,条件：[细雪]：每有1层细雪,正义:0"
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:30136:role:59e9a346-a532-47d6-8576-ea282cca2c37": true,
+          "role:30136:role:f13901f1-8f9e-4048-8697-e0586a14e3d1": true,
+          "card:c_30136_srt4_rsp2:c6348dde-cf06-4130-8184-ebf7c09f58f6:b7ed66f9-0e94-409a-b42b-6b8457cba3c0": true,
+          "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:e0015f56-fdda-4f45-9b90-202e11e99bd8": true,
+          "card:c_30136_uni1_rsp5:0ba07016-6f9d-4569-a59d-cb61bde95d8a:cd3805d6-2873-43bf-bfb1-411b3472083e": true,
+          "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:ec56f623-b918-4b36-8dc8-94f39c079947": true,
+          "card:c_30136_uni4:3f258fc3-3912-48d0-8684-49eedb49758a:6b88ccc7-e4f7-4f8d-9b5a-9ad3db736ec4": true,
+          "card:card_ds05_b_c2_4_3:482abe68-4128-4087-8c60-1a0322c1d133:memory-default:card_ds05_b_c2_4_3:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:atkPercent:攻击力:team:条件：基础卡牌叠加时:0": true,
+          "card:card_ds05_b_c2_4_3:482abe68-4128-4087-8c60-1a0322c1d133:memory-default:card_ds05_b_c2_4_3:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:base:伤害总量:team::0": true,
+          "role:30136:role:97769102-9e37-4613-a92c-14e630d30a04": true,
+          "role:30136:role:d0e7cfac-8e22-4a43-bc49-46bee4bf8c82": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "30136:weapon": true,
+          "30136:armor": true,
+          "30136:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_ds05_001",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "armor": {
+            "id": "eq_pub_023",
+            "tier": "5",
+            "effectsLinked": true
+          },
+          "accessory": {
+            "id": "eq_g05_008",
+            "tier": "5",
+            "effectsLinked": true
+          }
+        },
+        "weaponAtk": 82,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "30136",
+        "atk": 521,
+        "def": 377,
+        "crit": 4.7,
+        "critDamage": 134.3,
+        "partnerDef": 16,
+        "note": "0+1",
+        "v2PotentialDefaultOwner": "30136",
+        "characterName": "布蕾兹贝尔"
+      },
+      {
+        "name": "蒂菲拉2+1",
+        "cards": [
+          {
+            "id": "b38a3b20-db34-4eec-a1a5-0cbbc01e0a91",
+            "name": "量子晶种",
+            "copies": 3,
+            "libraryId": "c_30084_srt4",
+            "versionId": "c_30084_srt4_rsp2",
+            "category": "character"
+          },
+          {
+            "id": "b26d728c-52a1-4c47-a98e-50e78c211834",
+            "name": "双重造物",
+            "copies": 1,
+            "libraryId": "c_30084_uni3",
+            "versionId": "c_30084_uni3",
+            "category": "character"
+          },
+          {
+            "id": "a7fc7043-4fe4-4a5d-a2e0-52d4492cd12a",
+            "name": "事件视界",
+            "copies": 1,
+            "libraryId": "c_30084_uni4",
+            "versionId": "c_30084_uni4",
+            "category": "character"
+          },
+          {
+            "id": "e8d176fb-6b13-4cfa-97dc-aa853b267cff",
+            "name": "坚守荣光",
+            "copies": 1,
+            "libraryId": "card_ne_00020",
+            "versionId": "card_ne_00020",
+            "category": "neutral"
+          },
+          {
+            "id": "21686378-3dff-4a41-bbf6-ab9c7225c20d",
+            "name": "记忆：强制",
+            "copies": 1,
+            "category": "special",
+            "libraryId": "card_ds05_b_c2_4_1",
+            "versionId": "card_ds05_b_c2_4_3"
+          }
+        ],
+        "events": [],
+        "buffs": [
+          {
+            "key": "custom:6fc27ee8-ed99-499a-8919-cc29483ac7e6",
+            "name": "三角",
+            "type": "base",
+            "amount": 30,
+            "scope": "team",
+            "mode": "layers",
+            "layers": 10,
+            "coverage": 100,
+            "tags": [
+              "三角"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30084:role:604dc2a1-4a18-44d9-adff-6b07aa75e6ef",
+              "signature": "[{\"id\":\"604dc2a1-4a18-44d9-adff-6b07aa75e6ef\",\"sourceKey\":\"custom:6fc27ee8-ed99-499a-8919-cc29483ac7e6\",\"effect\":{\"key\":\"custom:6fc27ee8-ed99-499a-8919-cc29483ac7e6\",\"name\":\"三角\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":10,\"coverage\":100,\"tags\":[\"三角\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:6fc27ee8-ed99-499a-8919-cc29483ac7e6",
+              "name": "三角",
+              "type": "base",
+              "amount": 30,
+              "scope": "team",
+              "mode": "layers",
+              "layers": 10,
+              "coverage": 100,
+              "tags": [
+                "三角"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30084:role:604dc2a1-4a18-44d9-adff-6b07aa75e6ef",
+                "signature": "[{\"id\":\"604dc2a1-4a18-44d9-adff-6b07aa75e6ef\",\"sourceKey\":\"custom:6fc27ee8-ed99-499a-8919-cc29483ac7e6\",\"effect\":{\"key\":\"custom:6fc27ee8-ed99-499a-8919-cc29483ac7e6\",\"name\":\"三角\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":10,\"coverage\":100,\"tags\":[\"三角\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "key": "custom:4398e0f2-b640-44e5-844a-c28ae8495937",
+            "name": "潜能07·暴击伤害提升",
+            "type": "critDamage",
+            "amount": 10,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2ExclusiveGroup": "potential07:critDamage",
+            "v2DefaultSource": {
+              "key": "role:30084:role:331a9701-48e6-4133-8e41-fe38a2078a22",
+              "signature": "[{\"id\":\"331a9701-48e6-4133-8e41-fe38a2078a22\",\"sourceKey\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"effect\":{\"key\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"name\":\"潜能07·暴击伤害提升\",\"type\":\"critDamage\",\"amount\":10,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:4398e0f2-b640-44e5-844a-c28ae8495937",
+              "name": "潜能07·暴击伤害提升",
+              "type": "critDamage",
+              "amount": 10,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2ExclusiveGroup": "potential07:critDamage",
+              "v2DefaultSource": {
+                "key": "role:30084:role:331a9701-48e6-4133-8e41-fe38a2078a22",
+                "signature": "[{\"id\":\"331a9701-48e6-4133-8e41-fe38a2078a22\",\"sourceKey\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"effect\":{\"key\":\"custom:4398e0f2-b640-44e5-844a-c28ae8495937\",\"name\":\"潜能07·暴击伤害提升\",\"type\":\"critDamage\",\"amount\":10,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "base",
+            "amount": 15,
+            "scope": "team",
+            "tags": [
+              "卡牌伤害",
+              "黑暗中的恒星"
+            ],
+            "conditionText": "搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "黑暗中的恒星（蒂亚娜） · 伤害总量",
+            "key": "client-effect:partnerPassives:30085_c1_lv1:description:base:伤害总量:team:卡牌伤害,条件：搭档主战员生成3张消耗卡牌时:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30085_c1_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员生成3张消耗卡牌时"
+            ],
+            "coverage": 100,
+            "note": "搭档主战员的防御力提升16%。搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌伤害总量提升15%。（最多叠加2层）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员的防御力提升16%。\n搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌伤害总量提升15%。（最多叠加2层）",
+            "sourceEntryId": "partnerPassives:30085_c1_lv1:description",
+            "mode": "layers",
+            "layers": 2,
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30084:role:dd9241ff-759e-4391-b0b4-cef0e349c308",
+              "signature": "[{\"id\":\"dd9241ff-759e-4391-b0b4-cef0e349c308\",\"sourceKey\":\"client-effect:partnerPassives:30085_c1_lv1:description:base:伤害总量:team:卡牌伤害,条件：搭档主战员生成3张消耗卡牌时:0\",\"effect\":{\"type\":\"base\",\"amount\":15,\"scope\":\"team\",\"tags\":[\"卡牌伤害\",\"黑暗中的恒星\"],\"conditionText\":\"搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"黑暗中的恒星（蒂亚娜） · 伤害总量\",\"key\":\"client-effect:partnerPassives:30085_c1_lv1:description:base:伤害总量:team:卡牌伤害,条件：搭档主战员生成3张消耗卡牌时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30085_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员生成3张消耗卡牌时\"],\"coverage\":100,\"note\":\"搭档主战员的防御力提升16%。搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌伤害总量提升15%。（最多叠加2层）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员的防御力提升16%。\\n搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌伤害总量提升15%。（最多叠加2层）\",\"sourceEntryId\":\"partnerPassives:30085_c1_lv1:description\",\"mode\":\"layers\",\"layers\":2,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "base",
+              "amount": 15,
+              "scope": "team",
+              "tags": [
+                "卡牌伤害",
+                "黑暗中的恒星"
+              ],
+              "conditionText": "搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "黑暗中的恒星（蒂亚娜） · 伤害总量",
+              "key": "client-effect:partnerPassives:30085_c1_lv1:description:base:伤害总量:team:卡牌伤害,条件：搭档主战员生成3张消耗卡牌时:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30085_c1_lv1",
+              "originalConditionTags": [
+                "条件：搭档主战员生成3张消耗卡牌时"
+              ],
+              "coverage": 100,
+              "note": "搭档主战员的防御力提升16%。搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌伤害总量提升15%。（最多叠加2层）",
+              "requiresManualSetup": false,
+              "referenceText": "搭档主战员的防御力提升16%。\n搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌伤害总量提升15%。（最多叠加2层）",
+              "sourceEntryId": "partnerPassives:30085_c1_lv1:description",
+              "mode": "layers",
+              "layers": 2,
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30084:role:dd9241ff-759e-4391-b0b4-cef0e349c308",
+                "signature": "[{\"id\":\"dd9241ff-759e-4391-b0b4-cef0e349c308\",\"sourceKey\":\"client-effect:partnerPassives:30085_c1_lv1:description:base:伤害总量:team:卡牌伤害,条件：搭档主战员生成3张消耗卡牌时:0\",\"effect\":{\"type\":\"base\",\"amount\":15,\"scope\":\"team\",\"tags\":[\"卡牌伤害\",\"黑暗中的恒星\"],\"conditionText\":\"搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"黑暗中的恒星（蒂亚娜） · 伤害总量\",\"key\":\"client-effect:partnerPassives:30085_c1_lv1:description:base:伤害总量:team:卡牌伤害,条件：搭档主战员生成3张消耗卡牌时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30085_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员生成3张消耗卡牌时\"],\"coverage\":100,\"note\":\"搭档主战员的防御力提升16%。搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌伤害总量提升15%。（最多叠加2层）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员的防御力提升16%。\\n搭档主战员生成3张消耗卡牌时，下次发动的己方攻击卡牌伤害总量提升15%。（最多叠加2层）\",\"sourceEntryId\":\"partnerPassives:30085_c1_lv1:description\",\"mode\":\"layers\",\"layers\":2,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "critRate",
+            "amount": 6,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "黑暗中的恒星（蒂亚娜）",
+            "key": "client-effect:partnerPassives:30085_c2_lv1:description:critRate:暴击率:team:条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30085_c2_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时"
+            ],
+            "coverage": 100,
+            "note": "搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方暴击率+6%。（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方暴击率+6%。（不可叠加）",
+            "sourceEntryId": "partnerPassives:30085_c2_lv1:description",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30084:role:d3cbc412-72a9-422d-8e66-31b52a3b92bf",
+              "signature": "[{\"id\":\"d3cbc412-72a9-422d-8e66-31b52a3b92bf\",\"sourceKey\":\"client-effect:partnerPassives:30085_c2_lv1:description:critRate:暴击率:team:条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":6,\"scope\":\"team\",\"tags\":[],\"conditionText\":\"搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"黑暗中的恒星（蒂亚娜）\",\"key\":\"client-effect:partnerPassives:30085_c2_lv1:description:critRate:暴击率:team:条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30085_c2_lv1\",\"originalConditionTags\":[\"条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时\"],\"coverage\":100,\"note\":\"搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方暴击率+6%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方暴击率+6%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30085_c2_lv1:description\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critRate",
+              "amount": 6,
+              "scope": "team",
+              "tags": [],
+              "conditionText": "搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "黑暗中的恒星（蒂亚娜）",
+              "key": "client-effect:partnerPassives:30085_c2_lv1:description:critRate:暴击率:team:条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30085_c2_lv1",
+              "originalConditionTags": [
+                "条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时"
+              ],
+              "coverage": 100,
+              "note": "搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方暴击率+6%。（不可叠加）",
+              "requiresManualSetup": false,
+              "referenceText": "搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方暴击率+6%。（不可叠加）",
+              "sourceEntryId": "partnerPassives:30085_c2_lv1:description",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30084:role:d3cbc412-72a9-422d-8e66-31b52a3b92bf",
+                "signature": "[{\"id\":\"d3cbc412-72a9-422d-8e66-31b52a3b92bf\",\"sourceKey\":\"client-effect:partnerPassives:30085_c2_lv1:description:critRate:暴击率:team:条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":6,\"scope\":\"team\",\"tags\":[],\"conditionText\":\"搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"黑暗中的恒星（蒂亚娜）\",\"key\":\"client-effect:partnerPassives:30085_c2_lv1:description:critRate:暴击率:team:条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30085_c2_lv1\",\"originalConditionTags\":[\"条件：搭档主战员通过秩序卡牌同时触发获得护盾和治愈时\"],\"coverage\":100,\"note\":\"搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方暴击率+6%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员通过秩序卡牌同时触发获得护盾和治愈时，1回合内己方暴击率+6%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30085_c2_lv1:description\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "type": "atkPercent",
+            "amount": 8,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "乱世之触",
+            "key": "client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0",
+            "source": "局内装备",
+            "sourceId": "eq_pub_039",
+            "coverage": 100,
+            "note": "己方攻击力+8%\n自身击败敌人时，压力最高的主战员压力减少2",
+            "requiresManualSetup": false,
+            "referenceText": "己方攻击力+8%\n自身击败敌人时，压力最高的主战员压力减少2",
+            "sourceEntryId": "equipment:eq_pub_039:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_pub_039",
+              "key": "client-effect:equipment:eq_pub_039:s5_description:atkPercent:攻击力:team::0"
+            }
+          },
+          {
+            "type": "atkPercent",
+            "amount": 10,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "通过卡牌恢复时，1回合内己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "森林三叶草",
+            "key": "client-effect:equipment:eq_sec_004:s5_description:atkPercent:攻击力:team:条件：通过卡牌恢复时:0",
+            "source": "局内装备",
+            "sourceId": "eq_sec_004",
+            "originalConditionTags": [
+              "条件：通过卡牌恢复时"
+            ],
+            "coverage": 100,
+            "note": "通过卡牌恢复时，1回合内己方攻击力+10%（最多叠加1次）",
+            "requiresManualSetup": false,
+            "referenceText": "通过卡牌恢复时，1回合内己方攻击力+10%（最多叠加1次）",
+            "sourceEntryId": "equipment:eq_sec_004:s5_description",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_sec_004:s5_description:atkPercent:攻击力:team:条件：通过卡牌恢复时:0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_sec_004",
+              "key": "client-effect:equipment:eq_sec_004:s5_description:atkPercent:攻击力:team:条件：通过卡牌恢复时:0"
+            }
+          },
+          {
+            "key": "custom:03bb3ba1-2901-4999-9151-4041d039628a",
+            "name": "事件视界",
+            "type": "base",
+            "amount": 40,
+            "scope": "team",
+            "mode": "layers",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [
+              "事件视界"
+            ],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30084_uni4:a7fc7043-4fe4-4a5d-a2e0-52d4492cd12a:60ef346a-1f43-4827-9a61-5378e04d8ce5",
+              "signature": "[{\"id\":\"60ef346a-1f43-4827-9a61-5378e04d8ce5\",\"sourceKey\":\"custom:03bb3ba1-2901-4999-9151-4041d039628a\",\"effect\":{\"key\":\"custom:03bb3ba1-2901-4999-9151-4041d039628a\",\"name\":\"事件视界\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":1,\"coverage\":100,\"tags\":[\"事件视界\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:03bb3ba1-2901-4999-9151-4041d039628a",
+              "name": "事件视界",
+              "type": "base",
+              "amount": 40,
+              "scope": "team",
+              "mode": "layers",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [
+                "事件视界"
+              ],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30084_uni4:a7fc7043-4fe4-4a5d-a2e0-52d4492cd12a:60ef346a-1f43-4827-9a61-5378e04d8ce5",
+                "signature": "[{\"id\":\"60ef346a-1f43-4827-9a61-5378e04d8ce5\",\"sourceKey\":\"custom:03bb3ba1-2901-4999-9151-4041d039628a\",\"effect\":{\"key\":\"custom:03bb3ba1-2901-4999-9151-4041d039628a\",\"name\":\"事件视界\",\"type\":\"base\",\"amount\":40,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":1,\"coverage\":100,\"tags\":[\"事件视界\"],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\"},1]"
+              }
+            }
+          },
+          {
+            "name": "记忆：强制-全体攻击力",
+            "type": "atkPercent",
+            "amount": 6,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "基础卡牌叠加时，己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_b_c2_4_3",
+            "originalConditionTags": [
+              "条件：基础卡牌叠加时"
+            ],
+            "note": "基础卡牌叠加时，己方攻击力+6%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "requiresManualSetup": false,
+            "referenceText": "基础卡牌叠加时，己方攻击力+6%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "sourceEntryId": "seasonMemory:card_ds05_b_c2_4_3:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:atkPercent:攻击力:team:条件：基础卡牌叠加时:0"
+          },
+          {
+            "name": "记忆：强制-全体总量-常驻",
+            "type": "base",
+            "amount": 15,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "card_ds05_b_c2_4_4",
+            "originalConditionTags": [
+              "条件：基础卡牌叠加时"
+            ],
+            "note": "基础卡牌叠加时，己方伤害总量提升8%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "requiresManualSetup": false,
+            "referenceText": "基础卡牌叠加时，己方伤害总量提升8%\n（每回合1次，每场战斗2次）\n己方伤害总量提升15%",
+            "sourceEntryId": "seasonMemory:card_ds05_b_c2_4_4:desc",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_b_c2_4_4:desc:base:伤害总量:team::0"
+          },
+          {
+            "name": "光荣主宰 · 4件套",
+            "type": "base",
+            "amount": 5,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "conditionText": "生成或发动带消耗词条的技能卡牌时，己方的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "set_public_025",
+            "originalConditionTags": [
+              "条件：生成或发动带消耗词条的技能卡牌时"
+            ],
+            "note": "生成或发动带消耗词条的技能卡牌时，己方的伤害总量提升5%（最高15%）",
+            "requiresManualSetup": false,
+            "referenceText": "生成或发动带消耗词条的技能卡牌时，己方的伤害总量提升5%（最高15%）",
+            "sourceEntryId": "memorySets:set_public_025:set4_description",
+            "mode": "layers",
+            "layers": 3,
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:memorySets:set_public_025:set4_description:base:伤害总量:team:条件：生成或发动带消耗词条的技能卡牌时:0"
+          }
+        ],
+        "potentialMain": "unique",
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:30084:role:604dc2a1-4a18-44d9-adff-6b07aa75e6ef": true,
+          "role:30084:role:331a9701-48e6-4133-8e41-fe38a2078a22": true,
+          "role:30084:role:dd9241ff-759e-4391-b0b4-cef0e349c308": true,
+          "role:30084:role:d3cbc412-72a9-422d-8e66-31b52a3b92bf": true,
+          "card:c_30084_uni4:a7fc7043-4fe4-4a5d-a2e0-52d4492cd12a:60ef346a-1f43-4827-9a61-5378e04d8ce5": true,
+          "card:card_ds05_b_c2_4_3:21686378-3dff-4a41-bbf6-ab9c7225c20d:memory-default:card_ds05_b_c2_4_3:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:atkPercent:攻击力:team:条件：基础卡牌叠加时:0": true,
+          "card:card_ds05_b_c2_4_3:21686378-3dff-4a41-bbf6-ab9c7225c20d:memory-default:card_ds05_b_c2_4_3:client-effect:seasonMemory:card_ds05_b_c2_4_3:desc:base:伤害总量:team::0": true
+        },
+        "v2DefaultEquipmentSeen": {
+          "30084:weapon": true,
+          "30084:armor": true,
+          "30084:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_039",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30084"
+          },
+          "armor": {
+            "id": "eq_pub_023",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30084"
+          },
+          "accessory": {
+            "id": "eq_sec_004",
+            "tier": "5",
+            "effectsLinked": true
+          }
+        },
+        "weaponAtk": 90,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "30084",
+        "note": "2+1",
+        "v2PotentialDefaultOwner": "30084",
+        "characterName": "蒂菲拉"
+      }
+    ],
+    "combat": {
+      "mode": "points",
+      "defense": 2100,
+      "correction": 0.36
+    }
+  }
+}

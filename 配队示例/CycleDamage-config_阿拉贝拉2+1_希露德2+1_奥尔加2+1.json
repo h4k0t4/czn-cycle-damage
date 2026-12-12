@@ -1,0 +1,1719 @@
+{
+  "format": "czn-cycle-damage",
+  "version": 1,
+  "state": {
+    "cycles": 8,
+    "roles": [
+      {
+        "name": "阿拉贝拉2+1",
+        "cards": [
+          {
+            "id": "f6e620f9-33a1-4f4f-ab1e-e1655bcd16b5",
+            "name": "虚无宣判",
+            "copies": 3,
+            "libraryId": "c_30115_uni2",
+            "versionId": "c_30115_uni2_rsp2",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "6e218c9e-8b82-432a-ada6-cba54ff88222",
+            "name": "观察游戏",
+            "copies": 1,
+            "libraryId": "c_30115_uni1",
+            "versionId": "c_30115_uni1_rsp4",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "feaf14f7-d1ab-4f02-af60-ebc7ad20c5ae",
+            "name": "哀鸣吧",
+            "copies": 1,
+            "v2RecordClosed": true,
+            "libraryId": "c_30115_srt4",
+            "versionId": "c_30115_srt4_rsp4",
+            "category": "character"
+          },
+          {
+            "id": "1c15b71c-bc9f-497b-9506-021e467e3d68",
+            "name": "摧残束缚",
+            "copies": 2,
+            "v2RecordClosed": true,
+            "libraryId": "c_30115_uni3",
+            "versionId": "c_30115_uni3_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "fce1fb2c-8599-4b6b-91c5-d9f3c862606b",
+            "name": "斩断尘缘",
+            "copies": 1,
+            "libraryId": "card_ds04_des_30033",
+            "versionId": "card_ds04_des_30033",
+            "v2RecordClosed": true
+          }
+        ],
+        "events": [
+          {
+            "name": "裂隙合计",
+            "cardId": "",
+            "rate": 5080,
+            "count": 1,
+            "tags": [
+              "持续伤害",
+              "裂隙",
+              "本能"
+            ],
+            "v2RecordClosed": true,
+            "onlyTurn": "1"
+          },
+          {
+            "name": "裂隙合计",
+            "cardId": "",
+            "rate": 5480,
+            "count": 1,
+            "tags": [
+              "持续伤害",
+              "裂隙",
+              "本能"
+            ],
+            "v2RecordClosed": true,
+            "onlyTurn": "2-8"
+          },
+          {
+            "name": "裂隙-Dummy",
+            "cardId": "",
+            "rate": 0,
+            "count": 14,
+            "tags": [
+              "持续伤害",
+              "裂隙"
+            ],
+            "v2RecordClosed": true
+          },
+          {
+            "name": "哀鸣吧",
+            "cardId": "feaf14f7-d1ab-4f02-af60-ebc7ad20c5ae",
+            "rate": 60,
+            "count": 1,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "哀鸣吧",
+              "1费",
+              "费用≤1",
+              "先导"
+            ],
+            "potentialCategory": "unique",
+            "v2CardTagSignature": "[5,\"阿拉贝拉\",\"feaf14f7-d1ab-4f02-af60-ebc7ad20c5ae\",\"c_30115_srt4\",\"c_30115_srt4_rsp4\",\"哀鸣吧\",[\"先导\"]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "哀鸣吧",
+              "1费",
+              "费用≤1",
+              "先导"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true,
+            "damageStat": "attack"
+          },
+          {
+            "name": "虚无宣判",
+            "cardId": "f6e620f9-33a1-4f4f-ab1e-e1655bcd16b5",
+            "rate": 60,
+            "count": 3,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "虚无宣判",
+              "1费",
+              "费用≤1"
+            ],
+            "potentialCategory": "unique",
+            "v2CardTagSignature": "[5,\"阿拉贝拉\",\"f6e620f9-33a1-4f4f-ab1e-e1655bcd16b5\",\"c_30115_uni2\",\"c_30115_uni2_rsp2\",\"虚无宣判\",[]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "虚无宣判",
+              "1费",
+              "费用≤1"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true,
+            "damageStat": "attack"
+          },
+          {
+            "name": "摧残束缚",
+            "cardId": "1c15b71c-bc9f-497b-9506-021e467e3d68",
+            "rate": 60,
+            "count": 12,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "摧残束缚",
+              "1费",
+              "费用≤1"
+            ],
+            "potentialCategory": "unique",
+            "v2CardTagSignature": "[5,\"阿拉贝拉\",\"1c15b71c-bc9f-497b-9506-021e467e3d68\",\"c_30115_uni3\",\"c_30115_uni3_rsp5\",\"摧残束缚\",[]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "摧残束缚",
+              "1费",
+              "费用≤1"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true,
+            "damageStat": "attack"
+          }
+        ],
+        "buffs": [
+          {
+            "name": "裂隙扩张",
+            "type": "base",
+            "amount": 20,
+            "tags": [
+              "裂隙"
+            ],
+            "v2RecordClosed": true
+          },
+          {
+            "name": "斩断尘缘",
+            "type": "add",
+            "amount": 120,
+            "coverage": 100,
+            "scope": "self",
+            "tags": [],
+            "start": "current",
+            "v2RecordClosed": true
+          },
+          {
+            "type": "critRate",
+            "amount": 10,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "搭档主战员主动赋予裂隙时，其",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "蕴毒赎罪（莉希妮娅）",
+            "key": "client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30116_c1_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员主动赋予裂隙时"
+            ],
+            "coverage": 100,
+            "note": "搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）",
+            "sourceEntryId": "partnerPassives:30116_c1_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30115:role:55e8ae45-7bd1-473a-bdbf-1628c85ce07a",
+              "signature": "[{\"id\":\"55e8ae45-7bd1-473a-bdbf-1628c85ce07a\",\"sourceKey\":\"client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"搭档主战员主动赋予裂隙时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕴毒赎罪（莉希妮娅）\",\"key\":\"client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30116_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员主动赋予裂隙时\"],\"coverage\":100,\"note\":\"搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30116_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"搭档主战员主动赋予裂隙时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕴毒赎罪（莉希妮娅）\",\"key\":\"client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30116_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员主动赋予裂隙时\"],\"coverage\":100,\"note\":\"搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30116_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critRate",
+              "amount": 10,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "搭档主战员主动赋予裂隙时，其",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "蕴毒赎罪（莉希妮娅）",
+              "key": "client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30116_c1_lv1",
+              "originalConditionTags": [
+                "条件：搭档主战员主动赋予裂隙时"
+              ],
+              "coverage": 100,
+              "note": "搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）",
+              "requiresManualSetup": false,
+              "referenceText": "搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）",
+              "sourceEntryId": "partnerPassives:30116_c1_lv1:description",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30115:role:55e8ae45-7bd1-473a-bdbf-1628c85ce07a",
+                "signature": "[{\"id\":\"55e8ae45-7bd1-473a-bdbf-1628c85ce07a\",\"sourceKey\":\"client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"搭档主战员主动赋予裂隙时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕴毒赎罪（莉希妮娅）\",\"key\":\"client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30116_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员主动赋予裂隙时\"],\"coverage\":100,\"note\":\"搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30116_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"搭档主战员主动赋予裂隙时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕴毒赎罪（莉希妮娅）\",\"key\":\"client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30116_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员主动赋予裂隙时\"],\"coverage\":100,\"note\":\"搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员主动赋予裂隙时，其暴击率+10%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30116_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30116_c1_lv1:description:critRate:暴击率:self:条件：搭档主战员主动赋予裂隙时:0\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "vulnerability",
+            "amount": 4,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "[剧毒]：搭档主战员对该目标造成的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "蕴毒赎罪（莉希妮娅）",
+            "key": "client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0",
+            "source": "伙伴等级被动",
+            "sourceId": "30116_c2_lv1",
+            "coverage": 100,
+            "note": "搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。\n[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）",
+            "sourceEntryId": "partnerPassives:30116_c2_lv1:description",
+            "mode": "layers",
+            "layers": 4,
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30115:role:64d8fc50-9532-433f-8c6b-94adf31a5955",
+              "signature": "[{\"id\":\"64d8fc50-9532-433f-8c6b-94adf31a5955\",\"sourceKey\":\"client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0\",\"effect\":{\"type\":\"vulnerability\",\"amount\":4,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[剧毒]：搭档主战员对该目标造成的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕴毒赎罪（莉希妮娅）\",\"key\":\"client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30116_c2_lv1\",\"coverage\":100,\"note\":\"搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。\\n[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）\",\"sourceEntryId\":\"partnerPassives:30116_c2_lv1:description\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"vulnerability\",\"amount\":4,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[剧毒]：搭档主战员对该目标造成的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕴毒赎罪（莉希妮娅）\",\"key\":\"client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30116_c2_lv1\",\"coverage\":100,\"note\":\"搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。\\n[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）\",\"sourceEntryId\":\"partnerPassives:30116_c2_lv1:description\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "vulnerability",
+              "amount": 4,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "[剧毒]：搭档主战员对该目标造成的",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "蕴毒赎罪（莉希妮娅）",
+              "key": "client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0",
+              "source": "伙伴等级被动",
+              "sourceId": "30116_c2_lv1",
+              "coverage": 100,
+              "note": "搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）",
+              "requiresManualSetup": false,
+              "referenceText": "搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。\n[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）",
+              "sourceEntryId": "partnerPassives:30116_c2_lv1:description",
+              "mode": "layers",
+              "layers": 4,
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30115:role:64d8fc50-9532-433f-8c6b-94adf31a5955",
+                "signature": "[{\"id\":\"64d8fc50-9532-433f-8c6b-94adf31a5955\",\"sourceKey\":\"client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0\",\"effect\":{\"type\":\"vulnerability\",\"amount\":4,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[剧毒]：搭档主战员对该目标造成的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕴毒赎罪（莉希妮娅）\",\"key\":\"client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30116_c2_lv1\",\"coverage\":100,\"note\":\"搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。\\n[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）\",\"sourceEntryId\":\"partnerPassives:30116_c2_lv1:description\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"vulnerability\",\"amount\":4,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[剧毒]：搭档主战员对该目标造成的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"蕴毒赎罪（莉希妮娅）\",\"key\":\"client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30116_c2_lv1\",\"coverage\":100,\"note\":\"搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员主动触发裂隙时，赋予目标[剧毒#1]1。\\n[剧毒]：搭档主战员对该目标造成的伤害总量提升4%（最多叠加4层）\",\"sourceEntryId\":\"partnerPassives:30116_c2_lv1:description\",\"mode\":\"layers\",\"layers\":4,\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30116_c2_lv1:description:base:伤害总量:self::0\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "atkPercent",
+            "amount": 18,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "混沌之识",
+            "key": "client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_pub_038",
+            "coverage": 100,
+            "note": "自身攻击力+18%\n自身击破时，随机主战员压力减少1",
+            "requiresManualSetup": false,
+            "referenceText": "自身攻击力+18%\n自身击破时，随机主战员压力减少1",
+            "sourceEntryId": "equipment:eq_pub_038:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0",
+            "v2EquipmentSource": {
+              "slot": "weapon",
+              "id": "eq_pub_038",
+              "key": "client-effect:equipment:eq_pub_038:s5_description:atkPercent:攻击力:self::0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "critRate",
+            "amount": 6,
+            "scope": "self",
+            "tags": [],
+            "name": "精灵王的金冠",
+            "key": "client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_p_sec_006",
+            "coverage": 100,
+            "note": "自身暴击率+6%",
+            "requiresManualSetup": false,
+            "referenceText": "自身暴击率+6%",
+            "sourceEntryId": "equipment:eq_p_sec_006:s5_description",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0",
+            "v2EquipmentSource": {
+              "slot": "armor",
+              "id": "eq_p_sec_006",
+              "key": "client-effect:equipment:eq_p_sec_006:s5_description:critRate:暴击率:self::0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "atkPercent",
+            "amount": 12,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "偶数回合自身",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "深绿黑夜 · 攻击力",
+            "key": "client-effect:equipment:eq_sec_012:s5_description:atkPercent:攻击力:self::0",
+            "source": "局内装备",
+            "sourceId": "eq_sec_012",
+            "coverage": 100,
+            "note": "偶数回合自身攻击力+12%，防御力+8%",
+            "requiresManualSetup": false,
+            "referenceText": "偶数回合自身攻击力+12%，防御力+8%",
+            "sourceEntryId": "equipment:eq_sec_012:s5_description",
+            "mode": "fixed",
+            "onlyTurn": "2，4，6，8，10",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_sec_012:s5_description:atkPercent:攻击力:self::0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_sec_012",
+              "key": "client-effect:equipment:eq_sec_012:s5_description:atkPercent:攻击力:self::0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "defPercent",
+            "amount": 8,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "偶数回合自身攻击力+12%，",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "深绿黑夜 · 防御力",
+            "key": "client-effect:equipment:eq_sec_012:s5_description:defPercent:防御力:self:条件：偶数回合自身攻击力+12%:0",
+            "source": "局内装备",
+            "sourceId": "eq_sec_012",
+            "originalConditionTags": [
+              "条件：偶数回合自身攻击力+12%"
+            ],
+            "coverage": 100,
+            "note": "偶数回合自身攻击力+12%，防御力+8%",
+            "requiresManualSetup": false,
+            "referenceText": "偶数回合自身攻击力+12%，防御力+8%",
+            "sourceEntryId": "equipment:eq_sec_012:s5_description",
+            "mode": "fixed",
+            "onlyTurn": "2，4，6，8，10",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_sec_012:s5_description:defPercent:防御力:self:条件：偶数回合自身攻击力+12%:0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_sec_012",
+              "key": "client-effect:equipment:eq_sec_012:s5_description:defPercent:防御力:self:条件：偶数回合自身攻击力+12%:0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "key": "custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519",
+            "name": "观察游戏IV",
+            "type": "add",
+            "amount": 80,
+            "scope": "self",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 100,
+            "tags": [],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30115_uni1_rsp4:6e218c9e-8b82-432a-ada6-cba54ff88222:8d2d673b-1dda-43a0-971f-a80580f515bc",
+              "signature": "[{\"id\":\"8d2d673b-1dda-43a0-971f-a80580f515bc\",\"sourceKey\":\"custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519\",\"effect\":{\"key\":\"custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519\",\"name\":\"观察游戏IV\",\"type\":\"add\",\"amount\":80,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519\",\"name\":\"观察游戏IV\",\"type\":\"add\",\"amount\":80,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519",
+              "name": "观察游戏IV",
+              "type": "add",
+              "amount": 80,
+              "scope": "self",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30115_uni1_rsp4:6e218c9e-8b82-432a-ada6-cba54ff88222:8d2d673b-1dda-43a0-971f-a80580f515bc",
+                "signature": "[{\"id\":\"8d2d673b-1dda-43a0-971f-a80580f515bc\",\"sourceKey\":\"custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519\",\"effect\":{\"key\":\"custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519\",\"name\":\"观察游戏IV\",\"type\":\"add\",\"amount\":80,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519\",\"name\":\"观察游戏IV\",\"type\":\"add\",\"amount\":80,\"scope\":\"self\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:ca4697bc-8b91-43ad-ae24-4e4a55d6c519\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          }
+        ],
+        "atk": 1099,
+        "partnerAtk": 16,
+        "crit": 52.5,
+        "critDamage": 192,
+        "element": 15,
+        "extra": 0,
+        "weaponAtk": 90,
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:30115:role:b81072d0-1dcb-4629-934d-9a8e46e1aed6": true,
+          "role:30115:role:55e8ae45-7bd1-473a-bdbf-1628c85ce07a": true,
+          "role:30115:role:64d8fc50-9532-433f-8c6b-94adf31a5955": true,
+          "card:c_30115_uni1_rsp4:6e218c9e-8b82-432a-ada6-cba54ff88222:8d2d673b-1dda-43a0-971f-a80580f515bc": true
+        },
+        "v2PotentialDefaultOwner": "30115",
+        "v2DefaultEquipmentSeen": {
+          "30115:weapon": true,
+          "30115:armor": true,
+          "30115:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_038",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30115"
+          },
+          "armor": {
+            "id": "eq_p_sec_006",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30115"
+          },
+          "accessory": {
+            "id": "eq_sec_012",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30115"
+          }
+        },
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "30115",
+        "note": "2+1",
+        "weakness": true,
+        "dot": 28,
+        "characterName": "阿拉贝拉"
+      },
+      {
+        "name": "希露德2+1",
+        "cards": [
+          {
+            "id": "1cd59f9c-b4f2-4784-826d-17945555c4df",
+            "name": "装载箭筒",
+            "copies": 1,
+            "libraryId": "c_30113_srt4",
+            "versionId": "c_30113_srt4_rsp2",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "80103752-8e51-4ae0-937a-9bd1811f1cff",
+            "name": "装载箭筒",
+            "copies": 1,
+            "v2RecordClosed": true,
+            "libraryId": "c_30113_srt4",
+            "versionId": "c_30113_srt4_rsp5",
+            "category": "character"
+          },
+          {
+            "id": "296c3505-058d-4d00-8735-86f7e05e60a9",
+            "name": "等离子之雨",
+            "copies": 1,
+            "libraryId": "c_30113_uni1",
+            "versionId": "c_30113_uni1_rsp4",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "7b7d2826-5a29-40bb-b0bd-74694c7b1699",
+            "name": "抽取&释放",
+            "copies": 2,
+            "libraryId": "c_30113_uni2",
+            "versionId": "c_30113_uni2_rsp2",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "f968d7d4-180e-420a-b71f-3e6e14ab5976",
+            "name": "孤胆游侠",
+            "copies": 1,
+            "v2RecordClosed": true,
+            "libraryId": "c_30113_uni3",
+            "versionId": "c_30113_uni3",
+            "category": "character"
+          },
+          {
+            "id": "38623484-6aec-4f6d-8fa8-e02a9650a828",
+            "name": "涡流箭",
+            "copies": 1,
+            "libraryId": "c_30113_uni4",
+            "versionId": "c_30113_uni4",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "769aa404-6ecc-4d5a-a8c2-004c74cf321d",
+            "name": "记忆：贪婪",
+            "copies": 1,
+            "v2RecordClosed": true,
+            "libraryId": "card_ds05_a_b7_4_1",
+            "versionId": "card_ds05_a_b7_4_3",
+            "category": "special"
+          },
+          {
+            "id": "226b3685-05a2-482d-831f-1c1eb4c4ea09",
+            "name": "高速连射",
+            "copies": 1,
+            "v2RecordClosed": false,
+            "libraryId": "card_ne_00013",
+            "versionId": "card_ne_00013",
+            "category": "neutral"
+          }
+        ],
+        "events": [
+          {
+            "name": "追踪箭裂隙",
+            "cardId": "1cd59f9c-b4f2-4784-826d-17945555c4df",
+            "rate": 60,
+            "count": 3,
+            "tags": [
+              "额外攻击",
+              "卡牌伤害",
+              "本能",
+              "1费",
+              "费用≤1",
+              "装载箭筒",
+              "先导"
+            ],
+            "potentialCategory": "none",
+            "v2CardTagSignature": "[5,\"希露德\",\"1cd59f9c-b4f2-4784-826d-17945555c4df\",\"c_30113_srt4\",\"c_30113_srt4_rsp2\",\"装载箭筒\",[\"先导\"]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "1费",
+              "费用≤1",
+              "装载箭筒",
+              "先导"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true
+          },
+          {
+            "name": "追踪箭",
+            "cardId": "80103752-8e51-4ae0-937a-9bd1811f1cff",
+            "rate": 144,
+            "count": 3,
+            "tags": [
+              "额外攻击",
+              "卡牌伤害",
+              "本能",
+              "1费",
+              "费用≤1",
+              "装载箭筒",
+              "唯一",
+              "开幕"
+            ],
+            "potentialCategory": "none",
+            "v2CardTagSignature": "[5,\"希露德\",\"80103752-8e51-4ae0-937a-9bd1811f1cff\",\"c_30113_srt4\",\"c_30113_srt4_rsp5\",\"装载箭筒\",[\"唯一\",\"开幕\"]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "1费",
+              "费用≤1",
+              "装载箭筒",
+              "唯一",
+              "开幕"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true
+          },
+          {
+            "name": "孤胆游侠",
+            "cardId": "",
+            "rate": 1750,
+            "count": 1,
+            "tags": [
+              "额外攻击",
+              "脆弱"
+            ],
+            "v2RecordClosed": true
+          },
+          {
+            "name": "涡流箭",
+            "cardId": "38623484-6aec-4f6d-8fa8-e02a9650a828",
+            "rate": 120,
+            "count": 1,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "涡流箭",
+              "1费",
+              "费用≤1",
+              "唯一"
+            ],
+            "potentialCategory": "unique",
+            "v2CardTagSignature": "[5,\"希露德\",\"38623484-6aec-4f6d-8fa8-e02a9650a828\",\"c_30113_uni4\",\"c_30113_uni4\",\"涡流箭\",[\"唯一\"]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "涡流箭",
+              "1费",
+              "费用≤1",
+              "唯一"
+            ],
+            "v2RecordClosed": true,
+            "damageStat": "attack",
+            "weakness": true
+          },
+          {
+            "name": "等离子之雨",
+            "cardId": "296c3505-058d-4d00-8735-86f7e05e60a9",
+            "rate": 216,
+            "count": 1,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "3费",
+              "费用≥2",
+              "等离子之雨",
+              "点燃",
+              "原费用≥2"
+            ],
+            "potentialCategory": "none",
+            "v2CardTagSignature": "[5,\"希露德\",\"296c3505-058d-4d00-8735-86f7e05e60a9\",\"c_30113_uni1\",\"c_30113_uni1_rsp4\",\"等离子之雨\",[\"点燃\"]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "3费",
+              "费用≥2",
+              "等离子之雨",
+              "点燃",
+              "原费用≥2"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true
+          },
+          {
+            "name": "裂隙合计",
+            "cardId": "",
+            "rate": 760,
+            "count": 1,
+            "tags": [
+              "持续伤害",
+              "本能",
+              "裂隙"
+            ],
+            "v2RecordClosed": false
+          },
+          {
+            "name": "裂隙Dummy",
+            "cardId": "",
+            "rate": 0,
+            "count": 3,
+            "tags": [
+              "持续伤害",
+              "本能",
+              "裂隙"
+            ],
+            "v2RecordClosed": false
+          },
+          {
+            "name": "高速连射",
+            "cardId": "226b3685-05a2-482d-831f-1c1eb4c4ea09",
+            "rate": 80,
+            "count": 1,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "高速连射",
+              "0费",
+              "费用≤1"
+            ],
+            "v2RecordClosed": true,
+            "damageStat": "attack",
+            "potentialCategory": "neutral",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "高速连射",
+              "0费",
+              "费用≤1"
+            ],
+            "v2CardTagSignature": "[5,\"希露德\",\"226b3685-05a2-482d-831f-1c1eb4c4ea09\",\"card_ne_00013\",\"card_ne_00013\",\"高速连射\",[]]",
+            "autoSourceName": "高速连射"
+          }
+        ],
+        "buffs": [
+          {
+            "name": "乱世之触",
+            "type": "atkPercent",
+            "amount": 8,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "脆弱",
+            "type": "vulnerability",
+            "amount": 50,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "脆弱"
+            ],
+            "start": "current",
+            "v2RecordClosed": true
+          },
+          {
+            "key": "custom:6469bb9f-7487-4119-a60d-b69736b2ca52",
+            "name": "电离",
+            "type": "add",
+            "amount": 24,
+            "scope": "team",
+            "mode": "growth",
+            "layers": 0,
+            "coverage": 100,
+            "tags": [],
+            "note": "目标所受伤害量增加（加算）",
+            "source": "核对页新增",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30113:role:97cb215d-35ef-4b75-8595-37bb8d014e56",
+              "signature": "[{\"id\":\"97cb215d-35ef-4b75-8595-37bb8d014e56\",\"sourceKey\":\"custom:6469bb9f-7487-4119-a60d-b69736b2ca52\",\"effect\":{\"key\":\"custom:6469bb9f-7487-4119-a60d-b69736b2ca52\",\"name\":\"电离\",\"type\":\"add\",\"amount\":8,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":0,\"coverage\":100,\"tags\":[],\"note\":\"目标所受伤害量增加（加算）\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:6469bb9f-7487-4119-a60d-b69736b2ca52\",\"name\":\"电离\",\"type\":\"add\",\"amount\":8,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":0,\"coverage\":100,\"tags\":[],\"note\":\"目标所受伤害量增加（加算）\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:6469bb9f-7487-4119-a60d-b69736b2ca52\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:6469bb9f-7487-4119-a60d-b69736b2ca52",
+              "name": "电离",
+              "type": "add",
+              "amount": 8,
+              "scope": "team",
+              "mode": "layers",
+              "layers": 0,
+              "coverage": 100,
+              "tags": [],
+              "note": "目标所受伤害量增加（加算）",
+              "source": "核对页新增",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30113:role:97cb215d-35ef-4b75-8595-37bb8d014e56",
+                "signature": "[{\"id\":\"97cb215d-35ef-4b75-8595-37bb8d014e56\",\"sourceKey\":\"custom:6469bb9f-7487-4119-a60d-b69736b2ca52\",\"effect\":{\"key\":\"custom:6469bb9f-7487-4119-a60d-b69736b2ca52\",\"name\":\"电离\",\"type\":\"add\",\"amount\":8,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":0,\"coverage\":100,\"tags\":[],\"note\":\"目标所受伤害量增加（加算）\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:6469bb9f-7487-4119-a60d-b69736b2ca52\",\"name\":\"电离\",\"type\":\"add\",\"amount\":8,\"scope\":\"team\",\"mode\":\"layers\",\"layers\":0,\"coverage\":100,\"tags\":[],\"note\":\"目标所受伤害量增加（加算）\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:6469bb9f-7487-4119-a60d-b69736b2ca52\"}},1]"
+              }
+            },
+            "v2RecordClosed": true,
+            "start": "current",
+            "maxStacks": 4
+          },
+          {
+            "key": "custom:725fd993-f0b9-4125-a462-8f1e547cb34d",
+            "name": "电离（希露德）",
+            "type": "add",
+            "amount": 12,
+            "scope": "self",
+            "mode": "layers",
+            "layers": 4,
+            "coverage": 100,
+            "tags": [],
+            "note": "目标所受伤害量增加（倍率",
+            "source": "核对页新增",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30113:role:1e48d972-cafe-4e38-b683-aec050d6d49d",
+              "signature": "[{\"id\":\"1e48d972-cafe-4e38-b683-aec050d6d49d\",\"sourceKey\":\"custom:725fd993-f0b9-4125-a462-8f1e547cb34d\",\"effect\":{\"key\":\"custom:725fd993-f0b9-4125-a462-8f1e547cb34d\",\"name\":\"电离（希露德）\",\"type\":\"add\",\"amount\":4,\"scope\":\"self\",\"mode\":\"layers\",\"layers\":0,\"coverage\":100,\"tags\":[],\"note\":\"目标所受伤害量增加（倍率\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:725fd993-f0b9-4125-a462-8f1e547cb34d\",\"name\":\"电离（希露德）\",\"type\":\"add\",\"amount\":4,\"scope\":\"self\",\"mode\":\"layers\",\"layers\":0,\"coverage\":100,\"tags\":[],\"note\":\"目标所受伤害量增加（加算，对于希露德而言效果提升一半）\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:725fd993-f0b9-4125-a462-8f1e547cb34d\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:725fd993-f0b9-4125-a462-8f1e547cb34d",
+              "name": "电离（希露德）",
+              "type": "add",
+              "amount": 4,
+              "scope": "self",
+              "mode": "layers",
+              "layers": 0,
+              "coverage": 100,
+              "tags": [],
+              "note": "目标所受伤害量增加（倍率",
+              "source": "核对页新增",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30113:role:1e48d972-cafe-4e38-b683-aec050d6d49d",
+                "signature": "[{\"id\":\"1e48d972-cafe-4e38-b683-aec050d6d49d\",\"sourceKey\":\"custom:725fd993-f0b9-4125-a462-8f1e547cb34d\",\"effect\":{\"key\":\"custom:725fd993-f0b9-4125-a462-8f1e547cb34d\",\"name\":\"电离（希露德）\",\"type\":\"add\",\"amount\":4,\"scope\":\"self\",\"mode\":\"layers\",\"layers\":0,\"coverage\":100,\"tags\":[],\"note\":\"目标所受伤害量增加（倍率\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:725fd993-f0b9-4125-a462-8f1e547cb34d\",\"name\":\"电离（希露德）\",\"type\":\"add\",\"amount\":4,\"scope\":\"self\",\"mode\":\"layers\",\"layers\":0,\"coverage\":100,\"tags\":[],\"note\":\"目标所受伤害量增加（加算，对于希露德而言效果提升一半）\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:725fd993-f0b9-4125-a462-8f1e547cb34d\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "critRate",
+            "amount": 10,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "战斗开始时，希露德的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "希露德 · E2",
+            "key": "client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0",
+            "source": "角色EGO突破",
+            "sourceId": "limit_30113_2",
+            "originalConditionTags": [
+              "条件：战斗开始时"
+            ],
+            "coverage": 100,
+            "note": "战斗开始时，希露德的暴击率+10%。回合开始或希露德击败敌人时，获得确认射杀1。确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）",
+            "requiresManualSetup": false,
+            "referenceText": "战斗开始时，希露德的暴击率+10%。\n回合开始或希露德击败敌人时，获得确认射杀1。\n确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）",
+            "sourceEntryId": "characterEgoBreaks:limit_30113_2:desc",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30113:role:757d8265-a8a5-4302-9106-5b5b7297ba22",
+              "signature": "[{\"id\":\"757d8265-a8a5-4302-9106-5b5b7297ba22\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"战斗开始时，希露德的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"希露德 · E2\",\"key\":\"client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_30113_2\",\"originalConditionTags\":[\"条件：战斗开始时\"],\"coverage\":100,\"note\":\"战斗开始时，希露德的暴击率+10%。回合开始或希露德击败敌人时，获得确认射杀1。确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）\",\"requiresManualSetup\":false,\"referenceText\":\"战斗开始时，希露德的暴击率+10%。\\n回合开始或希露德击败敌人时，获得确认射杀1。\\n确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）\",\"sourceEntryId\":\"characterEgoBreaks:limit_30113_2:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"战斗开始时，希露德的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"希露德 · E2\",\"key\":\"client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_30113_2\",\"originalConditionTags\":[\"条件：战斗开始时\"],\"coverage\":100,\"note\":\"战斗开始时，希露德的暴击率+10%。回合开始或希露德击败敌人时，获得确认射杀1。确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）\",\"requiresManualSetup\":false,\"referenceText\":\"战斗开始时，希露德的暴击率+10%。\\n回合开始或希露德击败敌人时，获得确认射杀1。\\n确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）\",\"sourceEntryId\":\"characterEgoBreaks:limit_30113_2:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critRate",
+              "amount": 10,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "战斗开始时，希露德的",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "希露德 · E2",
+              "key": "client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0",
+              "source": "角色EGO突破",
+              "sourceId": "limit_30113_2",
+              "originalConditionTags": [
+                "条件：战斗开始时"
+              ],
+              "coverage": 100,
+              "note": "战斗开始时，希露德的暴击率+10%。回合开始或希露德击败敌人时，获得确认射杀1。确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）",
+              "requiresManualSetup": false,
+              "referenceText": "战斗开始时，希露德的暴击率+10%。\n回合开始或希露德击败敌人时，获得确认射杀1。\n确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）",
+              "sourceEntryId": "characterEgoBreaks:limit_30113_2:desc",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30113:role:757d8265-a8a5-4302-9106-5b5b7297ba22",
+                "signature": "[{\"id\":\"757d8265-a8a5-4302-9106-5b5b7297ba22\",\"sourceKey\":\"client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"战斗开始时，希露德的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"希露德 · E2\",\"key\":\"client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_30113_2\",\"originalConditionTags\":[\"条件：战斗开始时\"],\"coverage\":100,\"note\":\"战斗开始时，希露德的暴击率+10%。回合开始或希露德击败敌人时，获得确认射杀1。确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）\",\"requiresManualSetup\":false,\"referenceText\":\"战斗开始时，希露德的暴击率+10%。\\n回合开始或希露德击败敌人时，获得确认射杀1。\\n确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）\",\"sourceEntryId\":\"characterEgoBreaks:limit_30113_2:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"战斗开始时，希露德的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"希露德 · E2\",\"key\":\"client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0\",\"source\":\"角色EGO突破\",\"sourceId\":\"limit_30113_2\",\"originalConditionTags\":[\"条件：战斗开始时\"],\"coverage\":100,\"note\":\"战斗开始时，希露德的暴击率+10%。回合开始或希露德击败敌人时，获得确认射杀1。确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）\",\"requiresManualSetup\":false,\"referenceText\":\"战斗开始时，希露德的暴击率+10%。\\n回合开始或希露德击败敌人时，获得确认射杀1。\\n确认射杀：追踪箭发动时，对生命值最低的敌人发动额外攻击300%，确认射杀减少1（最多叠加5层）\",\"sourceEntryId\":\"characterEgoBreaks:limit_30113_2:desc\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:characterEgoBreaks:limit_30113_2:desc:critRate:暴击率:self:条件：战斗开始时:0\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "critRate",
+            "amount": 10,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "[实弹射击准备#1]：搭档主战员的",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "火力覆盖指南（温妮）",
+            "key": "client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0",
+            "source": "伙伴等级被动",
+            "sourceId": "30114_c2_lv1",
+            "coverage": 100,
+            "note": "其为无法使用卡牌时，获得[实弹射击准备]1。\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "其为无法使用卡牌时，获得[实弹射击准备]1。\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）",
+            "sourceEntryId": "partnerPassives:30114_c2_lv1:description",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30113:role:3fddf82e-dd66-48f1-a683-677b29cf346d",
+              "signature": "[{\"id\":\"3fddf82e-dd66-48f1-a683-677b29cf346d\",\"sourceKey\":\"client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[实弹射击准备#1]：搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"火力覆盖指南（温妮）\",\"key\":\"client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30114_c2_lv1\",\"coverage\":100,\"note\":\"其为无法使用卡牌时，获得[实弹射击准备]1。\\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"其为无法使用卡牌时，获得[实弹射击准备]1。\\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30114_c2_lv1:description\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[实弹射击准备#1]：搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"火力覆盖指南（温妮）\",\"key\":\"client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30114_c2_lv1\",\"coverage\":100,\"note\":\"其为无法使用卡牌时，获得[实弹射击准备]1。\\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"其为无法使用卡牌时，获得[实弹射击准备]1。\\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30114_c2_lv1:description\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critRate",
+              "amount": 10,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "[实弹射击准备#1]：搭档主战员的",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "火力覆盖指南（温妮）",
+              "key": "client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0",
+              "source": "伙伴等级被动",
+              "sourceId": "30114_c2_lv1",
+              "coverage": 100,
+              "note": "其为无法使用卡牌时，获得[实弹射击准备]1。\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）",
+              "requiresManualSetup": false,
+              "referenceText": "其为无法使用卡牌时，获得[实弹射击准备]1。\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）",
+              "sourceEntryId": "partnerPassives:30114_c2_lv1:description",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30113:role:3fddf82e-dd66-48f1-a683-677b29cf346d",
+                "signature": "[{\"id\":\"3fddf82e-dd66-48f1-a683-677b29cf346d\",\"sourceKey\":\"client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[实弹射击准备#1]：搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"火力覆盖指南（温妮）\",\"key\":\"client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30114_c2_lv1\",\"coverage\":100,\"note\":\"其为无法使用卡牌时，获得[实弹射击准备]1。\\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"其为无法使用卡牌时，获得[实弹射击准备]1。\\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30114_c2_lv1:description\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"[实弹射击准备#1]：搭档主战员的\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"火力覆盖指南（温妮）\",\"key\":\"client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30114_c2_lv1\",\"coverage\":100,\"note\":\"其为无法使用卡牌时，获得[实弹射击准备]1。\\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"其为无法使用卡牌时，获得[实弹射击准备]1。\\n[实弹射击准备#1]：搭档主战员的暴击率+10%（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30114_c2_lv1:description\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30114_c2_lv1:description:critRate:暴击率:self::0\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "base",
+            "amount": 40,
+            "scope": "self",
+            "tags": [
+              "额外攻击",
+              "衍生卡牌"
+            ],
+            "conditionText": "搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "火力覆盖指南（温妮）",
+            "key": "client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30114_c1_lv1",
+            "originalConditionTags": [
+              "条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时"
+            ],
+            "coverage": 100,
+            "note": "搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。",
+            "requiresManualSetup": false,
+            "referenceText": "搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。",
+            "sourceEntryId": "partnerPassives:30114_c1_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30113:role:344d407a-5dd0-4cc0-8748-149da2966b31",
+              "signature": "[{\"id\":\"344d407a-5dd0-4cc0-8748-149da2966b31\",\"sourceKey\":\"client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0\",\"sourceSnapshot\":{\"type\":\"base\",\"amount\":40,\"scope\":\"self\",\"tags\":[\"额外攻击\",\"衍生卡牌\"],\"conditionText\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"火力覆盖指南（温妮）\",\"key\":\"client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30114_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时\"],\"coverage\":100,\"note\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。\",\"sourceEntryId\":\"partnerPassives:30114_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0\"},\"effect\":{\"type\":\"base\",\"amount\":40,\"scope\":\"self\",\"tags\":[\"额外攻击\",\"衍生卡牌\"],\"conditionText\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"火力覆盖指南（温妮）\",\"key\":\"client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30114_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时\"],\"coverage\":100,\"note\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。\",\"sourceEntryId\":\"partnerPassives:30114_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "base",
+              "amount": 40,
+              "scope": "self",
+              "tags": [
+                "额外攻击",
+                "衍生卡牌"
+              ],
+              "conditionText": "搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "火力覆盖指南（温妮）",
+              "key": "client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30114_c1_lv1",
+              "originalConditionTags": [
+                "条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时"
+              ],
+              "coverage": 100,
+              "note": "搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。",
+              "requiresManualSetup": false,
+              "referenceText": "搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。",
+              "sourceEntryId": "partnerPassives:30114_c1_lv1:description",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30113:role:344d407a-5dd0-4cc0-8748-149da2966b31",
+                "signature": "[{\"id\":\"344d407a-5dd0-4cc0-8748-149da2966b31\",\"sourceKey\":\"client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0\",\"sourceSnapshot\":{\"type\":\"base\",\"amount\":40,\"scope\":\"self\",\"tags\":[\"额外攻击\",\"衍生卡牌\"],\"conditionText\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"火力覆盖指南（温妮）\",\"key\":\"client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30114_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时\"],\"coverage\":100,\"note\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。\",\"sourceEntryId\":\"partnerPassives:30114_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0\"},\"effect\":{\"type\":\"base\",\"amount\":40,\"scope\":\"self\",\"tags\":[\"额外攻击\",\"衍生卡牌\"],\"conditionText\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"火力覆盖指南（温妮）\",\"key\":\"client-effect:partnerPassives:30114_c1_lv1:description:add:伤害量:self:额外攻击,条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30114_c1_lv1\",\"originalConditionTags\":[\"条件：搭档主战员在抽牌堆中生成本能属性攻击卡牌时\"],\"coverage\":100,\"note\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。\",\"requiresManualSetup\":false,\"referenceText\":\"搭档主战员在抽牌堆中生成本能属性攻击卡牌时，其额外攻击伤害量提升40%（发动后恢复）。\",\"sourceEntryId\":\"partnerPassives:30114_c1_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\"},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "atkPercent",
+            "amount": 6,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "1回合内，以攻击卡牌进行3次全体攻击时，己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "记忆：贪婪-全体攻击力",
+            "key": "memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0",
+            "source": "赛季记忆",
+            "sourceId": "card_ds05_a_b7_4_3",
+            "originalConditionTags": [
+              "条件：以攻击卡牌进行3次全体攻击时"
+            ],
+            "coverage": 100,
+            "note": "1回合内，以攻击卡牌进行3次全体攻击时，己方攻击力+6%\n（每回合1次，每场战斗2次）",
+            "requiresManualSetup": false,
+            "referenceText": "1回合内，以攻击卡牌进行3次全体攻击时，己方攻击力+6%\n（每回合1次，每场战斗2次）",
+            "sourceEntryId": "seasonMemory:card_ds05_a_b7_4_3:desc",
+            "finalReview": "user-library-2026-12-11",
+            "mode": "growth",
+            "start": "current",
+            "maxStacks": 2,
+            "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0",
+            "v2Stacking": "sum",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:card_ds05_a_b7_4_3:769aa404-6ecc-4d5a-a8c2-004c74cf321d:memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0",
+              "signature": "[{\"id\":\"memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0\",\"sourceKey\":\"client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0\",\"effect\":{\"type\":\"atkPercent\",\"amount\":6,\"scope\":\"team\",\"tags\":[],\"conditionText\":\"1回合内，以攻击卡牌进行3次全体攻击时，己方\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"记忆：贪婪-全体攻击力\",\"key\":\"memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0\",\"source\":\"赛季记忆\",\"sourceId\":\"card_ds05_a_b7_4_3\",\"originalConditionTags\":[\"条件：以攻击卡牌进行3次全体攻击时\"],\"coverage\":100,\"note\":\"1回合内，以攻击卡牌进行3次全体攻击时，己方攻击力+6%\\n（每回合1次，每场战斗2次）\",\"requiresManualSetup\":false,\"referenceText\":\"1回合内，以攻击卡牌进行3次全体攻击时，己方攻击力+6%\\n（每回合1次，每场战斗2次）\",\"sourceEntryId\":\"seasonMemory:card_ds05_a_b7_4_3:desc\",\"finalReview\":\"user-library-2026-12-11\",\"mode\":\"growth\",\"start\":\"current\",\"maxStacks\":2,\"reviewRowId\":\"正式增益:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"默认按覆盖率估算；可在存档增益调整触发次数／成长／覆盖率\"},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "atkPercent",
+              "amount": 6,
+              "scope": "team",
+              "tags": [],
+              "conditionText": "1回合内，以攻击卡牌进行3次全体攻击时，己方",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "记忆：贪婪-全体攻击力",
+              "key": "memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0",
+              "source": "赛季记忆",
+              "sourceId": "card_ds05_a_b7_4_3",
+              "originalConditionTags": [
+                "条件：以攻击卡牌进行3次全体攻击时"
+              ],
+              "coverage": 100,
+              "note": "1回合内，以攻击卡牌进行3次全体攻击时，己方攻击力+6%\n（每回合1次，每场战斗2次）",
+              "requiresManualSetup": false,
+              "referenceText": "1回合内，以攻击卡牌进行3次全体攻击时，己方攻击力+6%\n（每回合1次，每场战斗2次）",
+              "sourceEntryId": "seasonMemory:card_ds05_a_b7_4_3:desc",
+              "finalReview": "user-library-2026-12-11",
+              "mode": "growth",
+              "start": "current",
+              "maxStacks": 2,
+              "reviewRowId": "正式增益:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0",
+              "v2Stacking": "sum",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:card_ds05_a_b7_4_3:769aa404-6ecc-4d5a-a8c2-004c74cf321d:memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0",
+                "signature": "[{\"id\":\"memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0\",\"sourceKey\":\"client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0\",\"effect\":{\"type\":\"atkPercent\",\"amount\":6,\"scope\":\"team\",\"tags\":[],\"conditionText\":\"1回合内，以攻击卡牌进行3次全体攻击时，己方\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"记忆：贪婪-全体攻击力\",\"key\":\"memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0\",\"source\":\"赛季记忆\",\"sourceId\":\"card_ds05_a_b7_4_3\",\"originalConditionTags\":[\"条件：以攻击卡牌进行3次全体攻击时\"],\"coverage\":100,\"note\":\"1回合内，以攻击卡牌进行3次全体攻击时，己方攻击力+6%\\n（每回合1次，每场战斗2次）\",\"requiresManualSetup\":false,\"referenceText\":\"1回合内，以攻击卡牌进行3次全体攻击时，己方攻击力+6%\\n（每回合1次，每场战斗2次）\",\"sourceEntryId\":\"seasonMemory:card_ds05_a_b7_4_3:desc\",\"finalReview\":\"user-library-2026-12-11\",\"mode\":\"growth\",\"start\":\"current\",\"maxStacks\":2,\"reviewRowId\":\"正式增益:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0\"},\"application\":\"default\",\"stacking\":\"sum\",\"condition\":\"默认按覆盖率估算；可在存档增益调整触发次数／成长／覆盖率\"},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "growthBase",
+            "amount": 8,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "回合开始时己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "破碎核心",
+            "key": "client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0",
+            "source": "局内装备",
+            "sourceId": "eq_g05_007",
+            "coverage": 100,
+            "note": "回合开始时己方伤害总量提升8%（最多叠加3层）",
+            "requiresManualSetup": false,
+            "referenceText": "回合开始时己方伤害总量提升8%（最多叠加3层）",
+            "sourceEntryId": "equipment:eq_g05_007:s5_description",
+            "maxStacks": 3,
+            "start": "current",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0",
+            "sharedStackGroup": "破碎核心",
+            "sharedMaxStacks": 3,
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_g05_007",
+              "key": "client-effect:equipment:eq_g05_007:s5_description:growthBase:伤害总量:team::0"
+            },
+            "v2RecordClosed": false
+          }
+        ],
+        "atk": 915,
+        "partnerAtk": 16,
+        "element": 15,
+        "extra": 25.7,
+        "crit": 59.6,
+        "critDamage": 146,
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:30113:role:97cb215d-35ef-4b75-8595-37bb8d014e56": true,
+          "role:30113:role:1e48d972-cafe-4e38-b683-aec050d6d49d": true,
+          "role:30113:role:757d8265-a8a5-4302-9106-5b5b7297ba22": true,
+          "role:30113:role:3fddf82e-dd66-48f1-a683-677b29cf346d": true,
+          "role:30113:role:344d407a-5dd0-4cc0-8748-149da2966b31": true,
+          "card:card_ds05_a_b7_4_3:769aa404-6ecc-4d5a-a8c2-004c74cf321d:memory-default:card_ds05_a_b7_4_3:client-effect:seasonMemory:card_ds05_a_b7_4_3:desc:atkPercent:攻击力:team:条件：以攻击卡牌进行3次全体攻击时:0": true
+        },
+        "v2PotentialDefaultOwner": "30113",
+        "v2DefaultEquipmentSeen": {
+          "30113:weapon": true,
+          "30113:armor": true,
+          "30113:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_039",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30113"
+          },
+          "armor": {
+            "id": "eq_pub_023",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30113"
+          },
+          "accessory": {
+            "id": "eq_g05_007",
+            "tier": "5",
+            "effectsLinked": true,
+            "manual": true
+          }
+        },
+        "weaponAtk": 90,
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "30113",
+        "note": "2+1",
+        "weakness": true,
+        "v2EquipmentManualSlots": {
+          "accessory": true
+        },
+        "characterName": "希露德"
+      },
+      {
+        "name": "奥尔加2+1",
+        "cards": [
+          {
+            "id": "dad0ab7c-8afb-4aa3-8d87-ef9f614c317f",
+            "name": "断绝之隙",
+            "copies": 1,
+            "libraryId": "c_30117_srt4",
+            "versionId": "c_30117_srt4_rsp2",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "3ee621f7-733e-496a-b127-7f2fc53ae131",
+            "name": "欲焰飞散",
+            "copies": 1,
+            "libraryId": "c_30117_uni1",
+            "versionId": "c_30117_uni1",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "a5c993bc-075a-493f-bbef-db4f1f48c0a0",
+            "name": "破镜重圆",
+            "copies": 1,
+            "libraryId": "c_30117_uni2",
+            "versionId": "c_30117_uni2_rsp4",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "766ae8ef-36c2-42d2-8cc0-974072969a4e",
+            "name": "破镜重圆",
+            "copies": 1,
+            "libraryId": "c_30117_uni2",
+            "versionId": "c_30117_uni2_rsp1",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "a87d2e55-330a-4e61-b252-180f005d39db",
+            "name": "无尽贪欲",
+            "copies": 1,
+            "libraryId": "c_30117_uni3",
+            "versionId": "c_30117_uni3_rsp5",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "d731fc91-d18b-4435-b624-ba219478d168",
+            "name": "裁决宣判",
+            "copies": 1,
+            "libraryId": "c_30117_uni4",
+            "versionId": "c_30117_uni4",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "2571aba6-f637-4964-9cee-d81dad9772eb",
+            "name": "进攻！",
+            "copies": 2,
+            "libraryId": "card_ne_00010",
+            "versionId": "card_ne_00010",
+            "v2RecordClosed": true
+          },
+          {
+            "id": "b308173f-4d67-4bbf-ae0b-beb61ba9ce0f",
+            "name": "止渴",
+            "copies": 1,
+            "v2RecordClosed": true,
+            "libraryId": "c_30117_srt3",
+            "versionId": "c_30117_srt3",
+            "category": "character"
+          },
+          {
+            "id": "9bf484bb-cadd-4ea3-9b43-18ba598f9d97",
+            "name": "黄金之巢",
+            "copies": 1,
+            "v2RecordClosed": true,
+            "libraryId": "card_ds04_des_30023",
+            "versionId": "card_ds04_des_30023",
+            "category": "special"
+          }
+        ],
+        "events": [
+          {
+            "name": "裂隙合计",
+            "cardId": "",
+            "rate": 480,
+            "count": 1,
+            "tags": [
+              "裂隙",
+              "持续伤害",
+              "本能"
+            ],
+            "v2RecordClosed": true
+          },
+          {
+            "name": "裂隙Dummy",
+            "cardId": "",
+            "rate": 0,
+            "count": 4,
+            "tags": [
+              "持续伤害",
+              "裂隙",
+              "本能"
+            ],
+            "v2RecordClosed": true
+          },
+          {
+            "name": "欲焰飞散",
+            "cardId": "3ee621f7-733e-496a-b127-7f2fc53ae131",
+            "rate": 80,
+            "count": 1,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "欲焰飞散",
+              "1费",
+              "费用≤1",
+              "衍生卡牌"
+            ],
+            "potentialCategory": "unique",
+            "v2CardTagSignature": "[5,\"奥尔加\",\"3ee621f7-733e-496a-b127-7f2fc53ae131\",\"c_30117_uni1\",\"c_30117_uni1\",\"欲焰飞散\",[]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "欲焰飞散",
+              "1费",
+              "费用≤1",
+              "衍生卡牌"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true,
+            "damageStat": "attack"
+          },
+          {
+            "name": "断绝之隙",
+            "cardId": "dad0ab7c-8afb-4aa3-8d87-ef9f614c317f",
+            "rate": 80,
+            "count": 4,
+            "tags": [
+              "卡牌伤害",
+              "本能",
+              "断绝之隙",
+              "1费",
+              "费用≤1"
+            ],
+            "potentialCategory": "unique",
+            "v2CardTagSignature": "[5,\"奥尔加\",\"dad0ab7c-8afb-4aa3-8d87-ef9f614c317f\",\"c_30117_srt4\",\"c_30117_srt4_rsp2\",\"断绝之隙\",[]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "断绝之隙",
+              "1费",
+              "费用≤1"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true,
+            "damageStat": "attack"
+          },
+          {
+            "name": "裁决宣判",
+            "cardId": "d731fc91-d18b-4435-b624-ba219478d168",
+            "rate": 200,
+            "count": 1,
+            "tags": [
+              "裁决修正",
+              "持续伤害",
+              "卡牌伤害",
+              "本能",
+              "裁决宣判",
+              "1费",
+              "费用≤1",
+              "唯一",
+              "强欲",
+              "衍生卡牌"
+            ],
+            "potentialCategory": "unique",
+            "v2CardTagSignature": "[5,\"奥尔加\",\"d731fc91-d18b-4435-b624-ba219478d168\",\"c_30117_uni4\",\"c_30117_uni4\",\"裁决宣判\",[\"唯一\",\"强欲\"]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "裁决宣判",
+              "1费",
+              "费用≤1",
+              "唯一",
+              "强欲",
+              "衍生卡牌"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true,
+            "damageStat": "attack",
+            "onlyTurn": "1，3，5，7"
+          },
+          {
+            "name": "裁决执行",
+            "cardId": "derived:c_30117_uni4_lbk_mut1",
+            "rate": 1350,
+            "count": 1,
+            "tags": [
+              "裁决修正",
+              "持续伤害",
+              "卡牌伤害",
+              "本能",
+              "裁决执行",
+              "0费",
+              "费用≤1",
+              "唯一",
+              "强欲",
+              "衍生卡牌"
+            ],
+            "potentialCategory": "unique",
+            "v2CardTagSignature": "[5,\"奥尔加\",\"derived:c_30117_uni4_lbk_mut1\",\"c_30117_uni4_lbk_mut1\",\"c_30117_uni4_lbk_mut1\",\"裁决执行\",[\"唯一\",\"强欲\"]]",
+            "autoCardTags": [
+              "卡牌伤害",
+              "本能",
+              "裁决执行",
+              "0费",
+              "费用≤1",
+              "唯一",
+              "强欲",
+              "衍生卡牌"
+            ],
+            "v2RecordClosed": true,
+            "weakness": true,
+            "damageStat": "attack",
+            "onlyTurn": "2，4，6，8"
+          }
+        ],
+        "buffs": [
+          {
+            "name": "乱世之触",
+            "type": "atkPercent",
+            "amount": 8,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "碎片化",
+            "type": "independent",
+            "amount": 40,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "持续伤害"
+            ],
+            "start": "current",
+            "v2RecordClosed": true
+          },
+          {
+            "name": "无尽贪欲",
+            "type": "base",
+            "amount": 30,
+            "coverage": 70,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "v2RecordClosed": true
+          },
+          {
+            "type": "critRate",
+            "amount": 10,
+            "scope": "self",
+            "tags": [],
+            "conditionText": "通过搭档主战员的卡牌赋予裂隙时，其",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "遵从主人之命（艾米莉） · 暴击率",
+            "key": "client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30118_c2_lv1",
+            "originalConditionTags": [
+              "条件：通过搭档主战员的卡牌赋予裂隙时"
+            ],
+            "coverage": 100,
+            "note": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）",
+            "sourceEntryId": "partnerPassives:30118_c2_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30117:role:eae283d2-fa9a-41e3-b3ec-8d4bc3075247",
+              "signature": "[{\"id\":\"eae283d2-fa9a-41e3-b3ec-8d4bc3075247\",\"sourceKey\":\"client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"通过搭档主战员的卡牌赋予裂隙时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"遵从主人之命（艾米莉） · 暴击率\",\"key\":\"client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30118_c2_lv1\",\"originalConditionTags\":[\"条件：通过搭档主战员的卡牌赋予裂隙时\"],\"coverage\":100,\"note\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30118_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"通过搭档主战员的卡牌赋予裂隙时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"遵从主人之命（艾米莉） · 暴击率\",\"key\":\"client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30118_c2_lv1\",\"originalConditionTags\":[\"条件：通过搭档主战员的卡牌赋予裂隙时\"],\"coverage\":100,\"note\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30118_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "critRate",
+              "amount": 10,
+              "scope": "self",
+              "tags": [],
+              "conditionText": "通过搭档主战员的卡牌赋予裂隙时，其",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "遵从主人之命（艾米莉） · 暴击率",
+              "key": "client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30118_c2_lv1",
+              "originalConditionTags": [
+                "条件：通过搭档主战员的卡牌赋予裂隙时"
+              ],
+              "coverage": 100,
+              "note": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）",
+              "requiresManualSetup": false,
+              "referenceText": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）",
+              "sourceEntryId": "partnerPassives:30118_c2_lv1:description",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30117:role:eae283d2-fa9a-41e3-b3ec-8d4bc3075247",
+                "signature": "[{\"id\":\"eae283d2-fa9a-41e3-b3ec-8d4bc3075247\",\"sourceKey\":\"client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0\",\"effect\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"通过搭档主战员的卡牌赋予裂隙时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"遵从主人之命（艾米莉） · 暴击率\",\"key\":\"client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30118_c2_lv1\",\"originalConditionTags\":[\"条件：通过搭档主战员的卡牌赋予裂隙时\"],\"coverage\":100,\"note\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30118_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"critRate\",\"amount\":10,\"scope\":\"self\",\"tags\":[],\"conditionText\":\"通过搭档主战员的卡牌赋予裂隙时，其\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"遵从主人之命（艾米莉） · 暴击率\",\"key\":\"client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30118_c2_lv1\",\"originalConditionTags\":[\"条件：通过搭档主战员的卡牌赋予裂隙时\"],\"coverage\":100,\"note\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30118_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30118_c2_lv1:description:critRate:暴击率:self:条件：通过搭档主战员的卡牌赋予裂隙时:0\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "base",
+            "amount": 15,
+            "scope": "team",
+            "tags": [
+              "裂隙|灼热"
+            ],
+            "conditionText": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "遵从主人之命（艾米莉） · 伤害总量",
+            "key": "client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0",
+            "source": "伙伴等级被动",
+            "sourceId": "30118_c2_lv1",
+            "originalConditionTags": [
+              "条件：通过搭档主战员的卡牌赋予裂隙时",
+              "条件：其暴击率+10%"
+            ],
+            "coverage": 100,
+            "note": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）",
+            "requiresManualSetup": false,
+            "referenceText": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）",
+            "sourceEntryId": "partnerPassives:30118_c2_lv1:description",
+            "mode": "fixed",
+            "finalReview": "user-2026-12-10",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "role:30117:role:baa82bd1-3e34-47ee-a20b-3f60f0e81ee2",
+              "signature": "[{\"id\":\"baa82bd1-3e34-47ee-a20b-3f60f0e81ee2\",\"sourceKey\":\"client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0\",\"effect\":{\"type\":\"base\",\"amount\":15,\"scope\":\"team\",\"tags\":[\"裂隙|灼热\"],\"conditionText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"遵从主人之命（艾米莉） · 伤害总量\",\"key\":\"client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30118_c2_lv1\",\"originalConditionTags\":[\"条件：通过搭档主战员的卡牌赋予裂隙时\",\"条件：其暴击率+10%\"],\"coverage\":100,\"note\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30118_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"base\",\"amount\":15,\"scope\":\"team\",\"tags\":[\"裂隙|灼热\"],\"conditionText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"遵从主人之命（艾米莉） · 伤害总量\",\"key\":\"client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30118_c2_lv1\",\"originalConditionTags\":[\"条件：通过搭档主战员的卡牌赋予裂隙时\",\"条件：其暴击率+10%\"],\"coverage\":100,\"note\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30118_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "type": "base",
+              "amount": 15,
+              "scope": "team",
+              "tags": [
+                "裂隙|灼热"
+              ],
+              "conditionText": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热",
+              "isConditionalReference": true,
+              "isPerUnitCoefficient": false,
+              "name": "遵从主人之命（艾米莉） · 伤害总量",
+              "key": "client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0",
+              "source": "伙伴等级被动",
+              "sourceId": "30118_c2_lv1",
+              "originalConditionTags": [
+                "条件：通过搭档主战员的卡牌赋予裂隙时",
+                "条件：其暴击率+10%"
+              ],
+              "coverage": 100,
+              "note": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）",
+              "requiresManualSetup": false,
+              "referenceText": "通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）",
+              "sourceEntryId": "partnerPassives:30118_c2_lv1:description",
+              "mode": "fixed",
+              "finalReview": "user-2026-12-10",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "role:30117:role:baa82bd1-3e34-47ee-a20b-3f60f0e81ee2",
+                "signature": "[{\"id\":\"baa82bd1-3e34-47ee-a20b-3f60f0e81ee2\",\"sourceKey\":\"client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0\",\"effect\":{\"type\":\"base\",\"amount\":15,\"scope\":\"team\",\"tags\":[\"裂隙|灼热\"],\"conditionText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"遵从主人之命（艾米莉） · 伤害总量\",\"key\":\"client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30118_c2_lv1\",\"originalConditionTags\":[\"条件：通过搭档主战员的卡牌赋予裂隙时\",\"条件：其暴击率+10%\"],\"coverage\":100,\"note\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30118_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-2026-12-10\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"type\":\"base\",\"amount\":15,\"scope\":\"team\",\"tags\":[\"裂隙|灼热\"],\"conditionText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热\",\"isConditionalReference\":true,\"isPerUnitCoefficient\":false,\"name\":\"遵从主人之命（艾米莉） · 伤害总量\",\"key\":\"client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0\",\"source\":\"伙伴等级被动\",\"sourceId\":\"30118_c2_lv1\",\"originalConditionTags\":[\"条件：通过搭档主战员的卡牌赋予裂隙时\",\"条件：其暴击率+10%\"],\"coverage\":100,\"note\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"requiresManualSetup\":false,\"referenceText\":\"通过搭档主战员的卡牌赋予裂隙时，其暴击率+10%，己方裂隙、灼热伤害总量提升15%。（不可叠加）\",\"sourceEntryId\":\"partnerPassives:30118_c2_lv1:description\",\"mode\":\"fixed\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"正式增益:client-effect:partnerPassives:30118_c2_lv1:description:base:伤害总量:team:条件：通过搭档主战员的卡牌赋予裂隙时,条件：其暴击率+10%:0\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "key": "custom:658f0548-2517-4489-93ed-805c5360b04a",
+            "name": "无尽贪欲V",
+            "type": "base",
+            "amount": 30,
+            "scope": "team",
+            "mode": "fixed",
+            "layers": 1,
+            "coverage": 70,
+            "tags": [],
+            "note": "",
+            "source": "核对页新增",
+            "v2Stacking": "nonstack",
+            "v2DefaultCopies": 1,
+            "v2DefaultSource": {
+              "key": "card:c_30117_uni3_rsp5:a87d2e55-330a-4e61-b252-180f005d39db:1f1a8009-92d4-4bb6-901f-4a25db216d50",
+              "signature": "[{\"id\":\"1f1a8009-92d4-4bb6-901f-4a25db216d50\",\"sourceKey\":\"custom:658f0548-2517-4489-93ed-805c5360b04a\",\"effect\":{\"key\":\"custom:658f0548-2517-4489-93ed-805c5360b04a\",\"name\":\"无尽贪欲V\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:658f0548-2517-4489-93ed-805c5360b04a\",\"name\":\"无尽贪欲V\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:658f0548-2517-4489-93ed-805c5360b04a\"}},1]"
+            },
+            "v2DefaultBaseline": {
+              "key": "custom:658f0548-2517-4489-93ed-805c5360b04a",
+              "name": "无尽贪欲V",
+              "type": "base",
+              "amount": 30,
+              "scope": "team",
+              "mode": "fixed",
+              "layers": 1,
+              "coverage": 100,
+              "tags": [],
+              "note": "",
+              "source": "核对页新增",
+              "v2Stacking": "nonstack",
+              "v2DefaultCopies": 1,
+              "v2DefaultSource": {
+                "key": "card:c_30117_uni3_rsp5:a87d2e55-330a-4e61-b252-180f005d39db:1f1a8009-92d4-4bb6-901f-4a25db216d50",
+                "signature": "[{\"id\":\"1f1a8009-92d4-4bb6-901f-4a25db216d50\",\"sourceKey\":\"custom:658f0548-2517-4489-93ed-805c5360b04a\",\"effect\":{\"key\":\"custom:658f0548-2517-4489-93ed-805c5360b04a\",\"name\":\"无尽贪欲V\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\"},\"application\":\"default\",\"stacking\":\"nonstack\",\"condition\":\"\",\"sourceSnapshot\":{\"key\":\"custom:658f0548-2517-4489-93ed-805c5360b04a\",\"name\":\"无尽贪欲V\",\"type\":\"base\",\"amount\":30,\"scope\":\"team\",\"mode\":\"fixed\",\"layers\":1,\"coverage\":100,\"tags\":[],\"note\":\"\",\"source\":\"核对页新增\",\"finalReview\":\"user-library-2026-12-11\",\"reviewRowId\":\"本次新增增益:custom:658f0548-2517-4489-93ed-805c5360b04a\"}},1]"
+              }
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "type": "atkPercent",
+            "amount": 10,
+            "scope": "team",
+            "tags": [],
+            "conditionText": "通过卡牌恢复时，1回合内己方",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "name": "森林三叶草",
+            "key": "client-effect:equipment:eq_sec_004:s5_description:atkPercent:攻击力:team:条件：通过卡牌恢复时:0",
+            "source": "局内装备",
+            "sourceId": "eq_sec_004",
+            "originalConditionTags": [
+              "条件：通过卡牌恢复时"
+            ],
+            "coverage": 100,
+            "note": "通过卡牌恢复时，1回合内己方攻击力+10%（最多叠加1次）",
+            "requiresManualSetup": false,
+            "referenceText": "通过卡牌恢复时，1回合内己方攻击力+10%（最多叠加1次）",
+            "sourceEntryId": "equipment:eq_sec_004:s5_description",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:equipment:eq_sec_004:s5_description:atkPercent:攻击力:team:条件：通过卡牌恢复时:0",
+            "v2EquipmentSource": {
+              "slot": "accessory",
+              "id": "eq_sec_004",
+              "key": "client-effect:equipment:eq_sec_004:s5_description:atkPercent:攻击力:team:条件：通过卡牌恢复时:0"
+            },
+            "v2RecordClosed": true
+          },
+          {
+            "name": "士气",
+            "type": "add",
+            "amount": 20,
+            "coverage": 80,
+            "scope": "team",
+            "tags": [],
+            "start": "current",
+            "v2RecordClosed": true,
+            "mode": "layers",
+            "layers": 3,
+            "note": "",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "本次新增增益:custom:12bd2b4c-31dd-463b-926d-10d554b2c98f"
+          },
+          {
+            "name": "欲望协同：占有5",
+            "type": "base",
+            "amount": 35,
+            "coverage": 100,
+            "scope": "team",
+            "tags": [
+              "持续伤害"
+            ],
+            "start": "current",
+            "v2RecordClosed": true,
+            "conditionText": "占有5以上：己方持续",
+            "isConditionalReference": true,
+            "isPerUnitCoefficient": false,
+            "sourceId": "ds04_desire_possession_02",
+            "note": "占有5以上：己方持续伤害总量提升35%",
+            "requiresManualSetup": false,
+            "referenceText": "占有5以上：己方持续伤害总量提升35%",
+            "sourceEntryId": "desireSynergy:ds04_desire_possession_02:desc",
+            "mode": "fixed",
+            "finalReview": "user-library-2026-12-11",
+            "reviewRowId": "正式增益:client-effect:desireSynergy:ds04_desire_possession_02:desc:base:伤害总量:team::0"
+          }
+        ],
+        "atk": 1022,
+        "partnerAtk": 16,
+        "weaponAtk": 90,
+        "crit": 54,
+        "critDamage": 180,
+        "element": 31,
+        "potentialStart": 10,
+        "potentialUnique": 10,
+        "potentialNeutral": 5,
+        "v2DefaultSeen": {
+          "role:30117:role:eae283d2-fa9a-41e3-b3ec-8d4bc3075247": true,
+          "role:30117:role:baa82bd1-3e34-47ee-a20b-3f60f0e81ee2": true,
+          "card:c_30117_uni4:d731fc91-d18b-4435-b624-ba219478d168:5f5f4306-22b9-4e5c-a38d-fb475831f2c0": true,
+          "card:c_30117_uni3_rsp5:a87d2e55-330a-4e61-b252-180f005d39db:1f1a8009-92d4-4bb6-901f-4a25db216d50": true
+        },
+        "v2PotentialDefaultOwner": "30117",
+        "v2DefaultEquipmentSeen": {
+          "30117:weapon": true,
+          "30117:armor": true,
+          "30117:accessory": true
+        },
+        "v2Equipment": {
+          "weapon": {
+            "id": "eq_pub_039",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30117"
+          },
+          "armor": {
+            "id": "eq_tut_006",
+            "tier": "5",
+            "effectsLinked": true,
+            "defaultFor": "30117"
+          },
+          "accessory": {
+            "id": "eq_sec_004",
+            "tier": "5",
+            "effectsLinked": true,
+            "manual": true
+          }
+        },
+        "weaponDef": 31,
+        "v2DefaultEquipmentOwner": "30117",
+        "note": "2+1",
+        "dot": 50,
+        "weakness": true,
+        "v2EquipmentManualSlots": {
+          "accessory": true
+        },
+        "characterName": "奥尔加"
+      }
+    ],
+    "combat": {
+      "mode": "points",
+      "defense": 2100,
+      "correction": 0.36
+    }
+  }
+}
